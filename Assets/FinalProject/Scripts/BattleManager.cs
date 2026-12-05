@@ -1,0 +1,439 @@
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+// Runs the whole prototype: a series of encounters, each a classic
+// Final-Fantasy-style turn-based battle (speed-ordered rounds).
+public class BattleManager : MonoBehaviour
+{
+    public static BattleManager Instance { get; private set; }
+
+    [Header("Scene references")]
+    public BattleUI ui;
+    [Tooltip("Heroes, in the order they appear in the party status window.")]
+    public List<BattleUnit> party = new List<BattleUnit>();
+    [Tooltip("Each encounter is a parent object whose child BattleUnits are the enemies. Fought top to bottom.")]
+    public List<GameObject> encounters = new List<GameObject>();
+
+    [Header("Shared inventory")]
+    public List<BattleItem> items = new List<BattleItem>();
+
+    [Header("Damage tuning")]
+    [Tooltip("Random +/- spread on damage and healing (0.1 = +/-10%).")]
+    [Range(0f, 0.5f)] public float damageVariance = 0.1f;
+    [Range(0f, 1f)] public float critChance = 0.08f;
+    public float critMultiplier = 1.75f;
+    [Tooltip("How much of the target's Defense is subtracted from physical damage.")]
+    public float physicalDefenseWeight = 0.5f;
+    [Tooltip("How much of the target's Defense is subtracted from magical damage.")]
+    public float magicalDefenseWeight = 0.25f;
+    [Tooltip("Damage multiplier while defending (0.5 = half damage).")]
+    [Range(0f, 1f)] public float defendDamageMultiplier = 0.5f;
+    [Tooltip("Random bonus added to Speed when ordering turns each round (0 = strict Speed order).")]
+    public float speedRandomness = 2f;
+
+    [Header("Between encounters")]
+    [Tooltip("Fraction of max HP/MP restored after each won battle.")]
+    [Range(0f, 1f)] public float recoverBetweenEncounters = 0.3f;
+    public bool reviveFallenBetweenEncounters = true;
+
+    [Header("Pacing (seconds)")]
+    public float introDelay = 1.2f;
+    public float pauseBetweenTurns = 0.45f;
+    public float enemyThinkTime = 0.5f;
+    public float cameraShakeOnCrit = 0.15f;
+
+    public int Round { get; private set; }
+    public int EncounterIndex { get; private set; }
+    public BattleUnit ActiveUnit { get; private set; }
+    public List<BattleUnit> Enemies { get; } = new List<BattleUnit>();
+    public List<BattleUnit> TurnQueue { get; } = new List<BattleUnit>();
+
+    BattleAction pendingAction;
+    bool waitingForContinue;
+    int totalTurns;
+    readonly List<int> startingItemCounts = new List<int>();
+    Vector3 cameraHome;
+
+    void Awake()
+    {
+        Instance = this;
+        if (ui == null) ui = FindFirstObjectByType<BattleUI>();
+
+        foreach (BattleItem item in items) startingItemCounts.Add(item.count);
+
+        Camera cam = Camera.main;
+        if (cam != null)
+        {
+            cameraHome = cam.transform.localPosition;
+            // Lets the mouse click/hover on character sprites.
+            if (cam.GetComponent<Physics2DRaycaster>() == null) cam.gameObject.AddComponent<Physics2DRaycaster>();
+        }
+    }
+
+    void Start()
+    {
+        StartCoroutine(RunGame());
+    }
+
+    // ================= Game flow =================
+
+    IEnumerator RunGame()
+    {
+        totalTurns = 0;
+        for (int i = 0; i < items.Count && i < startingItemCounts.Count; i++) items[i].count = startingItemCounts[i];
+        foreach (BattleUnit hero in party) if (hero != null) { hero.team = Team.Party; hero.ResetForBattle(true); }
+
+        for (int e = 0; e < encounters.Count; e++)
+        {
+            SetupEncounter(e);
+            ui.RefreshAll();
+            ui.ShowMessage(string.Join(", ", Enemies.Select(x => x.unitName)) + " appeared!");
+            yield return new WaitForSeconds(introDelay);
+
+            bool won = false;
+            yield return BattleLoop(result => won = result);
+
+            if (!won)
+            {
+                ui.ShowMessage("The party has fallen...");
+                yield return ShowResultAndWait("Defeat", $"The party fell in battle {e + 1} of {encounters.Count}.", "Try Again");
+                StartCoroutine(RunGame());
+                yield break;
+            }
+
+            foreach (BattleUnit hero in party) if (hero != null && hero.IsAlive) hero.TryTrigger(hero.victoryTrigger);
+            ui.ShowMessage("Victory!");
+
+            if (e < encounters.Count - 1)
+            {
+                RecoverParty();
+                ui.RefreshAll();
+                int pct = Mathf.RoundToInt(recoverBetweenEncounters * 100f);
+                yield return ShowResultAndWait("Victory!", $"Battle {e + 1} of {encounters.Count} cleared.\nThe party recovers {pct}% HP and MP.", "Next Battle");
+            }
+        }
+
+        yield return ShowResultAndWait("Prototype Cleared!", $"All {encounters.Count} battles won in {totalTurns} turns.", "Play Again");
+        StartCoroutine(RunGame());
+    }
+
+    void SetupEncounter(int index)
+    {
+        EncounterIndex = index;
+        Round = 0;
+        for (int i = 0; i < encounters.Count; i++)
+            if (encounters[i] != null) encounters[i].SetActive(i == index);
+
+        Enemies.Clear();
+        if (encounters[index] != null)
+            Enemies.AddRange(encounters[index].GetComponentsInChildren<BattleUnit>(true));
+
+        foreach (BattleUnit enemy in Enemies)
+        {
+            enemy.team = Team.Enemy;
+            enemy.gameObject.SetActive(true);
+            enemy.ResetForBattle(true);
+        }
+        foreach (BattleUnit hero in party) if (hero != null) hero.ResetForBattle(false);
+    }
+
+    void RecoverParty()
+    {
+        foreach (BattleUnit hero in party)
+        {
+            if (hero == null) continue;
+            if (!hero.IsAlive)
+            {
+                if (!reviveFallenBetweenEncounters) continue;
+                hero.currentHP = 1;
+            }
+            hero.ApplyHeal(Mathf.RoundToInt(hero.maxHP * recoverBetweenEncounters));
+            hero.ApplyMP(Mathf.RoundToInt(hero.maxMP * recoverBetweenEncounters));
+            hero.RefreshKOVisual(true);
+        }
+    }
+
+    IEnumerator ShowResultAndWait(string title, string body, string button)
+    {
+        waitingForContinue = true;
+        ui.ShowResult(title, body, button, () => waitingForContinue = false);
+        while (waitingForContinue) yield return null;
+    }
+
+    IEnumerator BattleLoop(System.Action<bool> done)
+    {
+        while (true)
+        {
+            Round++;
+            BuildTurnQueue();
+
+            while (TurnQueue.Count > 0)
+            {
+                BattleUnit unit = TurnQueue[0];
+                TurnQueue.RemoveAt(0);
+                if (unit == null || !unit.IsAlive) continue;
+
+                ActiveUnit = unit;
+                unit.isDefending = false; // Defend lasts until your next turn
+                ui.RefreshAll();
+
+                BattleAction action;
+                if (unit.team == Team.Party)
+                {
+                    pendingAction = null;
+                    ui.OpenCommandMenu(unit);
+                    while (pendingAction == null) yield return null;
+                    action = pendingAction;
+                    ui.CloseMenus();
+                }
+                else
+                {
+                    ui.ShowMessage($"{unit.unitName}'s turn");
+                    yield return new WaitForSeconds(enemyThinkTime);
+                    action = ChooseEnemyAction(unit);
+                }
+
+                if (action != null)
+                {
+                    totalTurns++;
+                    yield return ExecuteAction(action);
+                }
+
+                ActiveUnit = null;
+                ui.RefreshAll();
+
+                if (AllDown(Enemies)) { done(true); yield break; }
+                if (AllDown(party)) { done(false); yield break; }
+
+                yield return new WaitForSeconds(pauseBetweenTurns);
+            }
+        }
+    }
+
+    void BuildTurnQueue()
+    {
+        TurnQueue.Clear();
+        var order = party.Concat(Enemies)
+            .Where(u => u != null && u.IsAlive)
+            .Select(u => new { unit = u, key = u.speed + Random.Range(0f, speedRandomness) })
+            .OrderByDescending(x => x.key)
+            .Select(x => x.unit);
+        TurnQueue.AddRange(order);
+    }
+
+    static bool AllDown(List<BattleUnit> units)
+    {
+        foreach (BattleUnit u in units) if (u != null && u.IsAlive) return false;
+        return true;
+    }
+
+    // Called by the UI when the player finishes choosing.
+    public void SubmitAction(BattleAction action)
+    {
+        pendingAction = action;
+    }
+
+    // ================= Targeting helpers =================
+
+    public List<BattleUnit> Opponents(BattleUnit u) => u.team == Team.Party ? Enemies : party;
+    public List<BattleUnit> Allies(BattleUnit u) => u.team == Team.Party ? party : Enemies;
+
+    public static bool IsMultiTarget(TargetType t) => t == TargetType.AllOpponents || t == TargetType.AllAllies;
+
+    // Valid targets for an action. Revive only targets KO'd units; everything else only living ones.
+    public List<BattleUnit> GetCandidates(BattleUnit actor, TargetType type, SkillEffect effect)
+    {
+        List<BattleUnit> pool;
+        switch (type)
+        {
+            case TargetType.Self: pool = new List<BattleUnit> { actor }; break;
+            case TargetType.SingleOpponent:
+            case TargetType.AllOpponents: pool = Opponents(actor); break;
+            default: pool = Allies(actor); break;
+        }
+        bool wantKO = effect == SkillEffect.Revive;
+        return pool.Where(u => u != null && u.gameObject.activeInHierarchy && u.IsAlive != wantKO).ToList();
+    }
+
+    // ================= Enemy AI =================
+
+    BattleAction ChooseEnemyAction(BattleUnit enemy)
+    {
+        var usable = enemy.skills
+            .Where(s => s.mpCost <= enemy.currentMP && GetCandidates(enemy, s.target, s.effect).Count > 0)
+            // only heal when an ally is actually hurt
+            .Where(s => s.effect != SkillEffect.Heal ||
+                        GetCandidates(enemy, s.target, s.effect).Any(a => a.currentHP < a.maxHP * 0.6f))
+            .ToList();
+
+        BattleAction action = new BattleAction { actor = enemy };
+        if (usable.Count > 0 && Random.value < enemy.skillChance)
+        {
+            action.kind = ActionKind.Skill;
+            action.skill = usable[Random.Range(0, usable.Count)];
+            action.targets = PickAITargets(enemy, action.skill.target, action.skill.effect);
+        }
+        else
+        {
+            action.kind = ActionKind.Attack;
+            action.targets = PickAITargets(enemy, TargetType.SingleOpponent, SkillEffect.Damage);
+        }
+        return action.targets.Count > 0 ? action : null;
+    }
+
+    List<BattleUnit> PickAITargets(BattleUnit enemy, TargetType type, SkillEffect effect)
+    {
+        List<BattleUnit> c = GetCandidates(enemy, type, effect);
+        if (c.Count == 0 || IsMultiTarget(type)) return c;
+        if (effect == SkillEffect.Heal)
+            return new List<BattleUnit> { c.OrderBy(u => (float)u.currentHP / u.maxHP).First() };
+        if (effect == SkillEffect.Damage && Random.value < enemy.targetWeakestChance)
+            return new List<BattleUnit> { c.OrderBy(u => u.currentHP).First() };
+        return new List<BattleUnit> { c[Random.Range(0, c.Count)] };
+    }
+
+    // ================= Executing actions =================
+
+    IEnumerator ExecuteAction(BattleAction a)
+    {
+        BattleUnit actor = a.actor;
+        switch (a.kind)
+        {
+            case ActionKind.Defend:
+                actor.isDefending = true;
+                actor.TryTrigger(actor.defendTrigger);
+                ui.ShowMessage($"{actor.unitName} is defending.");
+                ui.SpawnPopup(actor, "Defend", ui.infoColor, false);
+                yield return actor.SmallHop();
+                yield return new WaitForSeconds(0.4f);
+                break;
+
+            case ActionKind.Attack:
+                ui.ShowMessage($"{actor.unitName} attacks!");
+                yield return PerformEffect(actor, ValidTargets(actor, a.targets, TargetType.SingleOpponent, SkillEffect.Damage),
+                    SkillEffect.Damage, 100, false, false, actor.attackTrigger);
+                break;
+
+            case ActionKind.Skill:
+                actor.currentMP = Mathf.Max(0, actor.currentMP - a.skill.mpCost);
+                ui.ShowMessage($"{actor.unitName}: {a.skill.skillName}");
+                ui.RefreshAll();
+                yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.skill.target, a.skill.effect),
+                    a.skill.effect, a.skill.power, a.skill.magical, false, a.skill.animatorTrigger);
+                break;
+
+            case ActionKind.Item:
+                a.item.count = Mathf.Max(0, a.item.count - 1);
+                ui.ShowMessage($"{actor.unitName} uses {a.item.itemName}.");
+                yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.item.target, a.item.effect),
+                    a.item.effect, a.item.amount, true, true, actor.itemTrigger);
+                break;
+        }
+    }
+
+    // If a chosen single target is no longer valid, retarget someone valid on the same side.
+    List<BattleUnit> ValidTargets(BattleUnit actor, List<BattleUnit> chosen, TargetType type, SkillEffect effect)
+    {
+        List<BattleUnit> valid = GetCandidates(actor, type, effect);
+        if (IsMultiTarget(type)) return valid;
+        List<BattleUnit> kept = chosen.Where(u => valid.Contains(u)).ToList();
+        if (kept.Count == 0 && valid.Count > 0) kept.Add(valid[Random.Range(0, valid.Count)]);
+        return kept;
+    }
+
+    IEnumerator PerformEffect(BattleUnit actor, List<BattleUnit> targets, SkillEffect effect,
+                              int power, bool magical, bool flatAmount, string trigger)
+    {
+        bool physical = effect == SkillEffect.Damage && !magical;
+        float dir = targets.Count > 0 ? Mathf.Sign(targets[0].transform.position.x - actor.transform.position.x) : 0f;
+
+        actor.TryTrigger(trigger);
+        if (physical) yield return actor.StepForward(dir);
+        else yield return actor.SmallHop();
+        yield return new WaitForSeconds(0.1f);
+
+        foreach (BattleUnit t in targets)
+        {
+            switch (effect)
+            {
+                case SkillEffect.Damage:
+                {
+                    bool crit;
+                    int dmg = RollDamage(actor, t, power, magical, flatAmount, out crit);
+                    t.ApplyDamage(dmg);
+                    ui.SpawnPopup(t, dmg.ToString(), crit ? ui.critColor : ui.damageColor, crit);
+                    StartCoroutine(t.HitReaction());
+                    if (crit) StartCoroutine(ShakeCamera(cameraShakeOnCrit));
+                    if (!t.IsAlive) t.OnKnockedOut();
+                    break;
+                }
+                case SkillEffect.Heal:
+                {
+                    int amount = flatAmount ? power : ScaledAmount(actor.magic, power);
+                    int healed = t.ApplyHeal(amount);
+                    ui.SpawnPopup(t, healed.ToString(), ui.healColor, false);
+                    break;
+                }
+                case SkillEffect.RestoreMP:
+                {
+                    int amount = flatAmount ? power : ScaledAmount(actor.magic, power);
+                    int restored = t.ApplyMP(amount);
+                    ui.SpawnPopup(t, restored + " MP", ui.mpColor, false);
+                    break;
+                }
+                case SkillEffect.Revive:
+                    t.Revive(power);
+                    ui.SpawnPopup(t, "Revived", ui.healColor, false);
+                    break;
+            }
+        }
+
+        ui.RefreshAll();
+        yield return new WaitForSeconds(0.35f);
+        if (physical) yield return actor.StepBack();
+    }
+
+    int ScaledAmount(int stat, int power)
+    {
+        float v = stat * power / 100f * Random.Range(1f - damageVariance, 1f + damageVariance);
+        return Mathf.Max(1, Mathf.RoundToInt(v));
+    }
+
+    int RollDamage(BattleUnit user, BattleUnit target, int power, bool magical, bool flatAmount, out bool crit)
+    {
+        crit = false;
+        float raw;
+        if (flatAmount)
+        {
+            raw = power;
+        }
+        else
+        {
+            float stat = magical ? user.magic : user.attack;
+            raw = stat * power / 100f * Random.Range(1f - damageVariance, 1f + damageVariance);
+            raw -= target.defense * (magical ? magicalDefenseWeight : physicalDefenseWeight);
+            crit = !magical && Random.value < critChance;
+            if (crit) raw *= critMultiplier;
+        }
+        if (target.isDefending) raw *= defendDamageMultiplier;
+        return Mathf.Max(1, Mathf.RoundToInt(raw));
+    }
+
+    IEnumerator ShakeCamera(float amount)
+    {
+        Camera cam = Camera.main;
+        if (cam == null || amount <= 0f) yield break;
+        float t = 0f, duration = 0.2f;
+        while (t < duration)
+        {
+            t += Time.deltaTime;
+            Vector2 offset = Random.insideUnitCircle * amount * (1f - t / duration);
+            cam.transform.localPosition = cameraHome + new Vector3(offset.x, offset.y, 0f);
+            yield return null;
+        }
+        cam.transform.localPosition = cameraHome;
+    }
+}
