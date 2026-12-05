@@ -1,0 +1,7605 @@
+fileFormatVersion: 2
+guid: c666a25f05442a644bd5c625ca9b13dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8041011019539248933
+    second: Warrior_P3_0
+  - first:
+      213: 8692955405623227720
+    second: Warrior_P3_1
+  - first:
+      213: 8561622364866120801
+    second: Warrior_P3_2
+  - first:
+      213: -8251759860813761386
+    second: Warrior_P3_3
+  - first:
+      213: 7619263191693768399
+    second: Warrior_P3_4
+  - first:
+      213: -7892934724465305904
+    second: Warrior_P3_5
+  - first:
+      213: -7589513576927569437
+    second: Warrior_P3_6
+  - first:
+      213: 312724803540775123
+    second: Warrior_P3_7
+  - first:
+      213: -9028357408056068138
+    second: Warrior_P3_8
+  - first:
+      213: 6157950029470618316
+    second: Warrior_P3_9
+  - first:
+      213: 1591366082765696622
+    second: Warrior_P3_10
+  - first:
+      213: 5929208388009952571
+    second: Warrior_P3_11
+  - first:
+      213: -6752950211135233006
+    second: Warrior_P3_12
+  - first:
+      213: 2684083612996625947
+    second: Warrior_P3_13
+  - first:
+      213: -1640059391922862060
+    second: Warrior_P3_14
+  - first:
+      213: -5772905920368337048
+    second: Warrior_P3_15
+  - first:
+      213: 5534414962504390993
+    second: Warrior_P3_16
+  - first:
+      213: -6699801159099362440
+    second: Warrior_P3_17
+  - first:
+      213: -8055792832960905563
+    second: Warrior_P3_18
+  - first:
+      213: 2254737765837321442
+    second: Warrior_P3_19
+  - first:
+      213: 8244217260419203553
+    second: Warrior_P3_20
+  - first:
+      213: -5173641772353395912
+    second: Warrior_P3_21
+  - first:
+      213: -9121554109716481586
+    second: Warrior_P3_22
+  - first:
+      213: -4106744500569179033
+    second: Warrior_P3_23
+  - first:
+      213: -4696947517993175760
+    second: Warrior_P3_24
+  - first:
+      213: -8087119837791354093
+    second: Warrior_P3_25
+  - first:
+      213: 7700677334862771457
+    second: Warrior_P3_26
+  - first:
+      213: 5778404272779688537
+    second: Warrior_P3_27
+  - first:
+      213: -3135416396194210542
+    second: Warrior_P3_28
+  - first:
+      213: 7157377924666655541
+    second: Warrior_P3_29
+  - first:
+      213: 9154534410753867965
+    second: Warrior_P3_30
+  - first:
+      213: -4679341283836337721
+    second: Warrior_P3_31
+  - first:
+      213: 1516461412080650017
+    second: Warrior_P3_32
+  - first:
+      213: -6278350991203453862
+    second: Warrior_P3_33
+  - first:
+      213: 4080081731348637310
+    second: Warrior_P3_34
+  - first:
+      213: 816491735272095142
+    second: Warrior_P3_35
+  - first:
+      213: 8335703469245366698
+    second: Warrior_P3_36
+  - first:
+      213: 5040467474708857187
+    second: Warrior_P3_37
+  - first:
+      213: -7863842928863704848
+    second: Warrior_P3_38
+  - first:
+      213: 7854517796707185416
+    second: Warrior_P3_39
+  - first:
+      213: -3417442308810154574
+    second: Warrior_P3_40
+  - first:
+      213: -7274674378199891456
+    second: Warrior_P3_41
+  - first:
+      213: 4941138060494232023
+    second: Warrior_P3_42
+  - first:
+      213: 2029923269614354434
+    second: Warrior_P3_43
+  - first:
+      213: -4704840219959621025
+    second: Warrior_P3_44
+  - first:
+      213: 8148146158888177033
+    second: Warrior_P3_45
+  - first:
+      213: 9151096425522148489
+    second: Warrior_P3_46
+  - first:
+      213: 7618981821838698310
+    second: Warrior_P3_47
+  - first:
+      213: 1307667403364478255
+    second: Warrior_P3_48
+  - first:
+      213: -6572296222865653696
+    second: Warrior_P3_49
+  - first:
+      213: 9119900556911941948
+    second: Warrior_P3_50
+  - first:
+      213: -7142257313973878943
+    second: Warrior_P3_51
+  - first:
+      213: -4441322567148829837
+    second: Warrior_P3_52
+  - first:
+      213: 4332826968952495660
+    second: Warrior_P3_53
+  - first:
+      213: 4851483754224627008
+    second: Warrior_P3_54
+  - first:
+      213: 9181340386778627676
+    second: Warrior_P3_55
+  - first:
+      213: -7006961346558466596
+    second: Warrior_P3_56
+  - first:
+      213: -4612653938628188606
+    second: Warrior_P3_57
+  - first:
+      213: -6659145924045630401
+    second: Warrior_P3_58
+  - first:
+      213: 3924152641893827011
+    second: Warrior_P3_59
+  - first:
+      213: -7159854763983700739
+    second: Warrior_P3_60
+  - first:
+      213: 6234843276411888501
+    second: Warrior_P3_61
+  - first:
+      213: -1659909273812935864
+    second: Warrior_P3_62
+  - first:
+      213: -6652049880777656891
+    second: Warrior_P3_63
+  - first:
+      213: 4826181410698438958
+    second: Warrior_P3_64
+  - first:
+      213: 1137140149584393958
+    second: Warrior_P3_65
+  - first:
+      213: -8409009963158443373
+    second: Warrior_P3_66
+  - first:
+      213: 8486966861473588679
+    second: Warrior_P3_67
+  - first:
+      213: -4621529112445895982
+    second: Warrior_P3_68
+  - first:
+      213: 8040066034491632131
+    second: Warrior_P3_69
+  - first:
+      213: 4674726922334221026
+    second: Warrior_P3_70
+  - first:
+      213: -2718914889644886355
+    second: Warrior_P3_71
+  - first:
+      213: -1694590921194553590
+    second: Warrior_P3_72
+  - first:
+      213: 5786918264497408518
+    second: Warrior_P3_73
+  - first:
+      213: 2834448023698570083
+    second: Warrior_P3_74
+  - first:
+      213: -8914262613967959033
+    second: Warrior_P3_75
+  - first:
+      213: -9162758854059739237
+    second: Warrior_P3_76
+  - first:
+      213: 1124312050132370860
+    second: Warrior_P3_77
+  - first:
+      213: 7401564026190895982
+    second: Warrior_P3_78
+  - first:
+      213: -2320131608064819464
+    second: Warrior_P3_79
+  - first:
+      213: 9136402127288888135
+    second: Warrior_P3_80
+  - first:
+      213: -3403325802270190594
+    second: Warrior_P3_81
+  - first:
+      213: 6233923892361011590
+    second: Warrior_P3_82
+  - first:
+      213: 65241145689442292
+    second: Warrior_P3_83
+  - first:
+      213: 651152883276793664
+    second: Warrior_P3_84
+  - first:
+      213: -658743349153967966
+    second: Warrior_P3_85
+  - first:
+      213: 3645727500768071158
+    second: Warrior_P3_86
+  - first:
+      213: -5124081070873717900
+    second: Warrior_P3_87
+  - first:
+      213: 1571366892084059661
+    second: Warrior_P3_88
+  - first:
+      213: -1809978542615428176
+    second: Warrior_P3_89
+  - first:
+      213: -7226829793921053710
+    second: Warrior_P3_90
+  - first:
+      213: 3397455995029848675
+    second: Warrior_P3_91
+  - first:
+      213: 8496814089890376140
+    second: Warrior_P3_92
+  - first:
+      213: 445179794425483090
+    second: Warrior_P3_93
+  - first:
+      213: -7031600300185764516
+    second: Warrior_P3_94
+  - first:
+      213: -2247054561113399129
+    second: Warrior_P3_95
+  - first:
+      213: 4395883635053376308
+    second: Warrior_P3_96
+  - first:
+      213: -7262161199520243300
+    second: Warrior_P3_97
+  - first:
+      213: -6788199802279330509
+    second: Warrior_P3_98
+  - first:
+      213: -2743151117825743848
+    second: Warrior_P3_99
+  - first:
+      213: -8175087723398390273
+    second: Warrior_P3_100
+  - first:
+      213: -3492126251732737347
+    second: Warrior_P3_101
+  - first:
+      213: -3434397388424712364
+    second: Warrior_P3_102
+  - first:
+      213: 1842567489142271980
+    second: Warrior_P3_103
+  - first:
+      213: 8035806828085706315
+    second: Warrior_P3_104
+  - first:
+      213: -1868564718147280189
+    second: Warrior_P3_105
+  - first:
+      213: -6512788770609586531
+    second: Warrior_P3_106
+  - first:
+      213: -7267874579944512258
+    second: Warrior_P3_107
+  - first:
+      213: 8828684948798151735
+    second: Warrior_P3_108
+  - first:
+      213: -2531999391218776890
+    second: Warrior_P3_109
+  - first:
+      213: 9211866317774299592
+    second: Warrior_P3_110
+  - first:
+      213: -3078045683130747
+    second: Warrior_P3_111
+  - first:
+      213: 6831388892940489740
+    second: Warrior_P3_112
+  - first:
+      213: 3711676128569611238
+    second: Warrior_P3_113
+  - first:
+      213: -9108612872024635872
+    second: Warrior_P3_114
+  - first:
+      213: 7974686129864751488
+    second: Warrior_P3_115
+  - first:
+      213: 7593509249290960971
+    second: Warrior_P3_116
+  - first:
+      213: -277649408750214077
+    second: Warrior_P3_117
+  - first:
+      213: 6767961322103665587
+    second: Warrior_P3_118
+  - first:
+      213: 7338824074050931514
+    second: Warrior_P3_119
+  - first:
+      213: -6393439131072858751
+    second: Warrior_P3_120
+  - first:
+      213: 2005449170721674970
+    second: Warrior_P3_121
+  - first:
+      213: -5100903520341100740
+    second: Warrior_P3_122
+  - first:
+      213: -6250875302750999608
+    second: Warrior_P3_123
+  - first:
+      213: -6411358657215792827
+    second: Warrior_P3_124
+  - first:
+      213: 5958515651066667399
+    second: Warrior_P3_125
+  - first:
+      213: 6174234091361216300
+    second: Warrior_P3_126
+  - first:
+      213: 5943364929544265968
+    second: Warrior_P3_127
+  - first:
+      213: 4192036114984436539
+    second: Warrior_P3_128
+  - first:
+      213: -7739561854125616843
+    second: Warrior_P3_129
+  - first:
+      213: -7884584040310431769
+    second: Warrior_P3_130
+  - first:
+      213: 6967664568418958913
+    second: Warrior_P3_131
+  - first:
+      213: 6212657402740062268
+    second: Warrior_P3_132
+  - first:
+      213: -8233185994496656226
+    second: Warrior_P3_133
+  - first:
+      213: 7009590792582981302
+    second: Warrior_P3_134
+  - first:
+      213: -4266874992767468997
+    second: Warrior_P3_135
+  - first:
+      213: 100205265390774586
+    second: Warrior_P3_136
+  - first:
+      213: 38371502608792034
+    second: Warrior_P3_137
+  - first:
+      213: -3220931449286988763
+    second: Warrior_P3_138
+  - first:
+      213: 5716598119048601427
+    second: Warrior_P3_139
+  - first:
+      213: 5569303655932444951
+    second: Warrior_P3_140
+  - first:
+      213: 7424519812093050874
+    second: Warrior_P3_141
+  - first:
+      213: -5048973241820397036
+    second: Warrior_P3_142
+  - first:
+      213: -4695031955792558173
+    second: Warrior_P3_143
+  - first:
+      213: -6327274504676188211
+    second: Warrior_P3_144
+  - first:
+      213: 2742419579559513333
+    second: Warrior_P3_145
+  - first:
+      213: 2630786447443878958
+    second: Warrior_P3_146
+  - first:
+      213: -7472521023393051688
+    second: Warrior_P3_147
+  - first:
+      213: 7997890036066523750
+    second: Warrior_P3_148
+  - first:
+      213: 1462083427058719082
+    second: Warrior_P3_149
+  - first:
+      213: 7595586703720260575
+    second: Warrior_P3_150
+  - first:
+      213: -1995293353963300105
+    second: Warrior_P3_151
+  - first:
+      213: 4119614423778975539
+    second: Warrior_P3_152
+  - first:
+      213: 836179796769531900
+    second: Warrior_P3_153
+  - first:
+      213: 948457513228249210
+    second: Warrior_P3_154
+  - first:
+      213: -1814385255881458655
+    second: Warrior_P3_155
+  - first:
+      213: 900329538427082052
+    second: Warrior_P3_156
+  - first:
+      213: 3778927723528462373
+    second: Warrior_P3_157
+  - first:
+      213: 7357096675290498629
+    second: Warrior_P3_158
+  - first:
+      213: 6020136299723447560
+    second: Warrior_P3_159
+  - first:
+      213: -3835594195759608648
+    second: Warrior_P3_160
+  - first:
+      213: 6031778124833908564
+    second: Warrior_P3_161
+  - first:
+      213: 6626154539575494337
+    second: Warrior_P3_162
+  - first:
+      213: -4384684661280075878
+    second: Warrior_P3_163
+  - first:
+      213: 592561233583696380
+    second: Warrior_P3_164
+  - first:
+      213: -1107104847483251251
+    second: Warrior_P3_165
+  - first:
+      213: 5235251249669233680
+    second: Warrior_P3_166
+  - first:
+      213: -2009274277761771645
+    second: Warrior_P3_167
+  - first:
+      213: 3184243973207458963
+    second: Warrior_P3_168
+  - first:
+      213: -3570490754826873334
+    second: Warrior_P3_169
+  - first:
+      213: 1576135898268873620
+    second: Warrior_P3_170
+  - first:
+      213: -4096886492252978194
+    second: Warrior_P3_171
+  - first:
+      213: -8306770555330108336
+    second: Warrior_P3_172
+  - first:
+      213: 1802509378939418558
+    second: Warrior_P3_173
+  - first:
+      213: 5912558724481751583
+    second: Warrior_P3_174
+  - first:
+      213: -8372594362132139992
+    second: Warrior_P3_175
+  - first:
+      213: -6412434331024110860
+    second: Warrior_P3_176
+  - first:
+      213: 761060766297091918
+    second: Warrior_P3_177
+  - first:
+      213: -5592440068792218327
+    second: Warrior_P3_178
+  - first:
+      213: 8488368070734743036
+    second: Warrior_P3_179
+  - first:
+      213: 4744936538422464635
+    second: Warrior_P3_180
+  - first:
+      213: 3841592101022895783
+    second: Warrior_P3_181
+  - first:
+      213: 1003099476096060670
+    second: Warrior_P3_182
+  - first:
+      213: 279668522330955703
+    second: Warrior_P3_183
+  - first:
+      213: -3555468356248008634
+    second: Warrior_P3_184
+  - first:
+      213: 7419989309258571865
+    second: Warrior_P3_185
+  - first:
+      213: 8607088671627689514
+    second: Warrior_P3_186
+  - first:
+      213: 5697753355260335326
+    second: Warrior_P3_187
+  - first:
+      213: -5791396489439322667
+    second: Warrior_P3_188
+  - first:
+      213: 118967509718984533
+    second: Warrior_P3_189
+  - first:
+      213: -3801329614545649098
+    second: Warrior_P3_190
+  - first:
+      213: -279145320538311043
+    second: Warrior_P3_191
+  - first:
+      213: 4178159376941167356
+    second: Warrior_P3_192
+  - first:
+      213: -767311759431921890
+    second: Warrior_P3_193
+  - first:
+      213: 6903920502474170948
+    second: Warrior_P3_194
+  - first:
+      213: 1839635035354199687
+    second: Warrior_P3_195
+  - first:
+      213: 3340371393733262809
+    second: Warrior_P3_196
+  - first:
+      213: 4655976686348596910
+    second: Warrior_P3_197
+  - first:
+      213: -5919597200270015257
+    second: Warrior_P3_198
+  - first:
+      213: 7478681510128634873
+    second: Warrior_P3_199
+  - first:
+      213: -1296564135755354522
+    second: Warrior_P3_200
+  - first:
+      213: 6133903176250143264
+    second: Warrior_P3_201
+  - first:
+      213: -2761870278896045912
+    second: Warrior_P3_202
+  - first:
+      213: -3982282822458987387
+    second: Warrior_P3_203
+  - first:
+      213: 2982825573498206137
+    second: Warrior_P3_204
+  - first:
+      213: 166205917629928329
+    second: Warrior_P3_205
+  - first:
+      213: 1086256721840470481
+    second: Warrior_P3_206
+  - first:
+      213: 1586584886348933333
+    second: Warrior_P3_207
+  - first:
+      213: 7638603988600445532
+    second: Warrior_P3_208
+  - first:
+      213: 2378262784868458366
+    second: Warrior_P3_209
+  - first:
+      213: -1914661656730184461
+    second: Warrior_P3_210
+  - first:
+      213: -5600590960873278079
+    second: Warrior_P3_211
+  - first:
+      213: 6247396339469853692
+    second: Warrior_P3_212
+  - first:
+      213: -5094269286670195647
+    second: Warrior_P3_213
+  - first:
+      213: 8419673512185900962
+    second: Warrior_P3_214
+  - first:
+      213: -1777551109113452127
+    second: Warrior_P3_215
+  - first:
+      213: -3184668911598296071
+    second: Warrior_P3_216
+  - first:
+      213: -666815534678877966
+    second: Warrior_P3_217
+  - first:
+      213: -1621171289030796125
+    second: Warrior_P3_218
+  - first:
+      213: -581998708164940936
+    second: Warrior_P3_219
+  - first:
+      213: 4318397622220366594
+    second: Warrior_P3_220
+  - first:
+      213: -47105808332584546
+    second: Warrior_P3_221
+  - first:
+      213: -6617469206871459546
+    second: Warrior_P3_222
+  - first:
+      213: -3615403187681045940
+    second: Warrior_P3_223
+  - first:
+      213: 8049756931538654072
+    second: Warrior_P3_224
+  - first:
+      213: 3406415249112021920
+    second: Warrior_P3_225
+  - first:
+      213: -2841433827021713936
+    second: Warrior_P3_226
+  - first:
+      213: -8749199583396631169
+    second: Warrior_P3_227
+  - first:
+      213: 2873592700482653870
+    second: Warrior_P3_228
+  - first:
+      213: -50501255584128795
+    second: Warrior_P3_229
+  - first:
+      213: 6430461149744370523
+    second: Warrior_P3_230
+  - first:
+      213: 7433504733296515685
+    second: Warrior_P3_231
+  - first:
+      213: -7031910309863516035
+    second: Warrior_P3_232
+  - first:
+      213: 6382743664305292866
+    second: Warrior_P3_233
+  - first:
+      213: 1347499864246492483
+    second: Warrior_P3_234
+  - first:
+      213: 416371911101522465
+    second: Warrior_P3_235
+  - first:
+      213: 6901247782385671980
+    second: Warrior_P3_236
+  - first:
+      213: 4636118792945166082
+    second: Warrior_P3_237
+  - first:
+      213: 7149479003626824297
+    second: Warrior_P3_238
+  - first:
+      213: -3543947806917542317
+    second: Warrior_P3_239
+  - first:
+      213: 4436438120722788799
+    second: Warrior_P3_240
+  - first:
+      213: -2423997510892583097
+    second: Warrior_P3_241
+  - first:
+      213: 8171740830398658822
+    second: Warrior_P3_242
+  - first:
+      213: 4129088960018901800
+    second: Warrior_P3_243
+  - first:
+      213: 8975102671849226158
+    second: Warrior_P3_244
+  - first:
+      213: 8137564841459091753
+    second: Warrior_P3_245
+  - first:
+      213: 6751787473670565165
+    second: Warrior_P3_246
+  - first:
+      213: 7879550191955726421
+    second: Warrior_P3_247
+  - first:
+      213: -1181887703781338995
+    second: Warrior_P3_248
+  - first:
+      213: -4974223501155933772
+    second: Warrior_P3_249
+  - first:
+      213: 3014480001659764669
+    second: Warrior_P3_250
+  - first:
+      213: 7929121280259786112
+    second: Warrior_P3_251
+  - first:
+      213: -6132383189556831825
+    second: Warrior_P3_252
+  - first:
+      213: 6218073851302942792
+    second: Warrior_P3_253
+  - first:
+      213: -7621900340608658374
+    second: Warrior_P3_254
+  - first:
+      213: 2867491691108554713
+    second: Warrior_P3_255
+  - first:
+      213: -8174268991904374295
+    second: Warrior_P3_256
+  - first:
+      213: -3950417129964995477
+    second: Warrior_P3_257
+  - first:
+      213: 4253208224876333771
+    second: Warrior_P3_258
+  - first:
+      213: 6144951174849579438
+    second: Warrior_P3_259
+  - first:
+      213: -417975430207615650
+    second: Warrior_P3_260
+  - first:
+      213: 2769153617910594574
+    second: Warrior_P3_261
+  - first:
+      213: -1487155295782656916
+    second: Warrior_P3_262
+  - first:
+      213: 7910074237308114113
+    second: Warrior_P3_263
+  - first:
+      213: 7508322282104863062
+    second: Warrior_P3_264
+  - first:
+      213: -6641163415339518112
+    second: Warrior_P3_265
+  - first:
+      213: 3450275010662249212
+    second: Warrior_P3_266
+  - first:
+      213: 4327951924655647307
+    second: Warrior_P3_267
+  - first:
+      213: -6236290084158143681
+    second: Warrior_P3_268
+  - first:
+      213: 272864708230489495
+    second: Warrior_P3_269
+  - first:
+      213: -2550913212813010050
+    second: Warrior_P3_270
+  - first:
+      213: -7008411305021378946
+    second: Warrior_P3_271
+  - first:
+      213: -1047174815402205900
+    second: Warrior_P3_272
+  - first:
+      213: -3997065120682900644
+    second: Warrior_P3_273
+  - first:
+      213: -954237566407082991
+    second: Warrior_P3_274
+  - first:
+      213: 7418061380808365656
+    second: Warrior_P3_275
+  - first:
+      213: -5012158706624062270
+    second: Warrior_P3_276
+  - first:
+      213: -5578082182420623456
+    second: Warrior_P3_277
+  - first:
+      213: -1325677875325940153
+    second: Warrior_P3_278
+  - first:
+      213: 6493540018075319948
+    second: Warrior_P3_279
+  - first:
+      213: 666042828497392336
+    second: Warrior_P3_280
+  - first:
+      213: -4406047907232168349
+    second: Warrior_P3_281
+  - first:
+      213: 102224083748669457
+    second: Warrior_P3_282
+  - first:
+      213: -8163990596420008263
+    second: Warrior_P3_283
+  - first:
+      213: 663347321616371797
+    second: Warrior_P3_284
+  - first:
+      213: -376293365091707873
+    second: Warrior_P3_285
+  - first:
+      213: 758447545073379092
+    second: Warrior_P3_286
+  - first:
+      213: -3930179795335026985
+    second: Warrior_P3_287
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warrior_P3_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 3024
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52773ae4be8679f60800000000000000
+      internalID: 8041011019539248933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 3024
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845fb7852e493a870800000000000000
+      internalID: 8692955405623227720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 3024
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c82eeed2ef0d670800000000000000
+      internalID: 8561622364866120801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 3024
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6947e54502cdb7d80800000000000000
+      internalID: -8251759860813761386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 3024
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6bd17118f0db960800000000000000
+      internalID: 7619263191693768399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 3024
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d656e8cfa9a67290800000000000000
+      internalID: -7892934724465305904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 3024
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e95a3ddc91aca690800000000000000
+      internalID: -7589513576927569437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 3024
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0708b4d85075400800000000000000
+      internalID: 312724803540775123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2960
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d73d8b85c4d4b280800000000000000
+      internalID: -9028357408056068138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2960
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2d333fcee657550800000000000000
+      internalID: 6157950029470618316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2960
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6eaad6550ba51610800000000000000
+      internalID: 1591366082765696622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2960
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3589965d97c84250800000000000000
+      internalID: 5929208388009952571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2960
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214a267cf83b842a0800000000000000
+      internalID: -6752950211135233006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_13
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2960
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b166c1c33d7cf3520800000000000000
+      internalID: 2684083612996625947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_14
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2960
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41805e52ca65d39e0800000000000000
+      internalID: -1640059391922862060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_15
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2960
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f12bec6a482efa0800000000000000
+      internalID: -5772905920368337048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2896
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1595ea7f5113ecc40800000000000000
+      internalID: 5534414962504390993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_17
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873d126c7568503a0800000000000000
+      internalID: -6699801159099362440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_18
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae3a3f8913143090800000000000000
+      internalID: -8055792832960905563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4346a4d007a4f10800000000000000
+      internalID: 2254737765837321442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 2896
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e14e6a2be7596270800000000000000
+      internalID: 8244217260419203553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_21
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2896
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833e0cb18388338b0800000000000000
+      internalID: -5173641772353395912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_22
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec938d28ddab96180800000000000000
+      internalID: -9121554109716481586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_23
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cf84c92a9e107c0800000000000000
+      internalID: -4106744500569179033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2832
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0353d5d2e1711deb0800000000000000
+      internalID: -4696947517993175760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_25
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2832
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3138e6cda57c4cf80800000000000000
+      internalID: -8087119837791354093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2832
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105b5627c3d4eda60800000000000000
+      internalID: 7700677334862771457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_27
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2832
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95af1af1214013050800000000000000
+      internalID: 5778404272779688537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_28
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2832
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d98e95663cc74d0800000000000000
+      internalID: -3135416396194210542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2832
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5338af21d4d145360800000000000000
+      internalID: 7157377924666655541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_30
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2832
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db003153b807b0f70800000000000000
+      internalID: 9154534410753867965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_31
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2832
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16d1205e3af0fb0800000000000000
+      internalID: -4679341283836337721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_32
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2768
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12787a6ae9d8b0510800000000000000
+      internalID: 1516461412080650017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_33
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2769
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54b812a901ded8a0800000000000000
+      internalID: -6278350991203453862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2770
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76a89ba7bc5f9830800000000000000
+      internalID: 4080081731348637310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_35
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2771
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad7fe248e2c45b00800000000000000
+      internalID: 816491735272095142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2768
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa18c5d042e5ea370800000000000000
+      internalID: 8335703469245366698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2769
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3618ee3767653f540800000000000000
+      internalID: 5040467474708857187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_38
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2770
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f88c9745840ed290800000000000000
+      internalID: -7863842928863704848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_39
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2771
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80337b2325ad00d60800000000000000
+      internalID: 7854517796707185416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_40
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2704
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bddaf6935ec290d0800000000000000
+      internalID: -3417442308810154574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2704
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00282c6223a2b0b90800000000000000
+      internalID: -7274674378199891456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_42
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2704
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9dbe103e2729440800000000000000
+      internalID: 4941138060494232023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_43
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2704
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200c9ae657cbb2c10800000000000000
+      internalID: 2029923269614354434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_44
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2704
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a065c4fbc05beb0800000000000000
+      internalID: -4704840219959621025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_45
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2704
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d4e72c2c7041170800000000000000
+      internalID: 8148146158888177033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_46
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2704
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9843894e6b93ffe70800000000000000
+      internalID: 9151096425522148489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_47
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2704
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647aad0999f0cb960800000000000000
+      internalID: 7618981821838698310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_48
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2641
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2da5e53394c52210800000000000000
+      internalID: 1307667403364478255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040837528638ac4a0800000000000000
+      internalID: -6572296222865653696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_50
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c399f99bc35609e70800000000000000
+      internalID: 9119900556911941948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_51
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fb62270da91ec90800000000000000
+      internalID: -7142257313973878943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_52
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2641
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3730b2408a04d52c0800000000000000
+      internalID: -4441322567148829837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_53
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e55a50c2b412c30800000000000000
+      internalID: 4332826968952495660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d232c25cee35340800000000000000
+      internalID: 4851483754224627008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_55
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e33ebdf6caa6f70800000000000000
+      internalID: 9181340386778627676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_56
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2576
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd56d7f97c542ce90800000000000000
+      internalID: -7006961346558466596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_57
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2576
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246a2448eaf8cffb0800000000000000
+      internalID: -4612653938628188606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_58
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2576
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3415c15016f593a0800000000000000
+      internalID: -6659145924045630401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_59
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2576
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c10e786904657630800000000000000
+      internalID: 3924152641893827011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_60
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2576
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcfc55d60613ac90800000000000000
+      internalID: -7159854763983700739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_61
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2576
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57363c02dec968650800000000000000
+      internalID: 6234843276411888501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_62
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2576
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bd00f5f41d6f8e0800000000000000
+      internalID: -1659909273812935864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_63
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2576
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c57114a0eb2fa3a0800000000000000
+      internalID: -6652049880777656891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_64
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2511
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29264e3c6a0af240800000000000000
+      internalID: 4826181410698438958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_65
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2512
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6ffc3f0fee7cf00800000000000000
+      internalID: 1137140149584393958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_66
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2516
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a6839cdf13d4b80800000000000000
+      internalID: -8409009963158443373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_67
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2517
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c525a60563c7c570800000000000000
+      internalID: 8486966861473588679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_68
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2511
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da398512c70ddfb0800000000000000
+      internalID: -4621529112445895982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_69
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2512
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30aae84d57d049f60800000000000000
+      internalID: 8040066034491632131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_70
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2516
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2bfab3e57ffd040800000000000000
+      internalID: 4674726922334221026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_71
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2517
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da632343059744ad0800000000000000
+      internalID: -2718914889644886355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2449
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fb896198a9b78e0800000000000000
+      internalID: -1694590921194553590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_73
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2449
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a869b40834f4050800000000000000
+      internalID: 5786918264497408518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2448
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b7cd2c57bf55720800000000000000
+      internalID: 2834448023698570083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2448
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c05e3e16d2a4480800000000000000
+      internalID: -8914262613967959033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2449
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97343d5e5757d080800000000000000
+      internalID: -9162758854059739237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_77
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2449
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5c4dc4adb5a9f00800000000000000
+      internalID: 1124312050132370860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2448
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b1b634443a7b660800000000000000
+      internalID: 7401564026190895982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_79
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 2448
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fef325589c3dcfd0800000000000000
+      internalID: -2320131608064819464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_80
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2381
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b6d2af3550bce70800000000000000
+      internalID: 9136402127288888135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_81
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2383
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef393c4e635f4c0d0800000000000000
+      internalID: -3403325802270190594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_82
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2381
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681aff850c8538650800000000000000
+      internalID: 6233923892361011590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_83
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2381
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f70f81f978c7e000800000000000000
+      internalID: 65241145689442292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_84
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2381
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0474f2ee81c590900800000000000000
+      internalID: 651152883276793664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_85
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2383
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0d6830a6cabd6f0800000000000000
+      internalID: -658743349153967966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_86
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2381
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd472798d9389230800000000000000
+      internalID: 3645727500768071158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_87
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2381
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473d4422a6b93e8b0800000000000000
+      internalID: -5124081070873717900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_88
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2321
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eda76ecdd9ec510800000000000000
+      internalID: 1571366892084059661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_89
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2321
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3045cea1aa1e6e0800000000000000
+      internalID: -1809978542615428176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_90
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2320
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb4021879425bb90800000000000000
+      internalID: -7226829793921053710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_91
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2320
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36286cb1a30362f20800000000000000
+      internalID: 3397455995029848675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_92
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 2321
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9237e856fbae570800000000000000
+      internalID: 8496814089890376140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_93
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2321
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f89e31aa89d2600800000000000000
+      internalID: 445179794425483090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_94
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2320
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5db5e038ccba6e90800000000000000
+      internalID: -7031600300185764516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_95
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 2320
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a02ae538cbd0d0e0800000000000000
+      internalID: -2247054561113399129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_96
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2258
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4333f4d20e0510d30800000000000000
+      internalID: 4395883635053376308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_97
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2253
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91a8f89dde973b90800000000000000
+      internalID: -7262161199520243300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_98
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2253
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d73c8ce387bc1a0800000000000000
+      internalID: -6788199802279330509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_99
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2255
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814e7c8979e5ee9d0800000000000000
+      internalID: -2743151117825743848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_100
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2256
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd9e2f67014c8e80800000000000000
+      internalID: -8175087723398390273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_101
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2256
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db267a61da9798fc0800000000000000
+      internalID: -3492126251732737347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_102
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2191
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f6a6d75c19650d0800000000000000
+      internalID: -3434397388424712364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2191
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef22097e5d129910800000000000000
+      internalID: 1842567489142271980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_104
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2191
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ef4bf0cbbe48f60800000000000000
+      internalID: 8035806828085706315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_105
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2191
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2e007f9468116e0800000000000000
+      internalID: -1868564718147280189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_106
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2191
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e99ae8e1ded95a0800000000000000
+      internalID: -6512788770609586531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_107
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2191
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4e05e8392532b90800000000000000
+      internalID: -7267874579944512258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_108
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2126
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c93fe3f2ac58a70800000000000000
+      internalID: 8828684948798151735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_109
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2126
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c446e208f78cdcd0800000000000000
+      internalID: -2531999391218776890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_110
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2127
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1a2550c9f17df70800000000000000
+      internalID: 9211866317774299592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_111
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e5474a88015fff0800000000000000
+      internalID: -3078045683130747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_112
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2126
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04544ef008fdce50800000000000000
+      internalID: 6831388892940489740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_113
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2126
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e350bc06c5828330800000000000000
+      internalID: 3711676128569611238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_114
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2063
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026cb663ad4b79180800000000000000
+      internalID: -9108612872024635872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_115
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 2063
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089b2dd88c6cbae60800000000000000
+      internalID: 7974686129864751488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_116
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 2063
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4081aa1e60916960800000000000000
+      internalID: 7593509249290960971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_117
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2063
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344a8537557952cf0800000000000000
+      internalID: -277649408750214077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_118
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2063
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b37299d6f0aced50800000000000000
+      internalID: 6767961322103665587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_119
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2063
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b04e2dc9db8d560800000000000000
+      internalID: 7338824074050931514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_120
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2001
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185f153fbf0f547a0800000000000000
+      internalID: -6393439131072858751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_121
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2001
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad697fb3569c4db10800000000000000
+      internalID: 2005449170721674970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_122
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1998
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3777842643f539b0800000000000000
+      internalID: -5100903520341100740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_123
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1998
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cba34cd70e6049a0800000000000000
+      internalID: -6250875302750999608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_124
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2000
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549f60525474607a0800000000000000
+      internalID: -6411358657215792827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_125
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2000
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7812f624a66e0b250800000000000000
+      internalID: 5958515651066667399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_126
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1935
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2721bf81394fa550800000000000000
+      internalID: 6174234091361216300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_127
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1935
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f020040ae21b7250800000000000000
+      internalID: 5943364929544265968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_128
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1935
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33814fd2aa1d2a30800000000000000
+      internalID: 4192036114984436539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_129
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1935
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531dda7ef7d879490800000000000000
+      internalID: -7739561854125616843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_130
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1935
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef1593f694549290800000000000000
+      internalID: -7884584040310431769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_131
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1935
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14effaa320e12b060800000000000000
+      internalID: 6967664568418958913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_132
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1870
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38b581edfac73650800000000000000
+      internalID: 6212657402740062268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_133
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1870
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c3e4495f8ddbd80800000000000000
+      internalID: -8233185994496656226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_134
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1871
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6e1ccffa1174160800000000000000
+      internalID: 7009590792582981302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_135
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1871
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3af81b0dc309c4c0800000000000000
+      internalID: -4266874992767468997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_136
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1870
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ad307820046100800000000000000
+      internalID: 100205265390774586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_137
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1870
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9be76ada2588000800000000000000
+      internalID: 38371502608792034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_138
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1807
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c6d5f79e3fc43d0800000000000000
+      internalID: -3220931449286988763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_139
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1807
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fde8193bf655f40800000000000000
+      internalID: 5716598119048601427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_140
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1807
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711432aea242a4d40800000000000000
+      internalID: 5569303655932444951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1807
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afff7abae61390760800000000000000
+      internalID: 7424519812093050874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_142
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1807
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412c7d056917ee9b0800000000000000
+      internalID: -5048973241820397036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_143
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1807
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a780e1cf45e7deb0800000000000000
+      internalID: -4695031955792558173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_144
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1745
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfd3608c510138a0800000000000000
+      internalID: -6327274504676188211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_145
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1744
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc88b0e3180f0620800000000000000
+      internalID: 2742419579559513333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_146
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1743
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24edcfd55e628420800000000000000
+      internalID: 2630786447443878958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_147
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1743
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbc40868b54c4890800000000000000
+      internalID: -7472521023393051688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_148
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1743
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a9168fc963efe60800000000000000
+      internalID: 7997890036066523750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_149
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1743
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6912d5612d5a4410800000000000000
+      internalID: 1462083427058719082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_150
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1743
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd32de72dd1f86960800000000000000
+      internalID: 7595586703720260575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_151
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1743
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fad15e144b4f44e0800000000000000
+      internalID: -1995293353963300105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_152
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1744
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fdbe4ed7fcb2930800000000000000
+      internalID: 4119614423778975539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_153
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1744
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf76eca4815ba9b00800000000000000
+      internalID: 836179796769531900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_154
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1679
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7825884519992d00800000000000000
+      internalID: 948457513228249210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_155
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1679
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cba79093202d6e0800000000000000
+      internalID: -1814385255881458655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_156
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1679
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445dcbee1fc9e7c00800000000000000
+      internalID: 900329538427082052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_157
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1679
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202ac03eb2717430800000000000000
+      internalID: 3778927723528462373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_158
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1679
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546c5e45278a91660800000000000000
+      internalID: 7357096675290498629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_159
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1679
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d537c8112db8350800000000000000
+      internalID: 6020136299723447560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_160
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1679
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcc23b966b35cac0800000000000000
+      internalID: -3835594195759608648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_161
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1679
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45762be2f3e25b350800000000000000
+      internalID: 6031778124833908564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_162
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1680
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c64d366274d4fb50800000000000000
+      internalID: 6626154539575494337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_163
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1680
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f0c4818887623c0800000000000000
+      internalID: -4384684661280075878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_164
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1615
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf96c6b6d43393800800000000000000
+      internalID: 592561233583696380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_165
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1615
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5d5a4c106c2a0f0800000000000000
+      internalID: -1107104847483251251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_166
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1615
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c5476264957a840800000000000000
+      internalID: 5235251249669233680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_167
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1615
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3871ea1a0bf9d14e0800000000000000
+      internalID: -2009274277761771645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_168
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1615
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3948535d505b03c20800000000000000
+      internalID: 3184243973207458963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_169
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1615
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a065ab46391137ec0800000000000000
+      internalID: -3570490754826873334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_170
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1615
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493be0eaf3f8fd510800000000000000
+      internalID: 1576135898268873620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_171
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1614
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee34a28017fe427c0800000000000000
+      internalID: -4096886492252978194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_172
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1614
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054efdae03c68bc80800000000000000
+      internalID: -8306770555330108336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_173
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1614
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb77ef3eabcc30910800000000000000
+      internalID: 1802509378939418558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_174
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1551
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a1f5675d0ad0250800000000000000
+      internalID: 5912558724481751583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_175
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1551
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820fcac99c19ecb80800000000000000
+      internalID: -8372594362132139992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_176
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1551
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fac9c153f47207a0800000000000000
+      internalID: -6412434331024110860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_177
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1551
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fef931cb4df8a00800000000000000
+      internalID: 761060766297091918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_178
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1551
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d8aff2369a362b0800000000000000
+      internalID: -5592440068792218327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_179
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1551
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf589ea79cdbcc570800000000000000
+      internalID: 8488368070734743036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_180
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1551
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70517654a669d140800000000000000
+      internalID: 4744936538422464635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_181
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1551
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae8a6989a3105530800000000000000
+      internalID: 3841592101022895783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_182
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1552
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc061ba8a9bbed00800000000000000
+      internalID: 1003099476096060670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_183
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1552
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf15601a0591e300800000000000000
+      internalID: 279668522330955703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_184
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1488
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64802bf1e5078aec0800000000000000
+      internalID: -3555468356248008634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_185
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1492
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950ad87c6f819f660800000000000000
+      internalID: 7419989309258571865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_186
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1489
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e38a66b85827770800000000000000
+      internalID: 8607088671627689514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_187
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1424
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed415161d7c721f40800000000000000
+      internalID: 5697753355260335326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_188
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1424
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd5685b393d0afa0800000000000000
+      internalID: -5791396489439322667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_189
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1424
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557ec9cd158a6a100800000000000000
+      internalID: 118967509718984533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_190
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1359
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63285da1bd6fe3bc0800000000000000
+      internalID: -3801329614545649098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_191
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1358
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76f9985fc6402cf0800000000000000
+      internalID: -279145320538311043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_192
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1356
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2bb8501ddcbf930800000000000000
+      internalID: 4178159376941167356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_193
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1296
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f841b2506f955f0800000000000000
+      internalID: -767311759431921890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_194
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1296
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44262835e17afcf50800000000000000
+      internalID: 6903920502474170948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_195
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1296
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78676ae5152b78910800000000000000
+      internalID: 1839635035354199687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_196
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1232
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddf855a5126b5e20800000000000000
+      internalID: 3340371393733262809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_197
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1232
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6fe48b02a5d9040800000000000000
+      internalID: 4655976686348596910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_198
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1168
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e44280b5bd59dda0800000000000000
+      internalID: -5919597200270015257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_199
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1168
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbcf7fa53d99c760800000000000000
+      internalID: 7478681510128634873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_200
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1104
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e6acbb9cda10ee0800000000000000
+      internalID: -1296564135755354522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_201
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1104
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022b703a070002550800000000000000
+      internalID: 6133903176250143264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_202
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1040
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a031b64d9ddba9d0800000000000000
+      internalID: -2761870278896045912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_203
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1040
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c213c3fd61cb8c0800000000000000
+      internalID: -3982282822458987387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_204
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 976
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7bf4f2e00256920800000000000000
+      internalID: 2982825573498206137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_205
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 976
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98356e7c66b7e4200800000000000000
+      internalID: 166205917629928329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_206
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 976
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d97e28bbb8231f00800000000000000
+      internalID: 1086256721840470481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_207
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 976
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8e4dc4c8ea40610800000000000000
+      internalID: 1586584886348933333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_208
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 976
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a59684bd5c10a60800000000000000
+      internalID: 7638603988600445532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_209
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 976
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f9d9af669410120800000000000000
+      internalID: 2378262784868458366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_210
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 976
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f459851e51cd65e0800000000000000
+      internalID: -1914661656730184461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_211
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 976
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18572ecb134b642b0800000000000000
+      internalID: -5600590960873278079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_212
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 912
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf32d21eed533b650800000000000000
+      internalID: 6247396339469853692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_213
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 912
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14427d903158d49b0800000000000000
+      internalID: -5094269286670195647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_214
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 912
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af2b923370b8d470800000000000000
+      internalID: 8419673512185900962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_215
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 912
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9e0332faed457e0800000000000000
+      internalID: -1777551109113452127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_216
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 912
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f324fc7f78cdc3d0800000000000000
+      internalID: -3184668911598296071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_217
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 912
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8d0ccddcefeb6f0800000000000000
+      internalID: -666815534678877966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_218
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 912
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acd14d4d417089e0800000000000000
+      internalID: -1621171289030796125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_219
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 912
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ba71c22435ce7f0800000000000000
+      internalID: -581998708164940936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_220
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 848
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203265fe1c70eeb30800000000000000
+      internalID: 4318397622220366594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_221
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e998a735485a85ff0800000000000000
+      internalID: -47105808332584546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_222
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629375431d60a24a0800000000000000
+      internalID: -6617469206871459546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_223
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42d47eb4f183ddc0800000000000000
+      internalID: -3615403187681045940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8739990a74b76bf60800000000000000
+      internalID: 8049756931538654072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_225
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abbbc00f94064f20800000000000000
+      internalID: 3406415249112021920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_226
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 848
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd87972df23198d0800000000000000
+      internalID: -2841433827021713936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_227
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 848
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de5aa8559949680800000000000000
+      internalID: -8749199583396631169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_228
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 784
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae8c6d065d01e720800000000000000
+      internalID: 2873592700482653870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_229
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 784
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0623820659c4ff0800000000000000
+      internalID: -50501255584128795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_230
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 784
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53967c78569d3950800000000000000
+      internalID: 6430461149744370523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_231
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 784
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ad258ab2d192760800000000000000
+      internalID: 7433504733296515685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_232
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 784
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d789d2074d2a96e90800000000000000
+      internalID: -7031910309863516035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_233
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 784
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246ca43ab8f049850800000000000000
+      internalID: 6382743664305292866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_234
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 784
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d9c47bcf743b210800000000000000
+      internalID: 1347499864246492483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_235
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 784
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12228af0c0047c500800000000000000
+      internalID: 416371911101522465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_236
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 720
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fdc003b4826cf50800000000000000
+      internalID: 6901247782385671980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_237
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 721
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207620e9a7dc65040800000000000000
+      internalID: 4636118792945166082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_238
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 722
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9626a44364d083360800000000000000
+      internalID: 7149479003626824297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_239
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 723
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eb72a0f3e51dec0800000000000000
+      internalID: -3543947806917542317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_240
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 720
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1fead27f4619d30800000000000000
+      internalID: 4436438120722788799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_241
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 721
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74701d25b1b3c5ed0800000000000000
+      internalID: -2423997510892583097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_242
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 722
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609b7705dfad76170800000000000000
+      internalID: 8171740830398658822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_243
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 723
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82be9e348887d4930800000000000000
+      internalID: 4129088960018901800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_244
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 656
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf7b32f358fd8c70800000000000000
+      internalID: 8975102671849226158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 656
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92980efcb107ee070800000000000000
+      internalID: 8137564841459091753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_246
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 656
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2de01f4fea23bd50800000000000000
+      internalID: 6751787473670565165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_247
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 656
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550d165e629c95d60800000000000000
+      internalID: 7879550191955726421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_248
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 656
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8016b33567199fe0800000000000000
+      internalID: -1181887703781338995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 656
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1633c841208fab0800000000000000
+      internalID: -4974223501155933772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_250
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 656
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff271179595d920800000000000000
+      internalID: 3014480001659764669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_251
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 656
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08500ea4bc5e90e60800000000000000
+      internalID: 7929121280259786112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_252
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 593
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa953e7daf565eaa0800000000000000
+      internalID: -6132383189556831825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_253
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8489e0619390b4650800000000000000
+      internalID: 6218073851302942792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_254
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a349794d502993690800000000000000
+      internalID: -7621900340608658374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_255
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7d8ec10806bc720800000000000000
+      internalID: 2867491691108554713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_256
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 593
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1ac0739a92f8e80800000000000000
+      internalID: -8174268991904374295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_257
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c71ddec8c4d29c0800000000000000
+      internalID: -3950417129964995477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_258
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca0687985e660b30800000000000000
+      internalID: 4253208224876333771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_259
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea947034980474550800000000000000
+      internalID: 6144951174849579438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_260
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 528
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d42ad8f8d033af0800000000000000
+      internalID: -417975430207615650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_261
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 528
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c7c0c3b820e6620800000000000000
+      internalID: 2769153617910594574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_262
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 528
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64a80543209c5be0800000000000000
+      internalID: -1487155295782656916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_263
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 528
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c418b50c9a36cd60800000000000000
+      internalID: 7910074237308114113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_264
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 528
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659b204b55be23860800000000000000
+      internalID: 7508322282104863062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_265
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 528
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0673e556f09d5d3a0800000000000000
+      internalID: -6641163415339518112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_266
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 528
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf23ee387d6d1ef20800000000000000
+      internalID: 3450275010662249212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_267
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 528
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a61125859ff0c30800000000000000
+      internalID: 4327951924655647307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_268
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 464
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f338671b53f3479a0800000000000000
+      internalID: -6236290084158143681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_269
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 468
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a1d5a10969c300800000000000000
+      internalID: 272864708230489495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_270
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 465
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b1e61c2f5599cd0800000000000000
+      internalID: -2550913212813010050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_271
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 400
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e6e5cdc0f1dbe90800000000000000
+      internalID: -7008411305021378946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_272
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 400
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d5736bd00b771f0800000000000000
+      internalID: -1047174815402205900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_273
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 400
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53879933729788c0800000000000000
+      internalID: -3997065120682900644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_274
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 335
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cf8f63dfdd1c2f0800000000000000
+      internalID: -954237566407082991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_275
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 334
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8565025f58f32f660800000000000000
+      internalID: 7418061380808365656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_276
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 332
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc9acd363c317ab0800000000000000
+      internalID: -5012158706624062270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_277
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 272
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af02ec1fcba692b0800000000000000
+      internalID: -5578082182420623456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_278
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 272
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e4a920ffe3a9de0800000000000000
+      internalID: -1325677875325940153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_279
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 272
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8eb9200e30bd1a50800000000000000
+      internalID: 6493540018075319948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_280
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d298c57c624e3900800000000000000
+      internalID: 666042828497392336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_281
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 208
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366c21ac5c29ad2c0800000000000000
+      internalID: -4406047907232168349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_282
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 144
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1184457334c2b6100800000000000000
+      internalID: 102224083748669457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_283
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 144
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b681c6aecda3be80800000000000000
+      internalID: -8163990596420008263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_284
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 80
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55096abdfdea43900800000000000000
+      internalID: 663347321616371797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_285
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 80
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f145f5a9d2327caf0800000000000000
+      internalID: -376293365091707873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_286
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 16
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417add8160c868a00800000000000000
+      internalID: 758447545073379092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_P3_287
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 16
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d663a39c423579c0800000000000000
+      internalID: -3930179795335026985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Warrior_P3_0: 8041011019539248933
+      Warrior_P3_1: 8692955405623227720
+      Warrior_P3_10: 1591366082765696622
+      Warrior_P3_100: -8175087723398390273
+      Warrior_P3_101: -3492126251732737347
+      Warrior_P3_102: -3434397388424712364
+      Warrior_P3_103: 1842567489142271980
+      Warrior_P3_104: 8035806828085706315
+      Warrior_P3_105: -1868564718147280189
+      Warrior_P3_106: -6512788770609586531
+      Warrior_P3_107: -7267874579944512258
+      Warrior_P3_108: 8828684948798151735
+      Warrior_P3_109: -2531999391218776890
+      Warrior_P3_11: 5929208388009952571
+      Warrior_P3_110: 9211866317774299592
+      Warrior_P3_111: -3078045683130747
+      Warrior_P3_112: 6831388892940489740
+      Warrior_P3_113: 3711676128569611238
+      Warrior_P3_114: -9108612872024635872
+      Warrior_P3_115: 7974686129864751488
+      Warrior_P3_116: 7593509249290960971
+      Warrior_P3_117: -277649408750214077
+      Warrior_P3_118: 6767961322103665587
+      Warrior_P3_119: 7338824074050931514
+      Warrior_P3_12: -6752950211135233006
+      Warrior_P3_120: -6393439131072858751
+      Warrior_P3_121: 2005449170721674970
+      Warrior_P3_122: -5100903520341100740
+      Warrior_P3_123: -6250875302750999608
+      Warrior_P3_124: -6411358657215792827
+      Warrior_P3_125: 5958515651066667399
+      Warrior_P3_126: 6174234091361216300
+      Warrior_P3_127: 5943364929544265968
+      Warrior_P3_128: 4192036114984436539
+      Warrior_P3_129: -7739561854125616843
+      Warrior_P3_13: 2684083612996625947
+      Warrior_P3_130: -7884584040310431769
+      Warrior_P3_131: 6967664568418958913
+      Warrior_P3_132: 6212657402740062268
+      Warrior_P3_133: -8233185994496656226
+      Warrior_P3_134: 7009590792582981302
+      Warrior_P3_135: -4266874992767468997
+      Warrior_P3_136: 100205265390774586
+      Warrior_P3_137: 38371502608792034
+      Warrior_P3_138: -3220931449286988763
+      Warrior_P3_139: 5716598119048601427
+      Warrior_P3_14: -1640059391922862060
+      Warrior_P3_140: 5569303655932444951
+      Warrior_P3_141: 7424519812093050874
+      Warrior_P3_142: -5048973241820397036
+      Warrior_P3_143: -4695031955792558173
+      Warrior_P3_144: -6327274504676188211
+      Warrior_P3_145: 2742419579559513333
+      Warrior_P3_146: 2630786447443878958
+      Warrior_P3_147: -7472521023393051688
+      Warrior_P3_148: 7997890036066523750
+      Warrior_P3_149: 1462083427058719082
+      Warrior_P3_15: -5772905920368337048
+      Warrior_P3_150: 7595586703720260575
+      Warrior_P3_151: -1995293353963300105
+      Warrior_P3_152: 4119614423778975539
+      Warrior_P3_153: 836179796769531900
+      Warrior_P3_154: 948457513228249210
+      Warrior_P3_155: -1814385255881458655
+      Warrior_P3_156: 900329538427082052
+      Warrior_P3_157: 3778927723528462373
+      Warrior_P3_158: 7357096675290498629
+      Warrior_P3_159: 6020136299723447560
+      Warrior_P3_16: 5534414962504390993
+      Warrior_P3_160: -3835594195759608648
+      Warrior_P3_161: 6031778124833908564
+      Warrior_P3_162: 6626154539575494337
+      Warrior_P3_163: -4384684661280075878
+      Warrior_P3_164: 592561233583696380
+      Warrior_P3_165: -1107104847483251251
+      Warrior_P3_166: 5235251249669233680
+      Warrior_P3_167: -2009274277761771645
+      Warrior_P3_168: 3184243973207458963
+      Warrior_P3_169: -3570490754826873334
+      Warrior_P3_17: -6699801159099362440
+      Warrior_P3_170: 1576135898268873620
+      Warrior_P3_171: -4096886492252978194
+      Warrior_P3_172: -8306770555330108336
+      Warrior_P3_173: 1802509378939418558
+      Warrior_P3_174: 5912558724481751583
+      Warrior_P3_175: -8372594362132139992
+      Warrior_P3_176: -6412434331024110860
+      Warrior_P3_177: 761060766297091918
+      Warrior_P3_178: -5592440068792218327
+      Warrior_P3_179: 8488368070734743036
+      Warrior_P3_18: -8055792832960905563
+      Warrior_P3_180: 4744936538422464635
+      Warrior_P3_181: 3841592101022895783
+      Warrior_P3_182: 1003099476096060670
+      Warrior_P3_183: 279668522330955703
+      Warrior_P3_184: -3555468356248008634
+      Warrior_P3_185: 7419989309258571865
+      Warrior_P3_186: 8607088671627689514
+      Warrior_P3_187: 5697753355260335326
+      Warrior_P3_188: -5791396489439322667
+      Warrior_P3_189: 118967509718984533
+      Warrior_P3_19: 2254737765837321442
+      Warrior_P3_190: -3801329614545649098
+      Warrior_P3_191: -279145320538311043
+      Warrior_P3_192: 4178159376941167356
+      Warrior_P3_193: -767311759431921890
+      Warrior_P3_194: 6903920502474170948
+      Warrior_P3_195: 1839635035354199687
+      Warrior_P3_196: 3340371393733262809
+      Warrior_P3_197: 4655976686348596910
+      Warrior_P3_198: -5919597200270015257
+      Warrior_P3_199: 7478681510128634873
+      Warrior_P3_2: 8561622364866120801
+      Warrior_P3_20: 8244217260419203553
+      Warrior_P3_200: -1296564135755354522
+      Warrior_P3_201: 6133903176250143264
+      Warrior_P3_202: -2761870278896045912
+      Warrior_P3_203: -3982282822458987387
+      Warrior_P3_204: 2982825573498206137
+      Warrior_P3_205: 166205917629928329
+      Warrior_P3_206: 1086256721840470481
+      Warrior_P3_207: 1586584886348933333
+      Warrior_P3_208: 7638603988600445532
+      Warrior_P3_209: 2378262784868458366
+      Warrior_P3_21: -5173641772353395912
+      Warrior_P3_210: -1914661656730184461
+      Warrior_P3_211: -5600590960873278079
+      Warrior_P3_212: 6247396339469853692
+      Warrior_P3_213: -5094269286670195647
+      Warrior_P3_214: 8419673512185900962
+      Warrior_P3_215: -1777551109113452127
+      Warrior_P3_216: -3184668911598296071
+      Warrior_P3_217: -666815534678877966
+      Warrior_P3_218: -1621171289030796125
+      Warrior_P3_219: -581998708164940936
+      Warrior_P3_22: -9121554109716481586
+      Warrior_P3_220: 4318397622220366594
+      Warrior_P3_221: -47105808332584546
+      Warrior_P3_222: -6617469206871459546
+      Warrior_P3_223: -3615403187681045940
+      Warrior_P3_224: 8049756931538654072
+      Warrior_P3_225: 3406415249112021920
+      Warrior_P3_226: -2841433827021713936
+      Warrior_P3_227: -8749199583396631169
+      Warrior_P3_228: 2873592700482653870
+      Warrior_P3_229: -50501255584128795
+      Warrior_P3_23: -4106744500569179033
+      Warrior_P3_230: 6430461149744370523
+      Warrior_P3_231: 7433504733296515685
+      Warrior_P3_232: -7031910309863516035
+      Warrior_P3_233: 6382743664305292866
+      Warrior_P3_234: 1347499864246492483
+      Warrior_P3_235: 416371911101522465
+      Warrior_P3_236: 6901247782385671980
+      Warrior_P3_237: 4636118792945166082
+      Warrior_P3_238: 7149479003626824297
+      Warrior_P3_239: -3543947806917542317
+      Warrior_P3_24: -4696947517993175760
+      Warrior_P3_240: 4436438120722788799
+      Warrior_P3_241: -2423997510892583097
+      Warrior_P3_242: 8171740830398658822
+      Warrior_P3_243: 4129088960018901800
+      Warrior_P3_244: 8975102671849226158
+      Warrior_P3_245: 8137564841459091753
+      Warrior_P3_246: 6751787473670565165
+      Warrior_P3_247: 7879550191955726421
+      Warrior_P3_248: -1181887703781338995
+      Warrior_P3_249: -4974223501155933772
+      Warrior_P3_25: -8087119837791354093
+      Warrior_P3_250: 3014480001659764669
+      Warrior_P3_251: 7929121280259786112
+      Warrior_P3_252: -6132383189556831825
+      Warrior_P3_253: 6218073851302942792
+      Warrior_P3_254: -7621900340608658374
+      Warrior_P3_255: 2867491691108554713
+      Warrior_P3_256: -8174268991904374295
+      Warrior_P3_257: -3950417129964995477
+      Warrior_P3_258: 4253208224876333771
+      Warrior_P3_259: 6144951174849579438
+      Warrior_P3_26: 7700677334862771457
+      Warrior_P3_260: -417975430207615650
+      Warrior_P3_261: 2769153617910594574
+      Warrior_P3_262: -1487155295782656916
+      Warrior_P3_263: 7910074237308114113
+      Warrior_P3_264: 7508322282104863062
+      Warrior_P3_265: -6641163415339518112
+      Warrior_P3_266: 3450275010662249212
+      Warrior_P3_267: 4327951924655647307
+      Warrior_P3_268: -6236290084158143681
+      Warrior_P3_269: 272864708230489495
+      Warrior_P3_27: 5778404272779688537
+      Warrior_P3_270: -2550913212813010050
+      Warrior_P3_271: -7008411305021378946
+      Warrior_P3_272: -1047174815402205900
+      Warrior_P3_273: -3997065120682900644
+      Warrior_P3_274: -954237566407082991
+      Warrior_P3_275: 7418061380808365656
+      Warrior_P3_276: -5012158706624062270
+      Warrior_P3_277: -5578082182420623456
+      Warrior_P3_278: -1325677875325940153
+      Warrior_P3_279: 6493540018075319948
+      Warrior_P3_28: -3135416396194210542
+      Warrior_P3_280: 666042828497392336
+      Warrior_P3_281: -4406047907232168349
+      Warrior_P3_282: 102224083748669457
+      Warrior_P3_283: -8163990596420008263
+      Warrior_P3_284: 663347321616371797
+      Warrior_P3_285: -376293365091707873
+      Warrior_P3_286: 758447545073379092
+      Warrior_P3_287: -3930179795335026985
+      Warrior_P3_29: 7157377924666655541
+      Warrior_P3_3: -8251759860813761386
+      Warrior_P3_30: 9154534410753867965
+      Warrior_P3_31: -4679341283836337721
+      Warrior_P3_32: 1516461412080650017
+      Warrior_P3_33: -6278350991203453862
+      Warrior_P3_34: 4080081731348637310
+      Warrior_P3_35: 816491735272095142
+      Warrior_P3_36: 8335703469245366698
+      Warrior_P3_37: 5040467474708857187
+      Warrior_P3_38: -7863842928863704848
+      Warrior_P3_39: 7854517796707185416
+      Warrior_P3_4: 7619263191693768399
+      Warrior_P3_40: -3417442308810154574
+      Warrior_P3_41: -7274674378199891456
+      Warrior_P3_42: 4941138060494232023
+      Warrior_P3_43: 2029923269614354434
+      Warrior_P3_44: -4704840219959621025
+      Warrior_P3_45: 8148146158888177033
+      Warrior_P3_46: 9151096425522148489
+      Warrior_P3_47: 7618981821838698310
+      Warrior_P3_48: 1307667403364478255
+      Warrior_P3_49: -6572296222865653696
+      Warrior_P3_5: -7892934724465305904
+      Warrior_P3_50: 9119900556911941948
+      Warrior_P3_51: -7142257313973878943
+      Warrior_P3_52: -4441322567148829837
+      Warrior_P3_53: 4332826968952495660
+      Warrior_P3_54: 4851483754224627008
+      Warrior_P3_55: 9181340386778627676
+      Warrior_P3_56: -7006961346558466596
+      Warrior_P3_57: -4612653938628188606
+      Warrior_P3_58: -6659145924045630401
+      Warrior_P3_59: 3924152641893827011
+      Warrior_P3_6: -7589513576927569437
+      Warrior_P3_60: -7159854763983700739
+      Warrior_P3_61: 6234843276411888501
+      Warrior_P3_62: -1659909273812935864
+      Warrior_P3_63: -6652049880777656891
+      Warrior_P3_64: 4826181410698438958
+      Warrior_P3_65: 1137140149584393958
+      Warrior_P3_66: -8409009963158443373
+      Warrior_P3_67: 8486966861473588679
+      Warrior_P3_68: -4621529112445895982
+      Warrior_P3_69: 8040066034491632131
+      Warrior_P3_7: 312724803540775123
+      Warrior_P3_70: 4674726922334221026
+      Warrior_P3_71: -2718914889644886355
+      Warrior_P3_72: -1694590921194553590
+      Warrior_P3_73: 5786918264497408518
+      Warrior_P3_74: 2834448023698570083
+      Warrior_P3_75: -8914262613967959033
+      Warrior_P3_76: -9162758854059739237
+      Warrior_P3_77: 1124312050132370860
+      Warrior_P3_78: 7401564026190895982
+      Warrior_P3_79: -2320131608064819464
+      Warrior_P3_8: -9028357408056068138
+      Warrior_P3_80: 9136402127288888135
+      Warrior_P3_81: -3403325802270190594
+      Warrior_P3_82: 6233923892361011590
+      Warrior_P3_83: 65241145689442292
+      Warrior_P3_84: 651152883276793664
+      Warrior_P3_85: -658743349153967966
+      Warrior_P3_86: 3645727500768071158
+      Warrior_P3_87: -5124081070873717900
+      Warrior_P3_88: 1571366892084059661
+      Warrior_P3_89: -1809978542615428176
+      Warrior_P3_9: 6157950029470618316
+      Warrior_P3_90: -7226829793921053710
+      Warrior_P3_91: 3397455995029848675
+      Warrior_P3_92: 8496814089890376140
+      Warrior_P3_93: 445179794425483090
+      Warrior_P3_94: -7031600300185764516
+      Warrior_P3_95: -2247054561113399129
+      Warrior_P3_96: 4395883635053376308
+      Warrior_P3_97: -7262161199520243300
+      Warrior_P3_98: -6788199802279330509
+      Warrior_P3_99: -2743151117825743848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

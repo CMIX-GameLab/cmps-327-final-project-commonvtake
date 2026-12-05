@@ -1,0 +1,7605 @@
+fileFormatVersion: 2
+guid: 78a9cce3a1190574ba5cd83ddfe06dca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2197989359864738182
+    second: Ninja_P9_0
+  - first:
+      213: 5650766228831365926
+    second: Ninja_P9_1
+  - first:
+      213: -590319767298684070
+    second: Ninja_P9_2
+  - first:
+      213: 6263382229068562003
+    second: Ninja_P9_3
+  - first:
+      213: -5149108556623609408
+    second: Ninja_P9_4
+  - first:
+      213: 867151409485726945
+    second: Ninja_P9_5
+  - first:
+      213: 1284018096707433782
+    second: Ninja_P9_6
+  - first:
+      213: -1280886358689697176
+    second: Ninja_P9_7
+  - first:
+      213: -4330920585399571425
+    second: Ninja_P9_8
+  - first:
+      213: 6986919073488561766
+    second: Ninja_P9_9
+  - first:
+      213: 8246805855777538654
+    second: Ninja_P9_10
+  - first:
+      213: 3077349117238783152
+    second: Ninja_P9_11
+  - first:
+      213: 2850816594858843222
+    second: Ninja_P9_12
+  - first:
+      213: 8936923873452261774
+    second: Ninja_P9_13
+  - first:
+      213: 6552874325415551830
+    second: Ninja_P9_14
+  - first:
+      213: 3711810076689708642
+    second: Ninja_P9_15
+  - first:
+      213: 8413962584690264585
+    second: Ninja_P9_16
+  - first:
+      213: -8964411921905498349
+    second: Ninja_P9_17
+  - first:
+      213: 3948606595155687997
+    second: Ninja_P9_18
+  - first:
+      213: -3734026969987718169
+    second: Ninja_P9_19
+  - first:
+      213: -6452707081776222783
+    second: Ninja_P9_20
+  - first:
+      213: -521763574479852719
+    second: Ninja_P9_21
+  - first:
+      213: -5016515621102299426
+    second: Ninja_P9_22
+  - first:
+      213: 373320105335767148
+    second: Ninja_P9_23
+  - first:
+      213: 1838824106954201356
+    second: Ninja_P9_24
+  - first:
+      213: 7331234013371303277
+    second: Ninja_P9_25
+  - first:
+      213: 3165173495823625196
+    second: Ninja_P9_26
+  - first:
+      213: -7449813882710412056
+    second: Ninja_P9_27
+  - first:
+      213: 1481888352185676364
+    second: Ninja_P9_28
+  - first:
+      213: -9014322850129362334
+    second: Ninja_P9_29
+  - first:
+      213: 3780984323339110777
+    second: Ninja_P9_30
+  - first:
+      213: -143813464791647077
+    second: Ninja_P9_31
+  - first:
+      213: -1259348857997677434
+    second: Ninja_P9_32
+  - first:
+      213: -5370851202699712451
+    second: Ninja_P9_33
+  - first:
+      213: 2745631632732690318
+    second: Ninja_P9_34
+  - first:
+      213: 3666691261019486025
+    second: Ninja_P9_35
+  - first:
+      213: 7159188115778637873
+    second: Ninja_P9_36
+  - first:
+      213: 2429903922493319138
+    second: Ninja_P9_37
+  - first:
+      213: 2100107524496167758
+    second: Ninja_P9_38
+  - first:
+      213: 2642306338630788567
+    second: Ninja_P9_39
+  - first:
+      213: 2518301396315481971
+    second: Ninja_P9_40
+  - first:
+      213: 204453978426168926
+    second: Ninja_P9_41
+  - first:
+      213: -5258692768284965167
+    second: Ninja_P9_42
+  - first:
+      213: -7456956503117842663
+    second: Ninja_P9_43
+  - first:
+      213: -344231962794166770
+    second: Ninja_P9_44
+  - first:
+      213: 8711638529462559014
+    second: Ninja_P9_45
+  - first:
+      213: -7944541665577454269
+    second: Ninja_P9_46
+  - first:
+      213: 2674814365590258118
+    second: Ninja_P9_47
+  - first:
+      213: -5304564950704831741
+    second: Ninja_P9_48
+  - first:
+      213: -1057183465955152392
+    second: Ninja_P9_49
+  - first:
+      213: -853782807762923617
+    second: Ninja_P9_50
+  - first:
+      213: -8708187238144213393
+    second: Ninja_P9_51
+  - first:
+      213: -3494283562459653468
+    second: Ninja_P9_52
+  - first:
+      213: -7612512097589304312
+    second: Ninja_P9_53
+  - first:
+      213: 1820165550869478167
+    second: Ninja_P9_54
+  - first:
+      213: 6757107646454292958
+    second: Ninja_P9_55
+  - first:
+      213: 6736212210097038032
+    second: Ninja_P9_56
+  - first:
+      213: -4057987118074462485
+    second: Ninja_P9_57
+  - first:
+      213: -4214358493174296787
+    second: Ninja_P9_58
+  - first:
+      213: -40646812310888309
+    second: Ninja_P9_59
+  - first:
+      213: 5357121792217469757
+    second: Ninja_P9_60
+  - first:
+      213: -8454129088363976522
+    second: Ninja_P9_61
+  - first:
+      213: -6236137039764566901
+    second: Ninja_P9_62
+  - first:
+      213: 267193433345023290
+    second: Ninja_P9_63
+  - first:
+      213: -4927134239336948830
+    second: Ninja_P9_64
+  - first:
+      213: 9038710174014659793
+    second: Ninja_P9_65
+  - first:
+      213: -4219554980759732456
+    second: Ninja_P9_66
+  - first:
+      213: -2391786373466170683
+    second: Ninja_P9_67
+  - first:
+      213: 1156194562970431720
+    second: Ninja_P9_68
+  - first:
+      213: 7624458152558909405
+    second: Ninja_P9_69
+  - first:
+      213: -2100088470842811238
+    second: Ninja_P9_70
+  - first:
+      213: 8349062503944776505
+    second: Ninja_P9_71
+  - first:
+      213: 3942825481470562106
+    second: Ninja_P9_72
+  - first:
+      213: 7244801373493176809
+    second: Ninja_P9_73
+  - first:
+      213: 2026357113343329963
+    second: Ninja_P9_74
+  - first:
+      213: 9127342107547353437
+    second: Ninja_P9_75
+  - first:
+      213: -1807980707442798512
+    second: Ninja_P9_76
+  - first:
+      213: 4803532871082607923
+    second: Ninja_P9_77
+  - first:
+      213: 7524666032685048941
+    second: Ninja_P9_78
+  - first:
+      213: -1682970879939315288
+    second: Ninja_P9_79
+  - first:
+      213: 8386618878296799162
+    second: Ninja_P9_80
+  - first:
+      213: 2415467765158263289
+    second: Ninja_P9_81
+  - first:
+      213: 1773811158516149519
+    second: Ninja_P9_82
+  - first:
+      213: 3312547157058323425
+    second: Ninja_P9_83
+  - first:
+      213: 2265722975018706097
+    second: Ninja_P9_84
+  - first:
+      213: -8357243230100180933
+    second: Ninja_P9_85
+  - first:
+      213: 2344123894346692825
+    second: Ninja_P9_86
+  - first:
+      213: -4580972919290767880
+    second: Ninja_P9_87
+  - first:
+      213: 2779204798742091713
+    second: Ninja_P9_88
+  - first:
+      213: 6109005621177211681
+    second: Ninja_P9_89
+  - first:
+      213: 2235442047904386603
+    second: Ninja_P9_90
+  - first:
+      213: -6447341398611071637
+    second: Ninja_P9_91
+  - first:
+      213: 7068265670727777648
+    second: Ninja_P9_92
+  - first:
+      213: 6764573364107607084
+    second: Ninja_P9_93
+  - first:
+      213: -6365015979098505929
+    second: Ninja_P9_94
+  - first:
+      213: -7497987213493904978
+    second: Ninja_P9_95
+  - first:
+      213: -326244535563505421
+    second: Ninja_P9_96
+  - first:
+      213: -6937391338031883018
+    second: Ninja_P9_97
+  - first:
+      213: -5769149149137245094
+    second: Ninja_P9_98
+  - first:
+      213: -267880364304626515
+    second: Ninja_P9_99
+  - first:
+      213: 655902817421537253
+    second: Ninja_P9_100
+  - first:
+      213: -489537071962916183
+    second: Ninja_P9_101
+  - first:
+      213: -3927867765509298354
+    second: Ninja_P9_102
+  - first:
+      213: -1901801371162600232
+    second: Ninja_P9_103
+  - first:
+      213: -1360101556633584297
+    second: Ninja_P9_104
+  - first:
+      213: -1686269240842373170
+    second: Ninja_P9_105
+  - first:
+      213: 7047223187234181170
+    second: Ninja_P9_106
+  - first:
+      213: -3052809481415315250
+    second: Ninja_P9_107
+  - first:
+      213: -609508416296705535
+    second: Ninja_P9_108
+  - first:
+      213: -6455428447782073452
+    second: Ninja_P9_109
+  - first:
+      213: -2023542869139116408
+    second: Ninja_P9_110
+  - first:
+      213: -9000126773178125267
+    second: Ninja_P9_111
+  - first:
+      213: 2042202067790699985
+    second: Ninja_P9_112
+  - first:
+      213: 2396528834579314067
+    second: Ninja_P9_113
+  - first:
+      213: -2427348855143323761
+    second: Ninja_P9_114
+  - first:
+      213: 4489462615355519146
+    second: Ninja_P9_115
+  - first:
+      213: 2752486068824373221
+    second: Ninja_P9_116
+  - first:
+      213: 657439732586251067
+    second: Ninja_P9_117
+  - first:
+      213: 5942831585834545723
+    second: Ninja_P9_118
+  - first:
+      213: -1601514515025714352
+    second: Ninja_P9_119
+  - first:
+      213: -8882955475854142381
+    second: Ninja_P9_120
+  - first:
+      213: -7884245938866354541
+    second: Ninja_P9_121
+  - first:
+      213: -6252252669672616065
+    second: Ninja_P9_122
+  - first:
+      213: 4880344311119345056
+    second: Ninja_P9_123
+  - first:
+      213: -2784495026689001568
+    second: Ninja_P9_124
+  - first:
+      213: 6122421690834769195
+    second: Ninja_P9_125
+  - first:
+      213: -7973933425318424756
+    second: Ninja_P9_126
+  - first:
+      213: 6261334324943128744
+    second: Ninja_P9_127
+  - first:
+      213: -4082283244929783012
+    second: Ninja_P9_128
+  - first:
+      213: -8871724234303186831
+    second: Ninja_P9_129
+  - first:
+      213: 2489242981768240491
+    second: Ninja_P9_130
+  - first:
+      213: -1373391714889454985
+    second: Ninja_P9_131
+  - first:
+      213: -8299955528915100333
+    second: Ninja_P9_132
+  - first:
+      213: -8825966343785780307
+    second: Ninja_P9_133
+  - first:
+      213: 1891677239431830458
+    second: Ninja_P9_134
+  - first:
+      213: 4476680078702604392
+    second: Ninja_P9_135
+  - first:
+      213: -5814789869807848339
+    second: Ninja_P9_136
+  - first:
+      213: -5752303572793606013
+    second: Ninja_P9_137
+  - first:
+      213: -1931741426730047393
+    second: Ninja_P9_138
+  - first:
+      213: 8747288777156161102
+    second: Ninja_P9_139
+  - first:
+      213: -1028656631943990460
+    second: Ninja_P9_140
+  - first:
+      213: 538480283623860637
+    second: Ninja_P9_141
+  - first:
+      213: -8174323969222238802
+    second: Ninja_P9_142
+  - first:
+      213: 8329805782807806354
+    second: Ninja_P9_143
+  - first:
+      213: 2159543022976737693
+    second: Ninja_P9_144
+  - first:
+      213: -6188031064139887515
+    second: Ninja_P9_145
+  - first:
+      213: 7796612313114669214
+    second: Ninja_P9_146
+  - first:
+      213: 5791975766784612255
+    second: Ninja_P9_147
+  - first:
+      213: -7487852004150144284
+    second: Ninja_P9_148
+  - first:
+      213: 1805898178372848069
+    second: Ninja_P9_149
+  - first:
+      213: 8384207219406416388
+    second: Ninja_P9_150
+  - first:
+      213: 2062979755720778818
+    second: Ninja_P9_151
+  - first:
+      213: -4329274624389011814
+    second: Ninja_P9_152
+  - first:
+      213: 1005241311154824628
+    second: Ninja_P9_153
+  - first:
+      213: 8257865406347940453
+    second: Ninja_P9_154
+  - first:
+      213: 7250208494843015597
+    second: Ninja_P9_155
+  - first:
+      213: -4752287576642263423
+    second: Ninja_P9_156
+  - first:
+      213: 8585798340552206001
+    second: Ninja_P9_157
+  - first:
+      213: 2744203270981650295
+    second: Ninja_P9_158
+  - first:
+      213: -550623729376256629
+    second: Ninja_P9_159
+  - first:
+      213: -6386486440913060488
+    second: Ninja_P9_160
+  - first:
+      213: 5997459515567861923
+    second: Ninja_P9_161
+  - first:
+      213: -2251455555648133189
+    second: Ninja_P9_162
+  - first:
+      213: 4284027084365272955
+    second: Ninja_P9_163
+  - first:
+      213: 2624436114350410034
+    second: Ninja_P9_164
+  - first:
+      213: 7314426695093697338
+    second: Ninja_P9_165
+  - first:
+      213: 6463960884354429481
+    second: Ninja_P9_166
+  - first:
+      213: -3157247101304489641
+    second: Ninja_P9_167
+  - first:
+      213: 813172458339653432
+    second: Ninja_P9_168
+  - first:
+      213: -8823876931863498672
+    second: Ninja_P9_169
+  - first:
+      213: -1507648844212403533
+    second: Ninja_P9_170
+  - first:
+      213: 4701375820474391708
+    second: Ninja_P9_171
+  - first:
+      213: -420563254896607995
+    second: Ninja_P9_172
+  - first:
+      213: -1148021408954101482
+    second: Ninja_P9_173
+  - first:
+      213: 8423869972274255286
+    second: Ninja_P9_174
+  - first:
+      213: -8038758958494099120
+    second: Ninja_P9_175
+  - first:
+      213: 2102665275341401037
+    second: Ninja_P9_176
+  - first:
+      213: 4985511540034468302
+    second: Ninja_P9_177
+  - first:
+      213: 8923302508710159557
+    second: Ninja_P9_178
+  - first:
+      213: -1585633136108328714
+    second: Ninja_P9_179
+  - first:
+      213: 5721193234391383118
+    second: Ninja_P9_180
+  - first:
+      213: 1130493313009635518
+    second: Ninja_P9_181
+  - first:
+      213: 1010985819354395796
+    second: Ninja_P9_182
+  - first:
+      213: -4409292853942958759
+    second: Ninja_P9_183
+  - first:
+      213: 3608304767890870072
+    second: Ninja_P9_184
+  - first:
+      213: 4935198144603511480
+    second: Ninja_P9_185
+  - first:
+      213: 5688013698175282320
+    second: Ninja_P9_186
+  - first:
+      213: 2176061838013394903
+    second: Ninja_P9_187
+  - first:
+      213: -3975794285797090130
+    second: Ninja_P9_188
+  - first:
+      213: -6916814347698182045
+    second: Ninja_P9_189
+  - first:
+      213: -758474366946254941
+    second: Ninja_P9_190
+  - first:
+      213: 4414423990316887041
+    second: Ninja_P9_191
+  - first:
+      213: 8644327759420101846
+    second: Ninja_P9_192
+  - first:
+      213: 3638720991110132079
+    second: Ninja_P9_193
+  - first:
+      213: 9012214317801532131
+    second: Ninja_P9_194
+  - first:
+      213: 7025296204003575571
+    second: Ninja_P9_195
+  - first:
+      213: -6149348182406200562
+    second: Ninja_P9_196
+  - first:
+      213: -3174461740984138720
+    second: Ninja_P9_197
+  - first:
+      213: -6189079776747212992
+    second: Ninja_P9_198
+  - first:
+      213: -4981968602538274778
+    second: Ninja_P9_199
+  - first:
+      213: -5385020179534085013
+    second: Ninja_P9_200
+  - first:
+      213: 4894927320415802745
+    second: Ninja_P9_201
+  - first:
+      213: -8062320108906626241
+    second: Ninja_P9_202
+  - first:
+      213: 7165532752042658399
+    second: Ninja_P9_203
+  - first:
+      213: -2788827629064017207
+    second: Ninja_P9_204
+  - first:
+      213: 6271020407444875449
+    second: Ninja_P9_205
+  - first:
+      213: 7759052144831375964
+    second: Ninja_P9_206
+  - first:
+      213: 4967161003925959870
+    second: Ninja_P9_207
+  - first:
+      213: -3698468062889874525
+    second: Ninja_P9_208
+  - first:
+      213: 1642133083233946295
+    second: Ninja_P9_209
+  - first:
+      213: -5343150144616256783
+    second: Ninja_P9_210
+  - first:
+      213: -5259695194403492384
+    second: Ninja_P9_211
+  - first:
+      213: -2554682858268374051
+    second: Ninja_P9_212
+  - first:
+      213: -292617873103219972
+    second: Ninja_P9_213
+  - first:
+      213: -1746021844747308004
+    second: Ninja_P9_214
+  - first:
+      213: -1692561837242585000
+    second: Ninja_P9_215
+  - first:
+      213: 5139091163569716157
+    second: Ninja_P9_216
+  - first:
+      213: 7844183090889584386
+    second: Ninja_P9_217
+  - first:
+      213: 3655046836349670257
+    second: Ninja_P9_218
+  - first:
+      213: 1453742599404696112
+    second: Ninja_P9_219
+  - first:
+      213: 4288690847290208763
+    second: Ninja_P9_220
+  - first:
+      213: 4959621158851509142
+    second: Ninja_P9_221
+  - first:
+      213: -5730037796618339277
+    second: Ninja_P9_222
+  - first:
+      213: -1893531186761907134
+    second: Ninja_P9_223
+  - first:
+      213: 1843467530639607734
+    second: Ninja_P9_224
+  - first:
+      213: -534718804088766447
+    second: Ninja_P9_225
+  - first:
+      213: -3294082746695543839
+    second: Ninja_P9_226
+  - first:
+      213: -1442647368800034620
+    second: Ninja_P9_227
+  - first:
+      213: -4112367123152388018
+    second: Ninja_P9_228
+  - first:
+      213: -1803209638277567945
+    second: Ninja_P9_229
+  - first:
+      213: 5543129570986743961
+    second: Ninja_P9_230
+  - first:
+      213: 4894982172521467264
+    second: Ninja_P9_231
+  - first:
+      213: 2659290576328565472
+    second: Ninja_P9_232
+  - first:
+      213: -2226607856680968379
+    second: Ninja_P9_233
+  - first:
+      213: -2974633952926383949
+    second: Ninja_P9_234
+  - first:
+      213: 5559666181292208983
+    second: Ninja_P9_235
+  - first:
+      213: -7033940346681681557
+    second: Ninja_P9_236
+  - first:
+      213: -4288727944391986214
+    second: Ninja_P9_237
+  - first:
+      213: -8094139397863603416
+    second: Ninja_P9_238
+  - first:
+      213: -8157308453811859545
+    second: Ninja_P9_239
+  - first:
+      213: -243672709561371466
+    second: Ninja_P9_240
+  - first:
+      213: -1349550401670848750
+    second: Ninja_P9_241
+  - first:
+      213: 6362165327995105813
+    second: Ninja_P9_242
+  - first:
+      213: 5328825850332068801
+    second: Ninja_P9_243
+  - first:
+      213: 4563664218732273311
+    second: Ninja_P9_244
+  - first:
+      213: 2759959889760447239
+    second: Ninja_P9_245
+  - first:
+      213: 8107951700473689304
+    second: Ninja_P9_246
+  - first:
+      213: -7557370715362117032
+    second: Ninja_P9_247
+  - first:
+      213: 2132073052253223574
+    second: Ninja_P9_248
+  - first:
+      213: -8303919708435854126
+    second: Ninja_P9_249
+  - first:
+      213: -1264735715962282899
+    second: Ninja_P9_250
+  - first:
+      213: 1503139643837321109
+    second: Ninja_P9_251
+  - first:
+      213: -914801798189589678
+    second: Ninja_P9_252
+  - first:
+      213: -4480081576465276550
+    second: Ninja_P9_253
+  - first:
+      213: 3757074932557150320
+    second: Ninja_P9_254
+  - first:
+      213: -3358177251397367204
+    second: Ninja_P9_255
+  - first:
+      213: 7891598347733958140
+    second: Ninja_P9_256
+  - first:
+      213: -4687215775687716383
+    second: Ninja_P9_257
+  - first:
+      213: -1980507459234227726
+    second: Ninja_P9_258
+  - first:
+      213: -2072511183780416213
+    second: Ninja_P9_259
+  - first:
+      213: -6634681957758841794
+    second: Ninja_P9_260
+  - first:
+      213: -2091982093352316106
+    second: Ninja_P9_261
+  - first:
+      213: 5862400402867205079
+    second: Ninja_P9_262
+  - first:
+      213: -3141244329314892935
+    second: Ninja_P9_263
+  - first:
+      213: 8415809826732107710
+    second: Ninja_P9_264
+  - first:
+      213: 3124609094062176679
+    second: Ninja_P9_265
+  - first:
+      213: -252412221236165777
+    second: Ninja_P9_266
+  - first:
+      213: -5710603757368568762
+    second: Ninja_P9_267
+  - first:
+      213: -2166096994640224685
+    second: Ninja_P9_268
+  - first:
+      213: -1381126897796877531
+    second: Ninja_P9_269
+  - first:
+      213: -112116341666213482
+    second: Ninja_P9_270
+  - first:
+      213: -106510044678157284
+    second: Ninja_P9_271
+  - first:
+      213: 2572647435045067214
+    second: Ninja_P9_272
+  - first:
+      213: -9157238992493788605
+    second: Ninja_P9_273
+  - first:
+      213: -236766489826130962
+    second: Ninja_P9_274
+  - first:
+      213: 6324439270051530880
+    second: Ninja_P9_275
+  - first:
+      213: -3687528547922482655
+    second: Ninja_P9_276
+  - first:
+      213: 577479371582948144
+    second: Ninja_P9_277
+  - first:
+      213: -7022084614561829031
+    second: Ninja_P9_278
+  - first:
+      213: 2508773653675756594
+    second: Ninja_P9_279
+  - first:
+      213: 6158758853526176959
+    second: Ninja_P9_280
+  - first:
+      213: -858450572679787832
+    second: Ninja_P9_281
+  - first:
+      213: 5319598295618118023
+    second: Ninja_P9_282
+  - first:
+      213: 6821069934858857111
+    second: Ninja_P9_283
+  - first:
+      213: -7651088088220144245
+    second: Ninja_P9_284
+  - first:
+      213: -1068005915201049484
+    second: Ninja_P9_285
+  - first:
+      213: -6006534036454217428
+    second: Ninja_P9_286
+  - first:
+      213: -4466744656933844971
+    second: Ninja_P9_287
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ninja_P9_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 3023
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e8c29925c2f71e0800000000000000
+      internalID: -2197989359864738182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 3023
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b644232fd8b6e40800000000000000
+      internalID: 5650766228831365926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 3023
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b454e9c43cec7f0800000000000000
+      internalID: -590319767298684070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 3023
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e3028d3f00ce650800000000000000
+      internalID: 6263382229068562003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 3023
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c186848c01ba88b0800000000000000
+      internalID: -5149108556623609408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 3023
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e440e0dc9db80c00800000000000000
+      internalID: 867151409485726945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 3023
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6357b6be7afb1d110800000000000000
+      internalID: 1284018096707433782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 3023
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86238a8a4a0693ee0800000000000000
+      internalID: -1280886358689697176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2959
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ce4dc7caa75e3c0800000000000000
+      internalID: -4330920585399571425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2959
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666efa901e586f060800000000000000
+      internalID: 6986919073488561766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2959
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e524b3d7b3a827270800000000000000
+      internalID: 8246805855777538654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2959
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc21e6b7b0f4ba20800000000000000
+      internalID: 3077349117238783152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2959
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c9958b692209720800000000000000
+      internalID: 2850816594858843222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_13
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2959
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8184ddb9e4560c70800000000000000
+      internalID: 8936923873452261774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_14
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2959
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653eb28fa7c70fa50800000000000000
+      internalID: 6552874325415551830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_15
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2959
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2663ec6499ff28330800000000000000
+      internalID: 3711810076689708642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2895
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a04e5446664c470800000000000000
+      internalID: 8413962584690264585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_17
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2895
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317cb8e3ad2089380800000000000000
+      internalID: -8964411921905498349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_18
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2895
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3af40617c44cc630800000000000000
+      internalID: 3948606595155687997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2895
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3672821421e2cc0800000000000000
+      internalID: -3734026969987718169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 2895
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cda417d8116376a0800000000000000
+      internalID: -6452707081776222783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_21
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2895
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15be36e1bc252c8f0800000000000000
+      internalID: -521763574479852719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_22
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 2895
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6dff90f91c16ab0800000000000000
+      internalID: -5016515621102299426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_23
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2895
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60cc0a68ac4e2500800000000000000
+      internalID: 373320105335767148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2831
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c091e6368c0d48910800000000000000
+      internalID: 1838824106954201356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_25
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2831
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65024c1e76cdb560800000000000000
+      internalID: 7331234013371303277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2831
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb6c0f4684fceb20800000000000000
+      internalID: 3165173495823625196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_27
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2831
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4b5469eb1fc9890800000000000000
+      internalID: -7449813882710412056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_28
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2831
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42f0dcda99b09410800000000000000
+      internalID: 1481888352185676364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2831
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2624a53b021b6e280800000000000000
+      internalID: -9014322850129362334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_30
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2831
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979c2f5a531c87430800000000000000
+      internalID: 3780984323339110777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_31
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2831
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cfc2d6a62110ef0800000000000000
+      internalID: -143813464791647077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_32
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2767
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c21cec2e4e58ee0800000000000000
+      internalID: -1259348857997677434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_33
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2768
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38aa918947e675b0800000000000000
+      internalID: -5370851202699712451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2769
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e879b194c617a1620800000000000000
+      internalID: 2745631632732690318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_35
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2770
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94778126644b2e230800000000000000
+      internalID: 3666691261019486025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_36
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2767
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1301f2909ab8a5360800000000000000
+      internalID: 7159188115778637873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_37
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 2768
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7ea8a4eb0c8b120800000000000000
+      internalID: 2429903922493319138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_38
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2769
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4318bbaaa4152d10800000000000000
+      internalID: 2100107524496167758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_39
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2770
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5e9dd8d9b5ba420800000000000000
+      internalID: 2642306338630788567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_40
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2703
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37721c407cdc2f220800000000000000
+      internalID: 2518301396315481971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2703
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56d1056fcd56d200800000000000000
+      internalID: 204453978426168926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_42
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2703
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6857bf9ce5507b0800000000000000
+      internalID: -5258692768284965167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_43
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2703
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9173f1ea191938890800000000000000
+      internalID: -7456956503117842663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_44
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2703
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0671598ada093bf0800000000000000
+      internalID: -344231962794166770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_45
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2703
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621e8381615f5e870800000000000000
+      internalID: 8711638529462559014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_46
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2703
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34537f772715fb190800000000000000
+      internalID: -7944541665577454269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_47
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2703
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c18e156e79de1520800000000000000
+      internalID: 2674814365590258118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_48
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303404938466266b0800000000000000
+      internalID: -5304564950704831741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2639
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fda3592d312451f0800000000000000
+      internalID: -1057183465955152392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_50
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2638
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f84f35f01c624f0800000000000000
+      internalID: -853782807762923617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_51
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2638
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ef2d848dd462780800000000000000
+      internalID: -8708187238144213393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_52
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa1b1b0d9fc18fc0800000000000000
+      internalID: -3494283562459653468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_53
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2639
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80463de749cea5690800000000000000
+      internalID: -7612512097589304312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2638
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b7af3cce6824910800000000000000
+      internalID: 1820165550869478167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_55
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2638
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1ebff8a9116cd50800000000000000
+      internalID: 6757107646454292958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_56
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2575
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2ab7aa055db7d50800000000000000
+      internalID: 6736212210097038032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_57
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2575
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee7f0c57322fa7c0800000000000000
+      internalID: -4057987118074462485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_58
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2575
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f023277479385c0800000000000000
+      internalID: -4214358493174296787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_59
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2575
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8025f680f79f6ff0800000000000000
+      internalID: -40646812310888309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_60
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2575
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3350a303e1585a40800000000000000
+      internalID: 5357121792217469757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_61
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2575
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8a4c2d266ecaa80800000000000000
+      internalID: -8454129088363976522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_62
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2575
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c4d2e176ac479a0800000000000000
+      internalID: -6236137039764566901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_63
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2575
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dd8d0130345b300800000000000000
+      internalID: 267193433345023290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_64
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2510
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab18afa38d4f9bb0800000000000000
+      internalID: -4927134239336948830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_65
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2511
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc5add9303ff6d70800000000000000
+      internalID: 9038710174014659793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_66
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2515
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff595e9112175c0800000000000000
+      internalID: -4219554980759732456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_67
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2516
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5caddee27faaeced0800000000000000
+      internalID: -2391786373466170683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_68
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2510
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0371944d0ab0010800000000000000
+      internalID: 1156194562970431720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_69
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2511
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7da1c2b448fc960800000000000000
+      internalID: 7624458152558909405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_70
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2515
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c558a99acfad2e0800000000000000
+      internalID: -2100088470842811238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_71
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2516
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b6923bc14ddd370800000000000000
+      internalID: 8349062503944776505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2448
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f496aa2eab7b630800000000000000
+      internalID: 3942825481470562106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_73
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2448
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9a25fe674ba8460800000000000000
+      internalID: 7244801373493176809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2447
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba64ae8fe011f1c10800000000000000
+      internalID: 2026357113343329963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2447
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5143dfb945daae70800000000000000
+      internalID: 9127342107547353437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2448
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050dc1c2023c8e6e0800000000000000
+      internalID: -1807980707442798512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_77
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2448
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3358acf22b399a240800000000000000
+      internalID: 4803532871082607923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2447
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64e3aba3ebfc6860800000000000000
+      internalID: 7524666032685048941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_79
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 2447
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9f3e5c6e2e4a8e0800000000000000
+      internalID: -1682970879939315288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_80
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2380
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab737738f61436470800000000000000
+      internalID: 8386618878296799162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_81
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2382
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f93aac7227758120800000000000000
+      internalID: 2415467765158263289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_82
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2380
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0daaf1c9d7dd9810800000000000000
+      internalID: 1773811158516149519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_83
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2380
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e30136b61888fd20800000000000000
+      internalID: 3312547157058323425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_84
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2380
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46e6d9a07717f10800000000000000
+      internalID: 2265722975018706097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_85
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2382
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3037509f8b150c80800000000000000
+      internalID: -8357243230100180933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_86
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2380
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d83a002340088020800000000000000
+      internalID: 2344123894346692825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_87
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2380
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f55df3a66d1d60c0800000000000000
+      internalID: -4580972919290767880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_88
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2320
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c755132a08b19620800000000000000
+      internalID: 2779204798742091713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_89
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 2320
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bd12dde3c87c450800000000000000
+      internalID: 6109005621177211681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_90
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2319
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e005dd2b2e50f10800000000000000
+      internalID: 2235442047904386603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_91
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2319
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ded1e48217686a0800000000000000
+      internalID: -6447341398611071637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_92
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 2320
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d31d1ad26871260800000000000000
+      internalID: 7068265670727777648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_93
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 2320
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cf3b862a790ed50800000000000000
+      internalID: 6764573364107607084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_94
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 2319
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73df528b0bbeaa7a0800000000000000
+      internalID: -6365015979098505929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_95
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 2319
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea95649fa5cc1f790800000000000000
+      internalID: -7497987213493904978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_96
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2257
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f033dbc252f87bf0800000000000000
+      internalID: -326244535563505421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_97
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2252
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcdcbc755f69bf90800000000000000
+      internalID: -6937391338031883018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_98
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2252
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c6d654a6ddfefa0800000000000000
+      internalID: -5769149149137245094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_99
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2254
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac025b5a3c484cf0800000000000000
+      internalID: -267880364304626515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_100
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2255
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efa697232c3a1900800000000000000
+      internalID: 655902817421537253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_101
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2255
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaf34170a0d439f0800000000000000
+      internalID: -489537071962916183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_102
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2190
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e476c18f3196d79c0800000000000000
+      internalID: -3927867765509298354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2190
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc9086aab17b95e0800000000000000
+      internalID: -1901801371162600232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_104
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2190
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d366227d2ff1de0800000000000000
+      internalID: -1360101556633584297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_105
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2190
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec73ce74f0b2998e0800000000000000
+      internalID: -1686269240842373170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_106
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2190
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2305df7a624ccc160800000000000000
+      internalID: 7047223187234181170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_107
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2190
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0bb4d73fd32a5d0800000000000000
+      internalID: -3052809481415315250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_108
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2125
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102260f13579a87f0800000000000000
+      internalID: -609508416296705535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_109
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2125
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b8ff07706b966a0800000000000000
+      internalID: -6455428447782073452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_110
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2126
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e20315b7eeae3e0800000000000000
+      internalID: -2023542869139116408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_111
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2126
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d243c3f6260291380800000000000000
+      internalID: -9000126773178125267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_112
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2125
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd9b3ae5fb575c10800000000000000
+      internalID: 2042202067790699985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_113
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2125
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395b417174e224120800000000000000
+      internalID: 2396528834579314067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_114
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2062
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f872b3fa313505ed0800000000000000
+      internalID: -2427348855143323761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_115
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 2062
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa079a46676cd4e30800000000000000
+      internalID: 4489462615355519146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_116
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 2062
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7fc7d0f7bc23620800000000000000
+      internalID: 2752486068824373221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_117
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2062
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33080a14f1bf1900800000000000000
+      internalID: 657439732586251067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_118
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2062
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32b3a147dd297250800000000000000
+      internalID: 5942831585834545723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_119
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2062
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a245a80746c9e0800000000000000
+      internalID: -1601514515025714352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_120
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2000
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3545a120f0769b480800000000000000
+      internalID: -8882955475854142381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_121
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2000
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960e045718859290800000000000000
+      internalID: -7884245938866354541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_122
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1997
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f0d22a2598b39a0800000000000000
+      internalID: -6252252669672616065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_123
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1997
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5fdd53b477ab340800000000000000
+      internalID: 4880344311119345056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_124
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1999
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a73c5fa68c7b59d0800000000000000
+      internalID: -2784495026689001568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_125
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1999
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b255a5ff61637f450800000000000000
+      internalID: 6122421690834769195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_126
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1934
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f08412cc5e65190800000000000000
+      internalID: -7973933425318424756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_127
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1934
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a80232056ab4e650800000000000000
+      internalID: 6261334324943128744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_128
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1934
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b6e618401d857c0800000000000000
+      internalID: -4082283244929783012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_129
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1934
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178522530dd41e480800000000000000
+      internalID: -8871724234303186831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_130
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1934
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d1ee7ad419b8220800000000000000
+      internalID: 2489242981768240491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_131
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1934
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77aac88038bb0fce0800000000000000
+      internalID: -1373391714889454985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_132
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1869
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35dd977eb62a0dc80800000000000000
+      internalID: -8299955528915100333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_133
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1869
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab681f4f5ed38580800000000000000
+      internalID: -8825966343785780307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_134
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1870
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb960e3d66904a10800000000000000
+      internalID: 1891677239431830458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_135
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1870
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860f22820dc502e30800000000000000
+      internalID: 4476680078702604392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_136
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1869
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d643096eb67bd4fa0800000000000000
+      internalID: -5814789869807848339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_137
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1869
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3804d67a066bb20b0800000000000000
+      internalID: -5752303572793606013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_138
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1806
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5869dd38631135e0800000000000000
+      internalID: -1931741426730047393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_139
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1806
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e67263ccc946970800000000000000
+      internalID: 8747288777156161102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_140
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1806
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443f0294e3a79b1f0800000000000000
+      internalID: -1028656631943990460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1806
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99a3f707f0197700800000000000000
+      internalID: 538480283623860637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_142
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1806
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead1c8fc8a7fe8e80800000000000000
+      internalID: -8174323969222238802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_143
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1806
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291014ce93a699370800000000000000
+      internalID: 8329805782807806354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_144
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1744
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91a3b900fc38fd10800000000000000
+      internalID: 2159543022976737693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_145
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1743
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c0cd26882bf1aa0800000000000000
+      internalID: -6188031064139887515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_146
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1742
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90f2ae2791233c60800000000000000
+      internalID: 7796612313114669214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_147
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1742
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f971edec54b316050800000000000000
+      internalID: 5791975766784612255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_148
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1742
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e21fe9464ec51890800000000000000
+      internalID: -7487852004150144284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_149
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1742
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9407e33d6df0910800000000000000
+      internalID: 1805898178372848069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_150
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1742
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a2cfb6b00ba5470800000000000000
+      internalID: 8384207219406416388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_151
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1742
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2442f8e582d21ac10800000000000000
+      internalID: 2062979755720778818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_152
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1743
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a962e26aaa35be3c0800000000000000
+      internalID: -4329274624389011814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_153
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1743
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b56ee085a553fd00800000000000000
+      internalID: 1005241311154824628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_154
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1678
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5621b54c5d4d99270800000000000000
+      internalID: 8257865406347940453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_155
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1678
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da133aa763aed9460800000000000000
+      internalID: 7250208494843015597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_156
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1678
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1866cb3b0ab7c0eb0800000000000000
+      internalID: -4752287576642263423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_157
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1678
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6a0c9e912e62770800000000000000
+      internalID: 8585798340552206001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_158
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1678
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7778356e55e551620800000000000000
+      internalID: 2744203270981650295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_159
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1678
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d90ada2aacb58f0800000000000000
+      internalID: -550623729376256629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_160
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1678
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d37864b64ae57a0800000000000000
+      internalID: -6386486440913060488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_161
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1678
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0753c47a14b3350800000000000000
+      internalID: 5997459515567861923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_162
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1679
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb76302d91931c0e0800000000000000
+      internalID: -2251455555648133189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_163
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1679
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b779ebb7febe37b30800000000000000
+      internalID: 4284027084365272955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_164
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1614
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239009bbdbedb6420800000000000000
+      internalID: 2624436114350410034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_165
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1614
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bb1b06350128560800000000000000
+      internalID: 7314426695093697338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_166
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1614
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92237f14d2a94b950800000000000000
+      internalID: 6463960884354429481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_167
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1614
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7593d9a3d743f24d0800000000000000
+      internalID: -3157247101304489641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_168
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1614
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8375770ea08f84b00800000000000000
+      internalID: 813172458339653432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_169
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1614
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050338e6eaa4b8580800000000000000
+      internalID: -8823876931863498672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_170
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1614
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b201b23d51c31be0800000000000000
+      internalID: -1507648844212403533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_171
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1613
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c9cf65664ae3140800000000000000
+      internalID: 4701375820474391708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_172
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1613
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d3e4aa2fbd92af0800000000000000
+      internalID: -420563254896607995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_173
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1613
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6115fbc6c986110f0800000000000000
+      internalID: -1148021408954101482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_174
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1550
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b59c73bb1997e470800000000000000
+      internalID: 8423869972274255286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_175
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1550
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05958f38157907090800000000000000
+      internalID: -8038758958494099120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_176
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1550
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbe5427dea2e2d10800000000000000
+      internalID: 2102665275341401037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_177
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1550
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec97d5fc458103540800000000000000
+      internalID: 4985511540034468302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_178
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1550
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4650f9a50f5db70800000000000000
+      internalID: 8923302508710159557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_179
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1550
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8ac225013bef9e0800000000000000
+      internalID: -1585633136108328714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_180
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1550
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c344b3fe2c56f40800000000000000
+      internalID: 5721193234391383118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_181
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1550
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0d4e6bda150bf00800000000000000
+      internalID: 1130493313009635518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_182
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1551
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494739b0f3eb70e00800000000000000
+      internalID: 1010985819354395796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_183
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1551
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955cf02c28b0fc2c0800000000000000
+      internalID: -4409292853942958759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_184
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1487
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fcb7b9116431230800000000000000
+      internalID: 3608304767890870072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_185
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1491
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba524190985d7440800000000000000
+      internalID: 4935198144603511480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_186
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1488
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c2b457252efee40800000000000000
+      internalID: 5688013698175282320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_187
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1423
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df621066bce23e10800000000000000
+      internalID: 2176061838013394903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_188
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1423
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac5907692423d8c0800000000000000
+      internalID: -3975794285797090130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_189
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1423
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368ef146ff98200a0800000000000000
+      internalID: -6916814347698182045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_190
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1358
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afdde2f49b5975f0800000000000000
+      internalID: -758474366946254941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_191
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1357
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cecc60b3f234d30800000000000000
+      internalID: 4414423990316887041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_192
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1355
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4984e2c42d6f770800000000000000
+      internalID: 8644327759420101846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_193
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1295
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6170ef66755f7230800000000000000
+      internalID: 3638720991110132079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_194
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1295
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaef3c5c21d11d70800000000000000
+      internalID: 9012214317801532131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_195
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1295
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31788890dadde7160800000000000000
+      internalID: 7025296204003575571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_196
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1231
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e030c73a86029aaa0800000000000000
+      internalID: -6149348182406200562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_197
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1231
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02482979ddb02f3d0800000000000000
+      internalID: -3174461740984138720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_198
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1167
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fad64fbb8fb1aa0800000000000000
+      internalID: -6189079776747212992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_199
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1167
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6209e8b93fd7cdab0800000000000000
+      internalID: -4981968602538274778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_200
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1103
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b648f828da09445b0800000000000000
+      internalID: -5385020179534085013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_201
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1103
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9751db6a6764ee340800000000000000
+      internalID: 4894927320415802745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_202
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1039
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33c123b392ec1090800000000000000
+      internalID: -8062320108906626241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_203
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1039
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a0ee7c216117360800000000000000
+      internalID: 7165532752042658399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_204
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 975
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca28d51c081c49d0800000000000000
+      internalID: -2788827629064017207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_205
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 975
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b82af4d5d3270750800000000000000
+      internalID: 6271020407444875449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_206
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 975
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a286601d0bdab60800000000000000
+      internalID: 7759052144831375964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_207
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 975
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4fd2dad96eee440800000000000000
+      internalID: 4967161003925959870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_208
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 975
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab625264e66cacc0800000000000000
+      internalID: -3698468062889874525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_209
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 975
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba831cb6570ac610800000000000000
+      internalID: 1642133083233946295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_210
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 975
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa2290b04159d5b0800000000000000
+      internalID: -5343150144616256783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_211
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 975
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed20c6761fc107b0800000000000000
+      internalID: -5259695194403492384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_212
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 911
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb4227c971fb8cd0800000000000000
+      internalID: -2554682858268374051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_213
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 911
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf290c2489960fbf0800000000000000
+      internalID: -292617873103219972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_214
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 911
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14b3cd0262e4c7e0800000000000000
+      internalID: -1746021844747308004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_215
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 911
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850f5c20affc288e0800000000000000
+      internalID: -1692561837242585000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_216
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 911
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbfbe86f28b15740800000000000000
+      internalID: 5139091163569716157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_217
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 911
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f699df5f22cdc60800000000000000
+      internalID: 7844183090889584386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_218
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 911
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173990e7bb559b230800000000000000
+      internalID: 3655046836349670257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_219
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 911
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032be50213bbc2410800000000000000
+      internalID: 1453742599404696112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_220
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 847
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1b3386a9d748b30800000000000000
+      internalID: 4288690847290208763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_221
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bfad1ba2d14d440800000000000000
+      internalID: 4959621158851509142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_222
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c7007abf0da70b0800000000000000
+      internalID: -5730037796618339277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_223
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244cee10b63d8b5e0800000000000000
+      internalID: -1893531186761907134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b78db6b3ff459910800000000000000
+      internalID: 1843467530639607734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_225
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 847
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110419ba41c4498f0800000000000000
+      internalID: -534718804088766447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_226
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 847
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e31876d1311942d0800000000000000
+      internalID: -3294082746695543839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_227
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 847
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0a58e8cdfaafbe0800000000000000
+      internalID: -1442647368800034620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_228
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 783
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40c186c3efede6c0800000000000000
+      internalID: -4112367123152388018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_229
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 783
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa7e64366b9f6e0800000000000000
+      internalID: -1803209638277567945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_230
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 783
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998d0aed9f62dec40800000000000000
+      internalID: 5543129570986743961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_231
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 783
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d0307e9587ee340800000000000000
+      internalID: 4894982172521467264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_232
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 783
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2ab9c80b2b7e420800000000000000
+      internalID: 2659290576328565472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_233
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 783
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fdf6093ff7911e0800000000000000
+      internalID: -2226607856680968379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_234
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 783
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0c10b1e2af7b6d0800000000000000
+      internalID: -2974633952926383949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_235
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 783
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753bcad7fe6e72d40800000000000000
+      internalID: 5559666181292208983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_236
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 719
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6910c8a58c626e90800000000000000
+      internalID: -7033940346681681557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_237
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 720
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3793048a06b74c0800000000000000
+      internalID: -4288727944391986214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_238
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 721
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82388db2a17dbaf80800000000000000
+      internalID: -8094139397863603416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_239
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 722
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afc0473e2b6bce80800000000000000
+      internalID: -8157308453811859545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_240
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 719
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4332136fc4e9cf0800000000000000
+      internalID: -243672709561371466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_241
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 720
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f5ce55f0f654de0800000000000000
+      internalID: -1349550401670848750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_242
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 721
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512747958a3fa4850800000000000000
+      internalID: 6362165327995105813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_243
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 722
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb36f6a0eac3f940800000000000000
+      internalID: 5328825850332068801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_244
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 655
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e92b77d64655f30800000000000000
+      internalID: 4563664218732273311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 655
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b6f7795e85d4620800000000000000
+      internalID: 2759959889760447239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_246
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 655
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d432c22d1b358070800000000000000
+      internalID: 8107951700473689304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_247
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 655
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ab6e20063de1790800000000000000
+      internalID: -7557370715362117032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_248
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 655
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a7cb21525a69d10800000000000000
+      internalID: 2132073052253223574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 655
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcc05f650d82cc80800000000000000
+      internalID: -8303919708435854126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_250
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 655
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c91533191c27ee0800000000000000
+      internalID: -1264735715962282899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_251
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 655
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f0bb6ca893cd410800000000000000
+      internalID: 1503139643837321109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_252
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b55038c98fd43f0800000000000000
+      internalID: -914801798189589678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_253
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 591
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71e30eea8d83d1c0800000000000000
+      internalID: -4480081576465276550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_254
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 590
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078f79dcebfc32430800000000000000
+      internalID: 3757074932557150320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_255
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 590
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a89ad059b5561d0800000000000000
+      internalID: -3358177251397367204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_256
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdfdb2c2e6948d60800000000000000
+      internalID: 7891598347733958140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_257
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 591
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1d680061aa3feb0800000000000000
+      internalID: -4687215775687716383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_258
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 590
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9155185f2d384e0800000000000000
+      internalID: -1980507459234227726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_259
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 590
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b257eb91f06fc33e0800000000000000
+      internalID: -2072511183780416213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_260
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 527
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c471659efdce3a0800000000000000
+      internalID: -6634681957758841794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_261
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 527
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633d141be59c7f2e0800000000000000
+      internalID: -2091982093352316106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_262
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 527
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3b1082b1e6b5150800000000000000
+      internalID: 5862400402867205079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_263
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 527
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973c97eecee0864d0800000000000000
+      internalID: -3141244329314892935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_264
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 527
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7eb93d276fac470800000000000000
+      internalID: 8415809826732107710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_265
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 527
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9f7898a67dc5b20800000000000000
+      internalID: 3124609094062176679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_266
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 527
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6340401c604f7cf0800000000000000
+      internalID: -252412221236165777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_267
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 527
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6441905832cdfb0b0800000000000000
+      internalID: -5710603757368568762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_268
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 463
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e9d65824a70f1e0800000000000000
+      internalID: -2166096994640224685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_269
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 467
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523741b676045dce0800000000000000
+      internalID: -1381126897796877531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_270
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 464
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691187108cea17ef0800000000000000
+      internalID: -112116341666213482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_271
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 399
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c82fdbda9958ef0800000000000000
+      internalID: -106510044678157284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_272
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 399
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec95e223631e3b320800000000000000
+      internalID: 2572647435045067214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_273
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 399
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3424d0947a3fae080800000000000000
+      internalID: -9157238992493788605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_274
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 334
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee38237c126d6bcf0800000000000000
+      internalID: -236766489826130962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_275
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 333
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088c3fef10ce4c750800000000000000
+      internalID: 6324439270051530880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_276
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 331
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ae7f1b25443dcc0800000000000000
+      internalID: -3687528547922482655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_277
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 271
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0334158cd6e930800800000000000000
+      internalID: 577479371582948144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_278
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 271
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f6e466f3b8c8e90800000000000000
+      internalID: -7022084614561829031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_279
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 271
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cc3319854f0d220800000000000000
+      internalID: 2508773653675756594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_280
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 207
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb448b9fb8e487550800000000000000
+      internalID: 6158758853526176959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_281
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 207
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cac03e90cb2614f0800000000000000
+      internalID: -858450572679787832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_282
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 143
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7816716277203d940800000000000000
+      internalID: 5319598295618118023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_283
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 143
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aeb5757fe49ae50800000000000000
+      internalID: 6821069934858857111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_284
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 79
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d6a64cbefd1d590800000000000000
+      internalID: -7651088088220144245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_285
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 79
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cec66574ead21f0800000000000000
+      internalID: -1068005915201049484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_286
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 15
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c296ad92e1184aca0800000000000000
+      internalID: -6006534036454217428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ninja_P9_287
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 15
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518851d766fe202c0800000000000000
+      internalID: -4466744656933844971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ninja_P9_0: -2197989359864738182
+      Ninja_P9_1: 5650766228831365926
+      Ninja_P9_10: 8246805855777538654
+      Ninja_P9_100: 655902817421537253
+      Ninja_P9_101: -489537071962916183
+      Ninja_P9_102: -3927867765509298354
+      Ninja_P9_103: -1901801371162600232
+      Ninja_P9_104: -1360101556633584297
+      Ninja_P9_105: -1686269240842373170
+      Ninja_P9_106: 7047223187234181170
+      Ninja_P9_107: -3052809481415315250
+      Ninja_P9_108: -609508416296705535
+      Ninja_P9_109: -6455428447782073452
+      Ninja_P9_11: 3077349117238783152
+      Ninja_P9_110: -2023542869139116408
+      Ninja_P9_111: -9000126773178125267
+      Ninja_P9_112: 2042202067790699985
+      Ninja_P9_113: 2396528834579314067
+      Ninja_P9_114: -2427348855143323761
+      Ninja_P9_115: 4489462615355519146
+      Ninja_P9_116: 2752486068824373221
+      Ninja_P9_117: 657439732586251067
+      Ninja_P9_118: 5942831585834545723
+      Ninja_P9_119: -1601514515025714352
+      Ninja_P9_12: 2850816594858843222
+      Ninja_P9_120: -8882955475854142381
+      Ninja_P9_121: -7884245938866354541
+      Ninja_P9_122: -6252252669672616065
+      Ninja_P9_123: 4880344311119345056
+      Ninja_P9_124: -2784495026689001568
+      Ninja_P9_125: 6122421690834769195
+      Ninja_P9_126: -7973933425318424756
+      Ninja_P9_127: 6261334324943128744
+      Ninja_P9_128: -4082283244929783012
+      Ninja_P9_129: -8871724234303186831
+      Ninja_P9_13: 8936923873452261774
+      Ninja_P9_130: 2489242981768240491
+      Ninja_P9_131: -1373391714889454985
+      Ninja_P9_132: -8299955528915100333
+      Ninja_P9_133: -8825966343785780307
+      Ninja_P9_134: 1891677239431830458
+      Ninja_P9_135: 4476680078702604392
+      Ninja_P9_136: -5814789869807848339
+      Ninja_P9_137: -5752303572793606013
+      Ninja_P9_138: -1931741426730047393
+      Ninja_P9_139: 8747288777156161102
+      Ninja_P9_14: 6552874325415551830
+      Ninja_P9_140: -1028656631943990460
+      Ninja_P9_141: 538480283623860637
+      Ninja_P9_142: -8174323969222238802
+      Ninja_P9_143: 8329805782807806354
+      Ninja_P9_144: 2159543022976737693
+      Ninja_P9_145: -6188031064139887515
+      Ninja_P9_146: 7796612313114669214
+      Ninja_P9_147: 5791975766784612255
+      Ninja_P9_148: -7487852004150144284
+      Ninja_P9_149: 1805898178372848069
+      Ninja_P9_15: 3711810076689708642
+      Ninja_P9_150: 8384207219406416388
+      Ninja_P9_151: 2062979755720778818
+      Ninja_P9_152: -4329274624389011814
+      Ninja_P9_153: 1005241311154824628
+      Ninja_P9_154: 8257865406347940453
+      Ninja_P9_155: 7250208494843015597
+      Ninja_P9_156: -4752287576642263423
+      Ninja_P9_157: 8585798340552206001
+      Ninja_P9_158: 2744203270981650295
+      Ninja_P9_159: -550623729376256629
+      Ninja_P9_16: 8413962584690264585
+      Ninja_P9_160: -6386486440913060488
+      Ninja_P9_161: 5997459515567861923
+      Ninja_P9_162: -2251455555648133189
+      Ninja_P9_163: 4284027084365272955
+      Ninja_P9_164: 2624436114350410034
+      Ninja_P9_165: 7314426695093697338
+      Ninja_P9_166: 6463960884354429481
+      Ninja_P9_167: -3157247101304489641
+      Ninja_P9_168: 813172458339653432
+      Ninja_P9_169: -8823876931863498672
+      Ninja_P9_17: -8964411921905498349
+      Ninja_P9_170: -1507648844212403533
+      Ninja_P9_171: 4701375820474391708
+      Ninja_P9_172: -420563254896607995
+      Ninja_P9_173: -1148021408954101482
+      Ninja_P9_174: 8423869972274255286
+      Ninja_P9_175: -8038758958494099120
+      Ninja_P9_176: 2102665275341401037
+      Ninja_P9_177: 4985511540034468302
+      Ninja_P9_178: 8923302508710159557
+      Ninja_P9_179: -1585633136108328714
+      Ninja_P9_18: 3948606595155687997
+      Ninja_P9_180: 5721193234391383118
+      Ninja_P9_181: 1130493313009635518
+      Ninja_P9_182: 1010985819354395796
+      Ninja_P9_183: -4409292853942958759
+      Ninja_P9_184: 3608304767890870072
+      Ninja_P9_185: 4935198144603511480
+      Ninja_P9_186: 5688013698175282320
+      Ninja_P9_187: 2176061838013394903
+      Ninja_P9_188: -3975794285797090130
+      Ninja_P9_189: -6916814347698182045
+      Ninja_P9_19: -3734026969987718169
+      Ninja_P9_190: -758474366946254941
+      Ninja_P9_191: 4414423990316887041
+      Ninja_P9_192: 8644327759420101846
+      Ninja_P9_193: 3638720991110132079
+      Ninja_P9_194: 9012214317801532131
+      Ninja_P9_195: 7025296204003575571
+      Ninja_P9_196: -6149348182406200562
+      Ninja_P9_197: -3174461740984138720
+      Ninja_P9_198: -6189079776747212992
+      Ninja_P9_199: -4981968602538274778
+      Ninja_P9_2: -590319767298684070
+      Ninja_P9_20: -6452707081776222783
+      Ninja_P9_200: -5385020179534085013
+      Ninja_P9_201: 4894927320415802745
+      Ninja_P9_202: -8062320108906626241
+      Ninja_P9_203: 7165532752042658399
+      Ninja_P9_204: -2788827629064017207
+      Ninja_P9_205: 6271020407444875449
+      Ninja_P9_206: 7759052144831375964
+      Ninja_P9_207: 4967161003925959870
+      Ninja_P9_208: -3698468062889874525
+      Ninja_P9_209: 1642133083233946295
+      Ninja_P9_21: -521763574479852719
+      Ninja_P9_210: -5343150144616256783
+      Ninja_P9_211: -5259695194403492384
+      Ninja_P9_212: -2554682858268374051
+      Ninja_P9_213: -292617873103219972
+      Ninja_P9_214: -1746021844747308004
+      Ninja_P9_215: -1692561837242585000
+      Ninja_P9_216: 5139091163569716157
+      Ninja_P9_217: 7844183090889584386
+      Ninja_P9_218: 3655046836349670257
+      Ninja_P9_219: 1453742599404696112
+      Ninja_P9_22: -5016515621102299426
+      Ninja_P9_220: 4288690847290208763
+      Ninja_P9_221: 4959621158851509142
+      Ninja_P9_222: -5730037796618339277
+      Ninja_P9_223: -1893531186761907134
+      Ninja_P9_224: 1843467530639607734
+      Ninja_P9_225: -534718804088766447
+      Ninja_P9_226: -3294082746695543839
+      Ninja_P9_227: -1442647368800034620
+      Ninja_P9_228: -4112367123152388018
+      Ninja_P9_229: -1803209638277567945
+      Ninja_P9_23: 373320105335767148
+      Ninja_P9_230: 5543129570986743961
+      Ninja_P9_231: 4894982172521467264
+      Ninja_P9_232: 2659290576328565472
+      Ninja_P9_233: -2226607856680968379
+      Ninja_P9_234: -2974633952926383949
+      Ninja_P9_235: 5559666181292208983
+      Ninja_P9_236: -7033940346681681557
+      Ninja_P9_237: -4288727944391986214
+      Ninja_P9_238: -8094139397863603416
+      Ninja_P9_239: -8157308453811859545
+      Ninja_P9_24: 1838824106954201356
+      Ninja_P9_240: -243672709561371466
+      Ninja_P9_241: -1349550401670848750
+      Ninja_P9_242: 6362165327995105813
+      Ninja_P9_243: 5328825850332068801
+      Ninja_P9_244: 4563664218732273311
+      Ninja_P9_245: 2759959889760447239
+      Ninja_P9_246: 8107951700473689304
+      Ninja_P9_247: -7557370715362117032
+      Ninja_P9_248: 2132073052253223574
+      Ninja_P9_249: -8303919708435854126
+      Ninja_P9_25: 7331234013371303277
+      Ninja_P9_250: -1264735715962282899
+      Ninja_P9_251: 1503139643837321109
+      Ninja_P9_252: -914801798189589678
+      Ninja_P9_253: -4480081576465276550
+      Ninja_P9_254: 3757074932557150320
+      Ninja_P9_255: -3358177251397367204
+      Ninja_P9_256: 7891598347733958140
+      Ninja_P9_257: -4687215775687716383
+      Ninja_P9_258: -1980507459234227726
+      Ninja_P9_259: -2072511183780416213
+      Ninja_P9_26: 3165173495823625196
+      Ninja_P9_260: -6634681957758841794
+      Ninja_P9_261: -2091982093352316106
+      Ninja_P9_262: 5862400402867205079
+      Ninja_P9_263: -3141244329314892935
+      Ninja_P9_264: 8415809826732107710
+      Ninja_P9_265: 3124609094062176679
+      Ninja_P9_266: -252412221236165777
+      Ninja_P9_267: -5710603757368568762
+      Ninja_P9_268: -2166096994640224685
+      Ninja_P9_269: -1381126897796877531
+      Ninja_P9_27: -7449813882710412056
+      Ninja_P9_270: -112116341666213482
+      Ninja_P9_271: -106510044678157284
+      Ninja_P9_272: 2572647435045067214
+      Ninja_P9_273: -9157238992493788605
+      Ninja_P9_274: -236766489826130962
+      Ninja_P9_275: 6324439270051530880
+      Ninja_P9_276: -3687528547922482655
+      Ninja_P9_277: 577479371582948144
+      Ninja_P9_278: -7022084614561829031
+      Ninja_P9_279: 2508773653675756594
+      Ninja_P9_28: 1481888352185676364
+      Ninja_P9_280: 6158758853526176959
+      Ninja_P9_281: -858450572679787832
+      Ninja_P9_282: 5319598295618118023
+      Ninja_P9_283: 6821069934858857111
+      Ninja_P9_284: -7651088088220144245
+      Ninja_P9_285: -1068005915201049484
+      Ninja_P9_286: -6006534036454217428
+      Ninja_P9_287: -4466744656933844971
+      Ninja_P9_29: -9014322850129362334
+      Ninja_P9_3: 6263382229068562003
+      Ninja_P9_30: 3780984323339110777
+      Ninja_P9_31: -143813464791647077
+      Ninja_P9_32: -1259348857997677434
+      Ninja_P9_33: -5370851202699712451
+      Ninja_P9_34: 2745631632732690318
+      Ninja_P9_35: 3666691261019486025
+      Ninja_P9_36: 7159188115778637873
+      Ninja_P9_37: 2429903922493319138
+      Ninja_P9_38: 2100107524496167758
+      Ninja_P9_39: 2642306338630788567
+      Ninja_P9_4: -5149108556623609408
+      Ninja_P9_40: 2518301396315481971
+      Ninja_P9_41: 204453978426168926
+      Ninja_P9_42: -5258692768284965167
+      Ninja_P9_43: -7456956503117842663
+      Ninja_P9_44: -344231962794166770
+      Ninja_P9_45: 8711638529462559014
+      Ninja_P9_46: -7944541665577454269
+      Ninja_P9_47: 2674814365590258118
+      Ninja_P9_48: -5304564950704831741
+      Ninja_P9_49: -1057183465955152392
+      Ninja_P9_5: 867151409485726945
+      Ninja_P9_50: -853782807762923617
+      Ninja_P9_51: -8708187238144213393
+      Ninja_P9_52: -3494283562459653468
+      Ninja_P9_53: -7612512097589304312
+      Ninja_P9_54: 1820165550869478167
+      Ninja_P9_55: 6757107646454292958
+      Ninja_P9_56: 6736212210097038032
+      Ninja_P9_57: -4057987118074462485
+      Ninja_P9_58: -4214358493174296787
+      Ninja_P9_59: -40646812310888309
+      Ninja_P9_6: 1284018096707433782
+      Ninja_P9_60: 5357121792217469757
+      Ninja_P9_61: -8454129088363976522
+      Ninja_P9_62: -6236137039764566901
+      Ninja_P9_63: 267193433345023290
+      Ninja_P9_64: -4927134239336948830
+      Ninja_P9_65: 9038710174014659793
+      Ninja_P9_66: -4219554980759732456
+      Ninja_P9_67: -2391786373466170683
+      Ninja_P9_68: 1156194562970431720
+      Ninja_P9_69: 7624458152558909405
+      Ninja_P9_7: -1280886358689697176
+      Ninja_P9_70: -2100088470842811238
+      Ninja_P9_71: 8349062503944776505
+      Ninja_P9_72: 3942825481470562106
+      Ninja_P9_73: 7244801373493176809
+      Ninja_P9_74: 2026357113343329963
+      Ninja_P9_75: 9127342107547353437
+      Ninja_P9_76: -1807980707442798512
+      Ninja_P9_77: 4803532871082607923
+      Ninja_P9_78: 7524666032685048941
+      Ninja_P9_79: -1682970879939315288
+      Ninja_P9_8: -4330920585399571425
+      Ninja_P9_80: 8386618878296799162
+      Ninja_P9_81: 2415467765158263289
+      Ninja_P9_82: 1773811158516149519
+      Ninja_P9_83: 3312547157058323425
+      Ninja_P9_84: 2265722975018706097
+      Ninja_P9_85: -8357243230100180933
+      Ninja_P9_86: 2344123894346692825
+      Ninja_P9_87: -4580972919290767880
+      Ninja_P9_88: 2779204798742091713
+      Ninja_P9_89: 6109005621177211681
+      Ninja_P9_9: 6986919073488561766
+      Ninja_P9_90: 2235442047904386603
+      Ninja_P9_91: -6447341398611071637
+      Ninja_P9_92: 7068265670727777648
+      Ninja_P9_93: 6764573364107607084
+      Ninja_P9_94: -6365015979098505929
+      Ninja_P9_95: -7497987213493904978
+      Ninja_P9_96: -326244535563505421
+      Ninja_P9_97: -6937391338031883018
+      Ninja_P9_98: -5769149149137245094
+      Ninja_P9_99: -267880364304626515
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

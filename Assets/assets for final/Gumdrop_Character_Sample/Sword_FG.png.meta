@@ -1,0 +1,5967 @@
+fileFormatVersion: 2
+guid: d81ba359cb6804041abff40f38a07137
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -628449693210431660
+    second: Sword_FG_0
+  - first:
+      213: 7281464292416484080
+    second: Sword_FG_1
+  - first:
+      213: 6638248435720925649
+    second: Sword_FG_2
+  - first:
+      213: -2502838051933093422
+    second: Sword_FG_3
+  - first:
+      213: 6205336922898887048
+    second: Sword_FG_4
+  - first:
+      213: -3176940071080955293
+    second: Sword_FG_5
+  - first:
+      213: 6501310328772359341
+    second: Sword_FG_6
+  - first:
+      213: 1249116766973322286
+    second: Sword_FG_7
+  - first:
+      213: 7811789546250681393
+    second: Sword_FG_8
+  - first:
+      213: 2954824271361709247
+    second: Sword_FG_9
+  - first:
+      213: 7808602765562846417
+    second: Sword_FG_10
+  - first:
+      213: 5927272053568868260
+    second: Sword_FG_11
+  - first:
+      213: 6262979327340471753
+    second: Sword_FG_12
+  - first:
+      213: -8857505510669653888
+    second: Sword_FG_13
+  - first:
+      213: 6651406868738600881
+    second: Sword_FG_14
+  - first:
+      213: -4263627078691017504
+    second: Sword_FG_15
+  - first:
+      213: -6684162976229801121
+    second: Sword_FG_16
+  - first:
+      213: -4888004737746403659
+    second: Sword_FG_17
+  - first:
+      213: 8252572977401339625
+    second: Sword_FG_18
+  - first:
+      213: 5275145659489390275
+    second: Sword_FG_19
+  - first:
+      213: -6886371980331763891
+    second: Sword_FG_20
+  - first:
+      213: -1379934101899011635
+    second: Sword_FG_21
+  - first:
+      213: 3207344092512905591
+    second: Sword_FG_22
+  - first:
+      213: -6569455623838420891
+    second: Sword_FG_23
+  - first:
+      213: 312797960011089219
+    second: Sword_FG_24
+  - first:
+      213: 1070146842291243618
+    second: Sword_FG_25
+  - first:
+      213: -5993507245884278042
+    second: Sword_FG_26
+  - first:
+      213: 2612246489283092248
+    second: Sword_FG_27
+  - first:
+      213: -5834165710065373215
+    second: Sword_FG_28
+  - first:
+      213: -6504955039474694437
+    second: Sword_FG_29
+  - first:
+      213: -7778998998347653542
+    second: Sword_FG_30
+  - first:
+      213: 8486065736681348853
+    second: Sword_FG_31
+  - first:
+      213: 789516078834387396
+    second: Sword_FG_32
+  - first:
+      213: -5769253694373069159
+    second: Sword_FG_33
+  - first:
+      213: -1683644762859025896
+    second: Sword_FG_34
+  - first:
+      213: -1629649209477698202
+    second: Sword_FG_35
+  - first:
+      213: 8444376046655703969
+    second: Sword_FG_36
+  - first:
+      213: -2616319606204069005
+    second: Sword_FG_37
+  - first:
+      213: 2637474337833897221
+    second: Sword_FG_38
+  - first:
+      213: -383955256257509507
+    second: Sword_FG_39
+  - first:
+      213: -4609609736969544658
+    second: Sword_FG_40
+  - first:
+      213: 2191665472301715686
+    second: Sword_FG_41
+  - first:
+      213: 8966261997949887770
+    second: Sword_FG_42
+  - first:
+      213: -82438525555575489
+    second: Sword_FG_43
+  - first:
+      213: -4567592864735465468
+    second: Sword_FG_44
+  - first:
+      213: 2011996756865338650
+    second: Sword_FG_45
+  - first:
+      213: 1075170572654309465
+    second: Sword_FG_46
+  - first:
+      213: 3647341432143599254
+    second: Sword_FG_47
+  - first:
+      213: -7902731978365286650
+    second: Sword_FG_48
+  - first:
+      213: 5790898942424338981
+    second: Sword_FG_49
+  - first:
+      213: 4498159068758792452
+    second: Sword_FG_50
+  - first:
+      213: -6306100671199990191
+    second: Sword_FG_51
+  - first:
+      213: -8378331307060629689
+    second: Sword_FG_52
+  - first:
+      213: -1449132764954955154
+    second: Sword_FG_53
+  - first:
+      213: -8584923842744108636
+    second: Sword_FG_54
+  - first:
+      213: -8734293736197099336
+    second: Sword_FG_55
+  - first:
+      213: -3303631121568688767
+    second: Sword_FG_56
+  - first:
+      213: -9047468598126944393
+    second: Sword_FG_57
+  - first:
+      213: -4512983331851494578
+    second: Sword_FG_58
+  - first:
+      213: -5894209561860660731
+    second: Sword_FG_59
+  - first:
+      213: 1837344841995701859
+    second: Sword_FG_60
+  - first:
+      213: -5177412767501550955
+    second: Sword_FG_61
+  - first:
+      213: 2864124847355340744
+    second: Sword_FG_62
+  - first:
+      213: 1999880239482305616
+    second: Sword_FG_63
+  - first:
+      213: -1824070721370878165
+    second: Sword_FG_64
+  - first:
+      213: -7257945068310939520
+    second: Sword_FG_65
+  - first:
+      213: 1104463263040097882
+    second: Sword_FG_66
+  - first:
+      213: 4019843786779411570
+    second: Sword_FG_67
+  - first:
+      213: 8585929670869223792
+    second: Sword_FG_68
+  - first:
+      213: 5685397000563348731
+    second: Sword_FG_69
+  - first:
+      213: -3212044223427470729
+    second: Sword_FG_70
+  - first:
+      213: -9062030540034580888
+    second: Sword_FG_71
+  - first:
+      213: -6981869587004478687
+    second: Sword_FG_72
+  - first:
+      213: 8997411905474467463
+    second: Sword_FG_73
+  - first:
+      213: 1126358365658489108
+    second: Sword_FG_74
+  - first:
+      213: -2170280149382091678
+    second: Sword_FG_75
+  - first:
+      213: 4647430059303080486
+    second: Sword_FG_76
+  - first:
+      213: 4206414362532822725
+    second: Sword_FG_77
+  - first:
+      213: 8929027661918805750
+    second: Sword_FG_78
+  - first:
+      213: -1528630526026319427
+    second: Sword_FG_79
+  - first:
+      213: -1838140022688227611
+    second: Sword_FG_80
+  - first:
+      213: 4750487734600226786
+    second: Sword_FG_81
+  - first:
+      213: 4261891234600393273
+    second: Sword_FG_82
+  - first:
+      213: 5193278761524362334
+    second: Sword_FG_83
+  - first:
+      213: 5362949184017782579
+    second: Sword_FG_84
+  - first:
+      213: 7180230090994653726
+    second: Sword_FG_85
+  - first:
+      213: -7935751013912318969
+    second: Sword_FG_86
+  - first:
+      213: -6416351269523165524
+    second: Sword_FG_87
+  - first:
+      213: -6648596162742983714
+    second: Sword_FG_88
+  - first:
+      213: -5828173028029905020
+    second: Sword_FG_89
+  - first:
+      213: 491844722232347719
+    second: Sword_FG_90
+  - first:
+      213: 3344139500622078635
+    second: Sword_FG_91
+  - first:
+      213: 6798402645196653830
+    second: Sword_FG_92
+  - first:
+      213: 1281705301965349258
+    second: Sword_FG_93
+  - first:
+      213: -3306058540168084127
+    second: Sword_FG_94
+  - first:
+      213: -8324663403748084886
+    second: Sword_FG_95
+  - first:
+      213: 3314998899067370062
+    second: Sword_FG_96
+  - first:
+      213: -3995260329942096860
+    second: Sword_FG_97
+  - first:
+      213: 3030731607603708003
+    second: Sword_FG_98
+  - first:
+      213: 2618048162041473263
+    second: Sword_FG_99
+  - first:
+      213: 1833747062536836188
+    second: Sword_FG_100
+  - first:
+      213: 8431166319341283706
+    second: Sword_FG_101
+  - first:
+      213: 8664106406549497881
+    second: Sword_FG_102
+  - first:
+      213: 1478948199276089733
+    second: Sword_FG_103
+  - first:
+      213: -2740968953352861244
+    second: Sword_FG_104
+  - first:
+      213: 1631249963273732582
+    second: Sword_FG_105
+  - first:
+      213: 8714996485531449226
+    second: Sword_FG_106
+  - first:
+      213: -6029561752925190302
+    second: Sword_FG_107
+  - first:
+      213: 7476692435234158755
+    second: Sword_FG_108
+  - first:
+      213: 4525255868799405856
+    second: Sword_FG_109
+  - first:
+      213: -5235715863004692392
+    second: Sword_FG_110
+  - first:
+      213: -2221722804228497846
+    second: Sword_FG_111
+  - first:
+      213: -6421722393396080912
+    second: Sword_FG_112
+  - first:
+      213: -5572389954114379529
+    second: Sword_FG_113
+  - first:
+      213: 6815753636151495525
+    second: Sword_FG_114
+  - first:
+      213: 3754976941900688363
+    second: Sword_FG_115
+  - first:
+      213: -4536856862438724140
+    second: Sword_FG_116
+  - first:
+      213: 8385755497152540059
+    second: Sword_FG_117
+  - first:
+      213: -876634887027028406
+    second: Sword_FG_118
+  - first:
+      213: -1179211565090637850
+    second: Sword_FG_119
+  - first:
+      213: 6256561465089244474
+    second: Sword_FG_120
+  - first:
+      213: 5233399999412835847
+    second: Sword_FG_121
+  - first:
+      213: -3578093489509137467
+    second: Sword_FG_122
+  - first:
+      213: 665086462343438689
+    second: Sword_FG_123
+  - first:
+      213: 293558172364107984
+    second: Sword_FG_124
+  - first:
+      213: -8268777326124133256
+    second: Sword_FG_125
+  - first:
+      213: -694739323028994253
+    second: Sword_FG_126
+  - first:
+      213: -7409136285709413288
+    second: Sword_FG_127
+  - first:
+      213: 2513183413703568673
+    second: Sword_FG_128
+  - first:
+      213: 3479084603553906729
+    second: Sword_FG_129
+  - first:
+      213: -5743286591442849866
+    second: Sword_FG_130
+  - first:
+      213: -1963317484149977493
+    second: Sword_FG_131
+  - first:
+      213: -5613652445333017497
+    second: Sword_FG_132
+  - first:
+      213: 2319125214573812339
+    second: Sword_FG_133
+  - first:
+      213: 3069841723193102395
+    second: Sword_FG_134
+  - first:
+      213: 7358794510318630382
+    second: Sword_FG_135
+  - first:
+      213: 6421043242957458872
+    second: Sword_FG_136
+  - first:
+      213: 1378313754137149545
+    second: Sword_FG_137
+  - first:
+      213: -3545176209536494207
+    second: Sword_FG_138
+  - first:
+      213: 600064007626120963
+    second: Sword_FG_139
+  - first:
+      213: -3219719406930842181
+    second: Sword_FG_140
+  - first:
+      213: 9100672031474930686
+    second: Sword_FG_141
+  - first:
+      213: -4245240077112934377
+    second: Sword_FG_142
+  - first:
+      213: 7551787992215971715
+    second: Sword_FG_143
+  - first:
+      213: 4194964951261846205
+    second: Sword_FG_144
+  - first:
+      213: 4470865327837734322
+    second: Sword_FG_145
+  - first:
+      213: -3816558716699372763
+    second: Sword_FG_146
+  - first:
+      213: 6901806430306874117
+    second: Sword_FG_147
+  - first:
+      213: -374960080689288821
+    second: Sword_FG_148
+  - first:
+      213: -3800033541878015859
+    second: Sword_FG_149
+  - first:
+      213: -758094782321551526
+    second: Sword_FG_150
+  - first:
+      213: -5634831518838062244
+    second: Sword_FG_151
+  - first:
+      213: 2127126053494826776
+    second: Sword_FG_152
+  - first:
+      213: -910171104521093301
+    second: Sword_FG_153
+  - first:
+      213: 7855230299045925552
+    second: Sword_FG_154
+  - first:
+      213: -1878139788270557813
+    second: Sword_FG_155
+  - first:
+      213: -4260432642913316555
+    second: Sword_FG_156
+  - first:
+      213: 4024807476542743274
+    second: Sword_FG_157
+  - first:
+      213: -7100569877105452044
+    second: Sword_FG_158
+  - first:
+      213: -8107915054954262244
+    second: Sword_FG_159
+  - first:
+      213: -774073232469204143
+    second: Sword_FG_160
+  - first:
+      213: -1007647899981718277
+    second: Sword_FG_161
+  - first:
+      213: -523937591216101505
+    second: Sword_FG_162
+  - first:
+      213: -6210198119222437245
+    second: Sword_FG_163
+  - first:
+      213: -2492560412291644264
+    second: Sword_FG_164
+  - first:
+      213: 1088181351127401677
+    second: Sword_FG_165
+  - first:
+      213: -8580817379719419178
+    second: Sword_FG_166
+  - first:
+      213: -1557295458398975436
+    second: Sword_FG_167
+  - first:
+      213: 985513951712213446
+    second: Sword_FG_168
+  - first:
+      213: 1933002465038471770
+    second: Sword_FG_169
+  - first:
+      213: -3805616278405252208
+    second: Sword_FG_170
+  - first:
+      213: -9193070010258955736
+    second: Sword_FG_171
+  - first:
+      213: 2496648761595201308
+    second: Sword_FG_172
+  - first:
+      213: -4749404253902143989
+    second: Sword_FG_173
+  - first:
+      213: 5597059955811093555
+    second: Sword_FG_174
+  - first:
+      213: 3056058106071358910
+    second: Sword_FG_175
+  - first:
+      213: -7795468921276240604
+    second: Sword_FG_176
+  - first:
+      213: -7008817395409506250
+    second: Sword_FG_177
+  - first:
+      213: 5814708354907411667
+    second: Sword_FG_178
+  - first:
+      213: -6450466258028141195
+    second: Sword_FG_179
+  - first:
+      213: 1864123599759926255
+    second: Sword_FG_180
+  - first:
+      213: -6140313968907616518
+    second: Sword_FG_181
+  - first:
+      213: 4393096564482520525
+    second: Sword_FG_182
+  - first:
+      213: 7101221874484828984
+    second: Sword_FG_183
+  - first:
+      213: 7043170797188913535
+    second: Sword_FG_184
+  - first:
+      213: -5414044359646366346
+    second: Sword_FG_185
+  - first:
+      213: -5032850768613608853
+    second: Sword_FG_186
+  - first:
+      213: 5971901475028656585
+    second: Sword_FG_187
+  - first:
+      213: -861143257814397821
+    second: Sword_FG_188
+  - first:
+      213: -8570531865805865445
+    second: Sword_FG_189
+  - first:
+      213: 4739554227966229325
+    second: Sword_FG_190
+  - first:
+      213: 6610982664564033318
+    second: Sword_FG_191
+  - first:
+      213: 4220370724234591816
+    second: Sword_FG_192
+  - first:
+      213: -3941880036379291292
+    second: Sword_FG_193
+  - first:
+      213: -3391943521639706131
+    second: Sword_FG_194
+  - first:
+      213: 1028220720074011059
+    second: Sword_FG_195
+  - first:
+      213: 7627037281343690023
+    second: Sword_FG_196
+  - first:
+      213: 6037788258857548161
+    second: Sword_FG_197
+  - first:
+      213: 5914870420484513614
+    second: Sword_FG_198
+  - first:
+      213: -2823957558167416115
+    second: Sword_FG_199
+  - first:
+      213: -4044945561685344955
+    second: Sword_FG_200
+  - first:
+      213: 3357790108007226510
+    second: Sword_FG_201
+  - first:
+      213: 2466795390560253484
+    second: Sword_FG_202
+  - first:
+      213: 5494789734588003083
+    second: Sword_FG_203
+  - first:
+      213: -7159016144843161997
+    second: Sword_FG_204
+  - first:
+      213: -2224780536490908633
+    second: Sword_FG_205
+  - first:
+      213: -693903544479887897
+    second: Sword_FG_206
+  - first:
+      213: 4350344271335637801
+    second: Sword_FG_207
+  - first:
+      213: 681553776393562752
+    second: Sword_FG_208
+  - first:
+      213: 211713587276913620
+    second: Sword_FG_209
+  - first:
+      213: 8012835141657847292
+    second: Sword_FG_210
+  - first:
+      213: 995501774288858638
+    second: Sword_FG_211
+  - first:
+      213: -3334111752274381805
+    second: Sword_FG_212
+  - first:
+      213: -3857515191193098468
+    second: Sword_FG_213
+  - first:
+      213: 7126179618587363998
+    second: Sword_FG_214
+  - first:
+      213: -1718386835497577156
+    second: Sword_FG_215
+  - first:
+      213: 3074205528702072799
+    second: Sword_FG_216
+  - first:
+      213: 9062333521263726394
+    second: Sword_FG_217
+  - first:
+      213: 1680390715799171005
+    second: Sword_FG_218
+  - first:
+      213: 2573906098148592540
+    second: Sword_FG_219
+  - first:
+      213: -3684572829688213325
+    second: Sword_FG_220
+  - first:
+      213: 3212437863889012559
+    second: Sword_FG_221
+  - first:
+      213: -5347095126681167826
+    second: Sword_FG_222
+  - first:
+      213: 2912962757449256030
+    second: Sword_FG_223
+  - first:
+      213: -1925290500616799265
+    second: Sword_FG_224
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_FG_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2814
+        width: 450
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f2dfc655c4747f0800000000000000
+      internalID: -628449693210431660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2900
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2fc22f135fc0560800000000000000
+      internalID: 7281464292416484080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2901
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d130f508cbcf1c50800000000000000
+      internalID: 6638248435720925649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2902
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d182386d02244dd0800000000000000
+      internalID: -2502838051933093422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_4
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2903
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881f009dd09cd1650800000000000000
+      internalID: 6205336922898887048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2903
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362f38666dd39e3d0800000000000000
+      internalID: -3176940071080955293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_6
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2902
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4fd017c4b493a50800000000000000
+      internalID: 6501310328772359341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2878
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24ed6ad411c55110800000000000000
+      internalID: 1249116766973322286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2686
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cb164243d096c60800000000000000
+      internalID: 7811789546250681393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2686
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4973cf405a10920800000000000000
+      internalID: 2954824271361709247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_10
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2686
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc9181f7dabd5c60800000000000000
+      internalID: 7808602765562846417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2686
+        width: 223
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af82185786e14250800000000000000
+      internalID: 5927272053568868260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2647
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c56eb9f3829ae650800000000000000
+      internalID: 6262979327340471753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2622
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0886878caa1d31580800000000000000
+      internalID: -8857505510669653888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_14
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2645
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfe1c37e4b8e4c50800000000000000
+      internalID: 6651406868738600881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2622
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eca2e7f2cd84d4c0800000000000000
+      internalID: -4263627078691017504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_16
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2647
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f534105ff251d33a0800000000000000
+      internalID: -6684162976229801121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_17
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 2622
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bef23ab6915a2cb0800000000000000
+      internalID: -4888004737746403659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_18
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2645
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee9ef02667078270800000000000000
+      internalID: 8252572977401339625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_19
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2622
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce0f444705153940800000000000000
+      internalID: 5275145659489390275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2558
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d473f116b21be60a0800000000000000
+      internalID: -6886371980331763891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2585
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc99cdade3d79dce0800000000000000
+      internalID: -1379934101899011635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2558
+        width: 67
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779edaa7576c28c20800000000000000
+      internalID: 3207344092512905591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_23
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2558
+        width: 236
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5603b65aaea94d4a0800000000000000
+      internalID: -6569455623838420891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2430
+        width: 228
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3458dec5618475400800000000000000
+      internalID: 312797960011089219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_25
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2430
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a864812ece9de00800000000000000
+      internalID: 1070146842291243618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2430
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea76523ae8c2dca0800000000000000
+      internalID: -5993507245884278042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_27
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 2430
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fda7b7750904420800000000000000
+      internalID: 2612246489283092248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2390
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efe9ca8231e80fa0800000000000000
+      internalID: -5834165710065373215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_29
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2366
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd649383bd1c9b5a0800000000000000
+      internalID: -6504955039474694437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_30
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2390
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e5e5b30a17b0490800000000000000
+      internalID: -7778998998347653542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_31
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2366
+        width: 67
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe518f83df84c570800000000000000
+      internalID: 8486065736681348853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2390
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9026fc0bce4fa00800000000000000
+      internalID: 789516078834387396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_33
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 2366
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e78cfe45e7fefa0800000000000000
+      internalID: -5769253694373069159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_34
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2390
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a47dd220e72a8e0800000000000000
+      internalID: -1683644762859025896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_35
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2366
+        width: 67
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66de590ada25269e0800000000000000
+      internalID: -1629649209477698202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_36
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2330
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab0bb23643703570800000000000000
+      internalID: 8444376046655703969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_37
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 2329
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b01551e27f0bbd0800000000000000
+      internalID: -2616319606204069005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_38
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 2330
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d4cc2bfe03a9420800000000000000
+      internalID: 2637474337833897221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 2330
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77802d8abaebaaf0800000000000000
+      internalID: -383955256257509507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2238
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c9fb2fd506700c0800000000000000
+      internalID: -4609609736969544658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_41
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2238
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e05807922c5a6e10800000000000000
+      internalID: 2191665472301715686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_42
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2238
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1523e628cf8e6c70800000000000000
+      internalID: 8966261997949887770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_43
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2238
+        width: 24
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35f378099e1bdef0800000000000000
+      internalID: -82438525555575489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_44
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2238
+        width: 22
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40075da5d76ac90c0800000000000000
+      internalID: -4567592864735465468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_45
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2238
+        width: 22
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d423ee36c0ceb10800000000000000
+      internalID: 2011996756865338650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2174
+        width: 66
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950730870f5cbee00800000000000000
+      internalID: 1075170572654309465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_47
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2174
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696db7545b5fd9230800000000000000
+      internalID: 3647341432143599254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_48
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2174
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607ca6ad22bd35290800000000000000
+      internalID: -7902731978365286650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_49
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2183
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522536918e76d5050800000000000000
+      internalID: 5790898942424338981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_50
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2174
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409d19c37dbac6e30800000000000000
+      internalID: 4498159068758792452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_51
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2174
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ea547c9da3c78a0800000000000000
+      internalID: -6306100671199990191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_52
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2073
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fed1801103abb80800000000000000
+      internalID: -8378331307060629689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_53
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 2046
+        width: 28
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62fa789d65a3ebe0800000000000000
+      internalID: -1449132764954955154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_54
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2110
+        width: 67
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9b479ff393cd880800000000000000
+      internalID: -8584923842744108636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_55
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 2110
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b07d0a8f1e89c680800000000000000
+      internalID: -8734293736197099336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_56
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 2110
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18519f19ff42722d0800000000000000
+      internalID: -3303631121568688767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_57
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2072
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f542cde3fe07280800000000000000
+      internalID: -9047468598126944393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_58
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2046
+        width: 67
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b9bbb0299ae51c0800000000000000
+      internalID: -4512983331851494578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_59
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 2046
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502a591e1af833ea0800000000000000
+      internalID: -5894209561860660731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_60
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2052
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ecc0d266f8f7910800000000000000
+      internalID: 1837344841995701859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1982
+        width: 22
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a7f71e4822628b0800000000000000
+      internalID: -5177412767501550955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_62
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1982
+        width: 22
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c72cf6bf5a6fb720800000000000000
+      internalID: 2864124847355340744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_63
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1982
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c7aa36b7001cb10800000000000000
+      internalID: 1999880239482305616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_64
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1918
+        width: 26
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f8f7fd7599fa6e0800000000000000
+      internalID: -1824070721370878165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_65
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1982
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08837042a69964b90800000000000000
+      internalID: -7257945068310939520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_66
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1982
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e49fc6c77d35f00800000000000000
+      internalID: 1104463263040097882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_67
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 2008
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2744c8340aa59c730800000000000000
+      internalID: 4019843786779411570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1918
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07985a2ab89572770800000000000000
+      internalID: 8585929670869223792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_69
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1918
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf456a1137696ee40800000000000000
+      internalID: 5685397000563348731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_70
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1918
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a92c30cc68c63d0800000000000000
+      internalID: -3212044223427470729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_71
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1918
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e5f7d8c333d3280800000000000000
+      internalID: -9062030540034580888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_72
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1944
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bae762a9a6b1f90800000000000000
+      internalID: -6981869587004478687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1854
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7861dab257a3ddc70800000000000000
+      internalID: 8997411905474467463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_74
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1854
+        width: 25
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4112dd247f0a1af00800000000000000
+      internalID: 1126358365658489108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_75
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1790
+        width: 27
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26caff8e3bd91e1e0800000000000000
+      internalID: -2170280149382091678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_76
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1816
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6229b3b040dfe7040800000000000000
+      internalID: 4647430059303080486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_77
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1790
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cebed0839f206a30800000000000000
+      internalID: 4206414362532822725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1790
+        width: 66
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe9e4ab9574aeb70800000000000000
+      internalID: 8929027661918805750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_79
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1797
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9f167b2a639cae0800000000000000
+      internalID: -1528630526026319427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_80
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1814
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee5d34636d9d76e0800000000000000
+      internalID: -1838140022688227611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_81
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1763
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e752baec6f1de140800000000000000
+      internalID: 4750487734600226786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_82
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1769
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a15b55f77452b30800000000000000
+      internalID: 4261891234600393273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_83
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1761
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c7d38b48b321840800000000000000
+      internalID: 5193278761524362334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_84
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1726
+        width: 25
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337d9d56ed50d6a40800000000000000
+      internalID: 5362949184017782579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_85
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1726
+        width: 24
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a9e4ba93d45a360800000000000000
+      internalID: 7180230090994653726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_86
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1726
+        width: 24
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c6fcd8f7c8ed190800000000000000
+      internalID: -7935751013912318969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_87
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1726
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caee1f1048a84f6a0800000000000000
+      internalID: -6416351269523165524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_88
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1726
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3eda804017bb3a0800000000000000
+      internalID: -6648596162742983714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_89
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1662
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487c3ce828b2e1fa0800000000000000
+      internalID: -5828173028029905020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_90
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1699
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c4f414b2263d600800000000000000
+      internalID: 491844722232347719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_91
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1705
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba26ee56825c86e20800000000000000
+      internalID: 3344139500622078635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_92
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1750
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605c503bf27c85e50800000000000000
+      internalID: 6798402645196653830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_93
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1726
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81216e6e2889c110800000000000000
+      internalID: 1281705301965349258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_94
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1686
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16582a226458e12d0800000000000000
+      internalID: -3306058540168084127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1620
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63b6e08dbad87c80800000000000000
+      internalID: -8324663403748084886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_96
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1598
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ab8b16fed310e20800000000000000
+      internalID: 3314998899067370062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_97
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1662
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4246790d5ebfd88c0800000000000000
+      internalID: -3995260329942096860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_98
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1635
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36084c0f6525f0a20800000000000000
+      internalID: 3030731607603708003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_99
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1641
+        width: 67
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8a85faeec255420800000000000000
+      internalID: 2618048162041473263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_100
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1665
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c549c6edc37c27910800000000000000
+      internalID: 1833747062536836188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_101
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1662
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a792392e815810570800000000000000
+      internalID: 8431166319341283706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_102
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1662
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918a1925fd61d3870800000000000000
+      internalID: 8664106406549497881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_103
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1662
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5811e0b2d87468410800000000000000
+      internalID: 1478948199276089733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_104
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1534
+        width: 89
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9470b524f16f9d0800000000000000
+      internalID: -2740968953352861244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_105
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1598
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1ccc8e23d53a610800000000000000
+      internalID: 1631249963273732582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_106
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1571
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8731ea2123e1f870800000000000000
+      internalID: 8714996485531449226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_107
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1558
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267cc9d1881b25ca0800000000000000
+      internalID: -6029561752925190302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_108
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1598
+        width: 67
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a87bf8182c82c760800000000000000
+      internalID: 7476692435234158755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_109
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1598
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f4a81ac30fcce30800000000000000
+      internalID: 4525255868799405856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_110
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1598
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8504ab0a9200757b0800000000000000
+      internalID: -5235715863004692392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_111
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1598
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e539871eada21e0800000000000000
+      internalID: -2221722804228497846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_112
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1577
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe8477c18571e6a0800000000000000
+      internalID: -6421722393396080912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1470
+        width: 177
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0ae0b4cd4eaa2b0800000000000000
+      internalID: -5572389954114379529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_114
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1537
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b036712db669e50800000000000000
+      internalID: 6815753636151495525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_115
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1536
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebe5c942ab5c1430800000000000000
+      internalID: 3754976941900688363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_116
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1536
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddeb8d88b8d901c0800000000000000
+      internalID: -4536856862438724140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_117
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1536
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d6e0de130306470800000000000000
+      internalID: 8385755497152540059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_118
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1365
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e0a01073195d3f0800000000000000
+      internalID: -876634887027028406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_119
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1342
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e77dbb445992afe0800000000000000
+      internalID: -1179211565090637850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_120
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1342
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dba0af085c3d650800000000000000
+      internalID: 6256561465089244474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1214
+        width: 25
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706188c5295c0a840800000000000000
+      internalID: 5233399999412835847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_122
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1214
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c38ba8cdee085ec0800000000000000
+      internalID: -3578093489509137467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_123
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1178
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161e6ec1d9cda3900800000000000000
+      internalID: 665086462343438689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_124
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1116
+        width: 66
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0fca83a9de21400800000000000000
+      internalID: 293558172364107984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_125
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1086
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874119de4d66f3d80800000000000000
+      internalID: -8268777326124133256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_126
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1050
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3378c5f344acb56f0800000000000000
+      internalID: -694739323028994253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_127
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 958
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85455ddadc57d2990800000000000000
+      internalID: -7409136285709413288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 894
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d6435dffe90e220800000000000000
+      internalID: 2513183413703568673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_129
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 984
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9208c529301384030800000000000000
+      internalID: 3479084603553906729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_130
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 894
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfe8c9364fbb40b0800000000000000
+      internalID: -5743286591442849866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_131
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 984
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e4de77625e0c4e0800000000000000
+      internalID: -1963317484149977493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_132
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 958
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c2c67e7dc4812b0800000000000000
+      internalID: -5613652445333017497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_133
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 958
+        width: 37
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ad25c68103f2020800000000000000
+      internalID: 2319125214573812339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_134
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 982
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30199358c44a9a20800000000000000
+      internalID: 3069841723193102395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_135
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 958
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f2aa5e90bf1660800000000000000
+      internalID: 7358794510318630382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_136
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 982
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdc6ef2fc02c1950800000000000000
+      internalID: 6421043242957458872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_137
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 919
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96041688e01c02310800000000000000
+      internalID: 1378313754137149545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_138
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 920
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185596445010dcec0800000000000000
+      internalID: -3545176209536494207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_139
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 919
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f5d01290bd35800800000000000000
+      internalID: 600064007626120963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_140
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 894
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbda47912424153d0800000000000000
+      internalID: -3219719406930842181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_141
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 918
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef35565cef41c4e70800000000000000
+      internalID: 9100672031474930686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_142
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 894
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7108e6164a0e515c0800000000000000
+      internalID: -4245240077112934377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_143
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387e717fa275dc860800000000000000
+      internalID: 7551787992215971715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_144
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 894
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba1d25b562873a30800000000000000
+      internalID: 4194964951261846205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_145
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5e068f354bb0e30800000000000000
+      internalID: 4470865327837734322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_146
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 894
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52396b2711cd80bc0800000000000000
+      internalID: -3816558716699372763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_147
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503b2fa816428cf50800000000000000
+      internalID: 6901806430306874117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_148
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 894
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8920911bcfdbcaf0800000000000000
+      internalID: -374960080689288821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_149
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889ac980a1934bc0800000000000000
+      internalID: -3800033541878015859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_150
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 921
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5795a1efc4ba75f0800000000000000
+      internalID: -758094782321551526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_151
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 766
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c538b76969e0dc1b0800000000000000
+      internalID: -5634831518838062244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_152
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 791
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817a90b20e1158d10800000000000000
+      internalID: 2127126053494826776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_153
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 766
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ff136e33c6e53f0800000000000000
+      internalID: -910171104521093301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_154
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b294839652630d60800000000000000
+      internalID: 7855230299045925552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_155
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 766
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b852b9930d18fe5e0800000000000000
+      internalID: -1878139788270557813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_156
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 791
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5315ca18517efd4c0800000000000000
+      internalID: -4260432642913316555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_157
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 766
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2aaa8531dfad730800000000000000
+      internalID: 4024807476542743274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_158
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 790
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb5a443155b57d90800000000000000
+      internalID: -7100569877105452044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_159
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 766
+        width: 31
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11d8601736ea7f80800000000000000
+      internalID: -8107915054954262244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_160
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 789
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153e88c0f70f145f0800000000000000
+      internalID: -774073232469204143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_161
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 766
+        width: 31
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcdbeed29d1402f0800000000000000
+      internalID: -1007647899981718277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_162
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 789
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77271769899ab8f0800000000000000
+      internalID: -523937591216101505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_163
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 766
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a92fea6b1f0d9a0800000000000000
+      internalID: -6210198119222437245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_164
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 789
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894c72cd285a86dd0800000000000000
+      internalID: -2492560412291644264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_165
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 766
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc447256c2ff91f00800000000000000
+      internalID: 1088181351127401677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_166
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 789
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da63576e00dae880800000000000000
+      internalID: -8580817379719419178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_167
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 702
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43acccf0800636ae0800000000000000
+      internalID: -1557295458398975436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_168
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 727
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c97ff4b7bf3dad00800000000000000
+      internalID: 985513951712213446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_169
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 728
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52929e108763da10800000000000000
+      internalID: 1933002465038471770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_170
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 727
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bf536682cbf2bc0800000000000000
+      internalID: -3805616278405252208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_171
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 726
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822e73b5887ab6080800000000000000
+      internalID: -9193070010258955736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_172
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 727
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c170dc322d0e5a220800000000000000
+      internalID: 2496648761595201308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_173
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 728
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0efe679ef9b61eb0800000000000000
+      internalID: -4749404253902143989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_174
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 726
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c0fa41060ccad40800000000000000
+      internalID: 5597059955811093555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_175
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 638
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd1651e7ac496a20800000000000000
+      internalID: 3056058106071358910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_176
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d6bb9715ee0d390800000000000000
+      internalID: -7795468921276240604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_177
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630b90396bdabbe90800000000000000
+      internalID: -7008817395409506250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_178
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 638
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d490cee07ef1b050800000000000000
+      internalID: 5814708354907411667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_179
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 664
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575e6964d175b76a0800000000000000
+      internalID: -6450466258028141195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_180
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 638
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3ec159982bed910800000000000000
+      internalID: 1864123599759926255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_181
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe74e16af839caa0800000000000000
+      internalID: -6140313968907616518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_182
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 638
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc538fdbc0a67fc30800000000000000
+      internalID: 4393096564482520525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_183
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 662
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bd6e3cbab9c8260800000000000000
+      internalID: 7101221874484828984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_184
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 638
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7999d2168e5eb160800000000000000
+      internalID: 7043170797188913535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_185
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6753219f6537dd4b0800000000000000
+      internalID: -5414044359646366346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_186
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 638
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62fb3124e8b72ab0800000000000000
+      internalID: -5032850768613608853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_187
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 664
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e6b440c470e250800000000000000
+      internalID: 5971901475028656585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_188
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 638
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c004105ca9c04f0800000000000000
+      internalID: -861143257814397821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_189
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 663
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1eb97a3daa5f0980800000000000000
+      internalID: -8570531865805865445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_190
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 667
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bb0a7857746c140800000000000000
+      internalID: 4739554227966229325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_191
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627ca99f4bdeebb50800000000000000
+      internalID: 6610982664564033318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_192
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 510
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ef57e20d4c19a30800000000000000
+      internalID: 4220370724234591816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_193
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461986cedf0ab49c0800000000000000
+      internalID: -3941880036379291292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_194
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 510
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de15a7e96556de0d0800000000000000
+      internalID: -3391943521639706131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_195
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 536
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b135b21c49f44e00800000000000000
+      internalID: 1028220720074011059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_196
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 539
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725d6236ffda8d960800000000000000
+      internalID: 7627037281343690023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_197
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1897a3e8e688ac350800000000000000
+      internalID: 6037788258857548161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_198
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 538
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd1712f47d51250800000000000000
+      internalID: 5914870420484513614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_199
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 534
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2d6a410994fc8d0800000000000000
+      internalID: -2823957558167416115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_200
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 539
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54db3f351777dd7c0800000000000000
+      internalID: -4044945561685344955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_201
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c571a1054499e20800000000000000
+      internalID: 3357790108007226510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_202
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 540
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c263aeb8651db3220800000000000000
+      internalID: 2466795390560253484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_203
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 536
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03b495a62a614c40800000000000000
+      internalID: 5494789734588003083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_204
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 539
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e36511fb016ac90800000000000000
+      internalID: -7159016144843161997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_205
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724a143b3edff11e0800000000000000
+      internalID: -2224780536490908633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_206
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 533
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed44ea1762ce56f0800000000000000
+      internalID: -693903544479887897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_207
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 446
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923cd9fc0178f5c30800000000000000
+      internalID: 4350344271335637801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_208
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 446
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08aa3417c8d557900800000000000000
+      internalID: 681553776393562752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_209
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 475
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db93cbc26820f200800000000000000
+      internalID: 211713587276913620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_210
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 475
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf568468b1f433f60800000000000000
+      internalID: 8012835141657847292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_211
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 66
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e22cdd69bb0dd00800000000000000
+      internalID: 995501774288858638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_212
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 405
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314fa34b60bdab1d0800000000000000
+      internalID: -3334111752274381805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_213
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 382
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1723412f5a577ac0800000000000000
+      internalID: -3857515191193098468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_214
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 403
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a47836b9645e260800000000000000
+      internalID: 7126179618587363998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_215
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 403
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35957b07401728e0800000000000000
+      internalID: -1718386835497577156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_216
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 254
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd734d8f3a5c9aa20800000000000000
+      internalID: 3074205528702072799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_217
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 277
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f0a03c250e3cd70800000000000000
+      internalID: 9062333521263726394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_218
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 254
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfe213f372f15710800000000000000
+      internalID: 1680390715799171005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_219
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 275
+        width: 67
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bcb5985f958b320800000000000000
+      internalID: 2573906098148592540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_220
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 275
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0d0697884cddcc0800000000000000
+      internalID: -3684572829688213325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_221
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f478e1c873fd49c20800000000000000
+      internalID: 3212437863889012559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_222
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 190
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2852f9ff4d4bc5b0800000000000000
+      internalID: -5347095126681167826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_223
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c84b1c13cec6820800000000000000
+      internalID: 2912962757449256030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_FG_224
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb3d458d7ef745e0800000000000000
+      internalID: -1925290500616799265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_FG_0: -628449693210431660
+      Sword_FG_1: 7281464292416484080
+      Sword_FG_10: 7808602765562846417
+      Sword_FG_100: 1833747062536836188
+      Sword_FG_101: 8431166319341283706
+      Sword_FG_102: 8664106406549497881
+      Sword_FG_103: 1478948199276089733
+      Sword_FG_104: -2740968953352861244
+      Sword_FG_105: 1631249963273732582
+      Sword_FG_106: 8714996485531449226
+      Sword_FG_107: -6029561752925190302
+      Sword_FG_108: 7476692435234158755
+      Sword_FG_109: 4525255868799405856
+      Sword_FG_11: 5927272053568868260
+      Sword_FG_110: -5235715863004692392
+      Sword_FG_111: -2221722804228497846
+      Sword_FG_112: -6421722393396080912
+      Sword_FG_113: -5572389954114379529
+      Sword_FG_114: 6815753636151495525
+      Sword_FG_115: 3754976941900688363
+      Sword_FG_116: -4536856862438724140
+      Sword_FG_117: 8385755497152540059
+      Sword_FG_118: -876634887027028406
+      Sword_FG_119: -1179211565090637850
+      Sword_FG_12: 6262979327340471753
+      Sword_FG_120: 6256561465089244474
+      Sword_FG_121: 5233399999412835847
+      Sword_FG_122: -3578093489509137467
+      Sword_FG_123: 665086462343438689
+      Sword_FG_124: 293558172364107984
+      Sword_FG_125: -8268777326124133256
+      Sword_FG_126: -694739323028994253
+      Sword_FG_127: -7409136285709413288
+      Sword_FG_128: 2513183413703568673
+      Sword_FG_129: 3479084603553906729
+      Sword_FG_13: -8857505510669653888
+      Sword_FG_130: -5743286591442849866
+      Sword_FG_131: -1963317484149977493
+      Sword_FG_132: -5613652445333017497
+      Sword_FG_133: 2319125214573812339
+      Sword_FG_134: 3069841723193102395
+      Sword_FG_135: 7358794510318630382
+      Sword_FG_136: 6421043242957458872
+      Sword_FG_137: 1378313754137149545
+      Sword_FG_138: -3545176209536494207
+      Sword_FG_139: 600064007626120963
+      Sword_FG_14: 6651406868738600881
+      Sword_FG_140: -3219719406930842181
+      Sword_FG_141: 9100672031474930686
+      Sword_FG_142: -4245240077112934377
+      Sword_FG_143: 7551787992215971715
+      Sword_FG_144: 4194964951261846205
+      Sword_FG_145: 4470865327837734322
+      Sword_FG_146: -3816558716699372763
+      Sword_FG_147: 6901806430306874117
+      Sword_FG_148: -374960080689288821
+      Sword_FG_149: -3800033541878015859
+      Sword_FG_15: -4263627078691017504
+      Sword_FG_150: -758094782321551526
+      Sword_FG_151: -5634831518838062244
+      Sword_FG_152: 2127126053494826776
+      Sword_FG_153: -910171104521093301
+      Sword_FG_154: 7855230299045925552
+      Sword_FG_155: -1878139788270557813
+      Sword_FG_156: -4260432642913316555
+      Sword_FG_157: 4024807476542743274
+      Sword_FG_158: -7100569877105452044
+      Sword_FG_159: -8107915054954262244
+      Sword_FG_16: -6684162976229801121
+      Sword_FG_160: -774073232469204143
+      Sword_FG_161: -1007647899981718277
+      Sword_FG_162: -523937591216101505
+      Sword_FG_163: -6210198119222437245
+      Sword_FG_164: -2492560412291644264
+      Sword_FG_165: 1088181351127401677
+      Sword_FG_166: -8580817379719419178
+      Sword_FG_167: -1557295458398975436
+      Sword_FG_168: 985513951712213446
+      Sword_FG_169: 1933002465038471770
+      Sword_FG_17: -4888004737746403659
+      Sword_FG_170: -3805616278405252208
+      Sword_FG_171: -9193070010258955736
+      Sword_FG_172: 2496648761595201308
+      Sword_FG_173: -4749404253902143989
+      Sword_FG_174: 5597059955811093555
+      Sword_FG_175: 3056058106071358910
+      Sword_FG_176: -7795468921276240604
+      Sword_FG_177: -7008817395409506250
+      Sword_FG_178: 5814708354907411667
+      Sword_FG_179: -6450466258028141195
+      Sword_FG_18: 8252572977401339625
+      Sword_FG_180: 1864123599759926255
+      Sword_FG_181: -6140313968907616518
+      Sword_FG_182: 4393096564482520525
+      Sword_FG_183: 7101221874484828984
+      Sword_FG_184: 7043170797188913535
+      Sword_FG_185: -5414044359646366346
+      Sword_FG_186: -5032850768613608853
+      Sword_FG_187: 5971901475028656585
+      Sword_FG_188: -861143257814397821
+      Sword_FG_189: -8570531865805865445
+      Sword_FG_19: 5275145659489390275
+      Sword_FG_190: 4739554227966229325
+      Sword_FG_191: 6610982664564033318
+      Sword_FG_192: 4220370724234591816
+      Sword_FG_193: -3941880036379291292
+      Sword_FG_194: -3391943521639706131
+      Sword_FG_195: 1028220720074011059
+      Sword_FG_196: 7627037281343690023
+      Sword_FG_197: 6037788258857548161
+      Sword_FG_198: 5914870420484513614
+      Sword_FG_199: -2823957558167416115
+      Sword_FG_2: 6638248435720925649
+      Sword_FG_20: -6886371980331763891
+      Sword_FG_200: -4044945561685344955
+      Sword_FG_201: 3357790108007226510
+      Sword_FG_202: 2466795390560253484
+      Sword_FG_203: 5494789734588003083
+      Sword_FG_204: -7159016144843161997
+      Sword_FG_205: -2224780536490908633
+      Sword_FG_206: -693903544479887897
+      Sword_FG_207: 4350344271335637801
+      Sword_FG_208: 681553776393562752
+      Sword_FG_209: 211713587276913620
+      Sword_FG_21: -1379934101899011635
+      Sword_FG_210: 8012835141657847292
+      Sword_FG_211: 995501774288858638
+      Sword_FG_212: -3334111752274381805
+      Sword_FG_213: -3857515191193098468
+      Sword_FG_214: 7126179618587363998
+      Sword_FG_215: -1718386835497577156
+      Sword_FG_216: 3074205528702072799
+      Sword_FG_217: 9062333521263726394
+      Sword_FG_218: 1680390715799171005
+      Sword_FG_219: 2573906098148592540
+      Sword_FG_22: 3207344092512905591
+      Sword_FG_220: -3684572829688213325
+      Sword_FG_221: 3212437863889012559
+      Sword_FG_222: -5347095126681167826
+      Sword_FG_223: 2912962757449256030
+      Sword_FG_224: -1925290500616799265
+      Sword_FG_23: -6569455623838420891
+      Sword_FG_24: 312797960011089219
+      Sword_FG_25: 1070146842291243618
+      Sword_FG_26: -5993507245884278042
+      Sword_FG_27: 2612246489283092248
+      Sword_FG_28: -5834165710065373215
+      Sword_FG_29: -6504955039474694437
+      Sword_FG_3: -2502838051933093422
+      Sword_FG_30: -7778998998347653542
+      Sword_FG_31: 8486065736681348853
+      Sword_FG_32: 789516078834387396
+      Sword_FG_33: -5769253694373069159
+      Sword_FG_34: -1683644762859025896
+      Sword_FG_35: -1629649209477698202
+      Sword_FG_36: 8444376046655703969
+      Sword_FG_37: -2616319606204069005
+      Sword_FG_38: 2637474337833897221
+      Sword_FG_39: -383955256257509507
+      Sword_FG_4: 6205336922898887048
+      Sword_FG_40: -4609609736969544658
+      Sword_FG_41: 2191665472301715686
+      Sword_FG_42: 8966261997949887770
+      Sword_FG_43: -82438525555575489
+      Sword_FG_44: -4567592864735465468
+      Sword_FG_45: 2011996756865338650
+      Sword_FG_46: 1075170572654309465
+      Sword_FG_47: 3647341432143599254
+      Sword_FG_48: -7902731978365286650
+      Sword_FG_49: 5790898942424338981
+      Sword_FG_5: -3176940071080955293
+      Sword_FG_50: 4498159068758792452
+      Sword_FG_51: -6306100671199990191
+      Sword_FG_52: -8378331307060629689
+      Sword_FG_53: -1449132764954955154
+      Sword_FG_54: -8584923842744108636
+      Sword_FG_55: -8734293736197099336
+      Sword_FG_56: -3303631121568688767
+      Sword_FG_57: -9047468598126944393
+      Sword_FG_58: -4512983331851494578
+      Sword_FG_59: -5894209561860660731
+      Sword_FG_6: 6501310328772359341
+      Sword_FG_60: 1837344841995701859
+      Sword_FG_61: -5177412767501550955
+      Sword_FG_62: 2864124847355340744
+      Sword_FG_63: 1999880239482305616
+      Sword_FG_64: -1824070721370878165
+      Sword_FG_65: -7257945068310939520
+      Sword_FG_66: 1104463263040097882
+      Sword_FG_67: 4019843786779411570
+      Sword_FG_68: 8585929670869223792
+      Sword_FG_69: 5685397000563348731
+      Sword_FG_7: 1249116766973322286
+      Sword_FG_70: -3212044223427470729
+      Sword_FG_71: -9062030540034580888
+      Sword_FG_72: -6981869587004478687
+      Sword_FG_73: 8997411905474467463
+      Sword_FG_74: 1126358365658489108
+      Sword_FG_75: -2170280149382091678
+      Sword_FG_76: 4647430059303080486
+      Sword_FG_77: 4206414362532822725
+      Sword_FG_78: 8929027661918805750
+      Sword_FG_79: -1528630526026319427
+      Sword_FG_8: 7811789546250681393
+      Sword_FG_80: -1838140022688227611
+      Sword_FG_81: 4750487734600226786
+      Sword_FG_82: 4261891234600393273
+      Sword_FG_83: 5193278761524362334
+      Sword_FG_84: 5362949184017782579
+      Sword_FG_85: 7180230090994653726
+      Sword_FG_86: -7935751013912318969
+      Sword_FG_87: -6416351269523165524
+      Sword_FG_88: -6648596162742983714
+      Sword_FG_89: -5828173028029905020
+      Sword_FG_9: 2954824271361709247
+      Sword_FG_90: 491844722232347719
+      Sword_FG_91: 3344139500622078635
+      Sword_FG_92: 6798402645196653830
+      Sword_FG_93: 1281705301965349258
+      Sword_FG_94: -3306058540168084127
+      Sword_FG_95: -8324663403748084886
+      Sword_FG_96: 3314998899067370062
+      Sword_FG_97: -3995260329942096860
+      Sword_FG_98: 3030731607603708003
+      Sword_FG_99: 2618048162041473263
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

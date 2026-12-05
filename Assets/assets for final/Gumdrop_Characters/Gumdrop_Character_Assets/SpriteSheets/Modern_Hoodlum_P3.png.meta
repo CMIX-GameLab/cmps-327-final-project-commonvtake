@@ -1,0 +1,7605 @@
+fileFormatVersion: 2
+guid: ab6d93f59d368e242a2c576b959fefee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2442224743851321909
+    second: Modern_Hoodlum_P3_0
+  - first:
+      213: 3569333125088794403
+    second: Modern_Hoodlum_P3_1
+  - first:
+      213: -4919335842566490997
+    second: Modern_Hoodlum_P3_2
+  - first:
+      213: 2701166503227974335
+    second: Modern_Hoodlum_P3_3
+  - first:
+      213: 6956903002156267726
+    second: Modern_Hoodlum_P3_4
+  - first:
+      213: -6570316201093831310
+    second: Modern_Hoodlum_P3_5
+  - first:
+      213: 2595210504190595951
+    second: Modern_Hoodlum_P3_6
+  - first:
+      213: -8329614429010865068
+    second: Modern_Hoodlum_P3_7
+  - first:
+      213: -5381508172343482168
+    second: Modern_Hoodlum_P3_8
+  - first:
+      213: 7701072810161154704
+    second: Modern_Hoodlum_P3_9
+  - first:
+      213: -3169978537750618743
+    second: Modern_Hoodlum_P3_10
+  - first:
+      213: -7675752108373102428
+    second: Modern_Hoodlum_P3_11
+  - first:
+      213: 8033395328001427987
+    second: Modern_Hoodlum_P3_12
+  - first:
+      213: -164628683687200066
+    second: Modern_Hoodlum_P3_13
+  - first:
+      213: 5492084775311418198
+    second: Modern_Hoodlum_P3_14
+  - first:
+      213: -5601278176207507424
+    second: Modern_Hoodlum_P3_15
+  - first:
+      213: -1473711421024485447
+    second: Modern_Hoodlum_P3_16
+  - first:
+      213: -4028866908319334919
+    second: Modern_Hoodlum_P3_17
+  - first:
+      213: 4076349924158218756
+    second: Modern_Hoodlum_P3_18
+  - first:
+      213: 5334101622317707979
+    second: Modern_Hoodlum_P3_19
+  - first:
+      213: 9197164405234421167
+    second: Modern_Hoodlum_P3_20
+  - first:
+      213: 671893270616622160
+    second: Modern_Hoodlum_P3_21
+  - first:
+      213: 2861635714837396116
+    second: Modern_Hoodlum_P3_22
+  - first:
+      213: 8251802538124556305
+    second: Modern_Hoodlum_P3_23
+  - first:
+      213: -4101695258712240834
+    second: Modern_Hoodlum_P3_24
+  - first:
+      213: 6604401436032224826
+    second: Modern_Hoodlum_P3_25
+  - first:
+      213: -7954478001362184254
+    second: Modern_Hoodlum_P3_26
+  - first:
+      213: -1386723300677457540
+    second: Modern_Hoodlum_P3_27
+  - first:
+      213: -1285248833219884326
+    second: Modern_Hoodlum_P3_28
+  - first:
+      213: 2379215076944503339
+    second: Modern_Hoodlum_P3_29
+  - first:
+      213: 2221991334497054260
+    second: Modern_Hoodlum_P3_30
+  - first:
+      213: 6468518757056071492
+    second: Modern_Hoodlum_P3_31
+  - first:
+      213: -3132083476638086961
+    second: Modern_Hoodlum_P3_32
+  - first:
+      213: 5849317660362515280
+    second: Modern_Hoodlum_P3_33
+  - first:
+      213: -7823387340347087359
+    second: Modern_Hoodlum_P3_34
+  - first:
+      213: -3911720715061477510
+    second: Modern_Hoodlum_P3_35
+  - first:
+      213: -6347643144472451481
+    second: Modern_Hoodlum_P3_36
+  - first:
+      213: -1543060727812393408
+    second: Modern_Hoodlum_P3_37
+  - first:
+      213: -2741477686804450344
+    second: Modern_Hoodlum_P3_38
+  - first:
+      213: 1940968489196168536
+    second: Modern_Hoodlum_P3_39
+  - first:
+      213: 4222066412270267568
+    second: Modern_Hoodlum_P3_40
+  - first:
+      213: -6691511232618695868
+    second: Modern_Hoodlum_P3_41
+  - first:
+      213: 2326457069841727015
+    second: Modern_Hoodlum_P3_42
+  - first:
+      213: 5280943551634384627
+    second: Modern_Hoodlum_P3_43
+  - first:
+      213: 8466281381913714753
+    second: Modern_Hoodlum_P3_44
+  - first:
+      213: -3364825469886838955
+    second: Modern_Hoodlum_P3_45
+  - first:
+      213: -842362701046241753
+    second: Modern_Hoodlum_P3_46
+  - first:
+      213: -7123785326793577896
+    second: Modern_Hoodlum_P3_47
+  - first:
+      213: 8307152311829886110
+    second: Modern_Hoodlum_P3_48
+  - first:
+      213: 8232152152681080888
+    second: Modern_Hoodlum_P3_49
+  - first:
+      213: -8808537115599817224
+    second: Modern_Hoodlum_P3_50
+  - first:
+      213: 8796406880691563763
+    second: Modern_Hoodlum_P3_51
+  - first:
+      213: -8561362494768330795
+    second: Modern_Hoodlum_P3_52
+  - first:
+      213: 6455804590340164886
+    second: Modern_Hoodlum_P3_53
+  - first:
+      213: -243446885991623682
+    second: Modern_Hoodlum_P3_54
+  - first:
+      213: 4720927437939028435
+    second: Modern_Hoodlum_P3_55
+  - first:
+      213: -3383108570052350943
+    second: Modern_Hoodlum_P3_56
+  - first:
+      213: -3645233485759538777
+    second: Modern_Hoodlum_P3_57
+  - first:
+      213: 1945937464094579927
+    second: Modern_Hoodlum_P3_58
+  - first:
+      213: 3592720320133852915
+    second: Modern_Hoodlum_P3_59
+  - first:
+      213: 1511453514499125386
+    second: Modern_Hoodlum_P3_60
+  - first:
+      213: 1605274052376796799
+    second: Modern_Hoodlum_P3_61
+  - first:
+      213: -4972253258680802901
+    second: Modern_Hoodlum_P3_62
+  - first:
+      213: 1447039533656101849
+    second: Modern_Hoodlum_P3_63
+  - first:
+      213: 1277640648074964440
+    second: Modern_Hoodlum_P3_64
+  - first:
+      213: 3967541631505909008
+    second: Modern_Hoodlum_P3_65
+  - first:
+      213: 6149298896270956234
+    second: Modern_Hoodlum_P3_66
+  - first:
+      213: -2966551636771121946
+    second: Modern_Hoodlum_P3_67
+  - first:
+      213: 3712816417880535682
+    second: Modern_Hoodlum_P3_68
+  - first:
+      213: -5105959055555849226
+    second: Modern_Hoodlum_P3_69
+  - first:
+      213: 1696595982875428914
+    second: Modern_Hoodlum_P3_70
+  - first:
+      213: -9125184176024325158
+    second: Modern_Hoodlum_P3_71
+  - first:
+      213: 5520231512083198517
+    second: Modern_Hoodlum_P3_72
+  - first:
+      213: 4191517740308372126
+    second: Modern_Hoodlum_P3_73
+  - first:
+      213: 8866848132047915860
+    second: Modern_Hoodlum_P3_74
+  - first:
+      213: -5766152688558448564
+    second: Modern_Hoodlum_P3_75
+  - first:
+      213: 4267970380871713580
+    second: Modern_Hoodlum_P3_76
+  - first:
+      213: -8493014681555537023
+    second: Modern_Hoodlum_P3_77
+  - first:
+      213: 190934466461354749
+    second: Modern_Hoodlum_P3_78
+  - first:
+      213: -5788124222855826392
+    second: Modern_Hoodlum_P3_79
+  - first:
+      213: -7146492395483934373
+    second: Modern_Hoodlum_P3_80
+  - first:
+      213: -2122348784407600437
+    second: Modern_Hoodlum_P3_81
+  - first:
+      213: 1947107366518908840
+    second: Modern_Hoodlum_P3_82
+  - first:
+      213: 1297915412546604321
+    second: Modern_Hoodlum_P3_83
+  - first:
+      213: -6805032278395259082
+    second: Modern_Hoodlum_P3_84
+  - first:
+      213: 3382199049111695211
+    second: Modern_Hoodlum_P3_85
+  - first:
+      213: -7590496396892293477
+    second: Modern_Hoodlum_P3_86
+  - first:
+      213: -1290690702689469375
+    second: Modern_Hoodlum_P3_87
+  - first:
+      213: 1953149835268607672
+    second: Modern_Hoodlum_P3_88
+  - first:
+      213: 5125896616838683053
+    second: Modern_Hoodlum_P3_89
+  - first:
+      213: -475320285280226333
+    second: Modern_Hoodlum_P3_90
+  - first:
+      213: -8631304861138130042
+    second: Modern_Hoodlum_P3_91
+  - first:
+      213: 258685068181689719
+    second: Modern_Hoodlum_P3_92
+  - first:
+      213: -2183559792863925912
+    second: Modern_Hoodlum_P3_93
+  - first:
+      213: 269969086384343222
+    second: Modern_Hoodlum_P3_94
+  - first:
+      213: 8191449369941713850
+    second: Modern_Hoodlum_P3_95
+  - first:
+      213: 3896135331224112563
+    second: Modern_Hoodlum_P3_96
+  - first:
+      213: -9012135281593915167
+    second: Modern_Hoodlum_P3_97
+  - first:
+      213: -3152897277716841748
+    second: Modern_Hoodlum_P3_98
+  - first:
+      213: 1494918520850044763
+    second: Modern_Hoodlum_P3_99
+  - first:
+      213: -4778709463205559704
+    second: Modern_Hoodlum_P3_100
+  - first:
+      213: -3022341525457456753
+    second: Modern_Hoodlum_P3_101
+  - first:
+      213: -7570211080291679869
+    second: Modern_Hoodlum_P3_102
+  - first:
+      213: -8360247994539205632
+    second: Modern_Hoodlum_P3_103
+  - first:
+      213: -6410598473659804753
+    second: Modern_Hoodlum_P3_104
+  - first:
+      213: 8314552758820949440
+    second: Modern_Hoodlum_P3_105
+  - first:
+      213: -1177223635983284606
+    second: Modern_Hoodlum_P3_106
+  - first:
+      213: -2899979710118503985
+    second: Modern_Hoodlum_P3_107
+  - first:
+      213: 1999213834136453431
+    second: Modern_Hoodlum_P3_108
+  - first:
+      213: -2548980541712968662
+    second: Modern_Hoodlum_P3_109
+  - first:
+      213: -7835958473445017517
+    second: Modern_Hoodlum_P3_110
+  - first:
+      213: -2776120256026388032
+    second: Modern_Hoodlum_P3_111
+  - first:
+      213: -3158751834766397594
+    second: Modern_Hoodlum_P3_112
+  - first:
+      213: -409218171610911105
+    second: Modern_Hoodlum_P3_113
+  - first:
+      213: -2540953853122419789
+    second: Modern_Hoodlum_P3_114
+  - first:
+      213: -6052571608238080591
+    second: Modern_Hoodlum_P3_115
+  - first:
+      213: 6350253471095459215
+    second: Modern_Hoodlum_P3_116
+  - first:
+      213: -3884012826369926568
+    second: Modern_Hoodlum_P3_117
+  - first:
+      213: 8990692748146462347
+    second: Modern_Hoodlum_P3_118
+  - first:
+      213: -5582549609443131579
+    second: Modern_Hoodlum_P3_119
+  - first:
+      213: 4371059644670448686
+    second: Modern_Hoodlum_P3_120
+  - first:
+      213: 6429219124848936832
+    second: Modern_Hoodlum_P3_121
+  - first:
+      213: -1004994107889227228
+    second: Modern_Hoodlum_P3_122
+  - first:
+      213: 8837066763956013079
+    second: Modern_Hoodlum_P3_123
+  - first:
+      213: -5048585953769312196
+    second: Modern_Hoodlum_P3_124
+  - first:
+      213: 3430648077062508826
+    second: Modern_Hoodlum_P3_125
+  - first:
+      213: 4136170311642297649
+    second: Modern_Hoodlum_P3_126
+  - first:
+      213: 5681410131986847475
+    second: Modern_Hoodlum_P3_127
+  - first:
+      213: -3093839506501255691
+    second: Modern_Hoodlum_P3_128
+  - first:
+      213: 7737129747410708411
+    second: Modern_Hoodlum_P3_129
+  - first:
+      213: 4019386481065486811
+    second: Modern_Hoodlum_P3_130
+  - first:
+      213: -1480692425690191700
+    second: Modern_Hoodlum_P3_131
+  - first:
+      213: 3429556184689816237
+    second: Modern_Hoodlum_P3_132
+  - first:
+      213: 3190643777133363546
+    second: Modern_Hoodlum_P3_133
+  - first:
+      213: -1214930495036967525
+    second: Modern_Hoodlum_P3_134
+  - first:
+      213: 3105798971232753680
+    second: Modern_Hoodlum_P3_135
+  - first:
+      213: -4460575137733732021
+    second: Modern_Hoodlum_P3_136
+  - first:
+      213: -3592414534883196243
+    second: Modern_Hoodlum_P3_137
+  - first:
+      213: -3021757889958330792
+    second: Modern_Hoodlum_P3_138
+  - first:
+      213: -1799543065316268686
+    second: Modern_Hoodlum_P3_139
+  - first:
+      213: -7629529638409083660
+    second: Modern_Hoodlum_P3_140
+  - first:
+      213: -1194777134519855023
+    second: Modern_Hoodlum_P3_141
+  - first:
+      213: 1425352751451537827
+    second: Modern_Hoodlum_P3_142
+  - first:
+      213: -3625583885404924387
+    second: Modern_Hoodlum_P3_143
+  - first:
+      213: 5438111834635729569
+    second: Modern_Hoodlum_P3_144
+  - first:
+      213: -751533298682949836
+    second: Modern_Hoodlum_P3_145
+  - first:
+      213: -5503416048563108100
+    second: Modern_Hoodlum_P3_146
+  - first:
+      213: 8419278953412295648
+    second: Modern_Hoodlum_P3_147
+  - first:
+      213: -4209917902097529596
+    second: Modern_Hoodlum_P3_148
+  - first:
+      213: 7225784242863317474
+    second: Modern_Hoodlum_P3_149
+  - first:
+      213: 9125449817702043188
+    second: Modern_Hoodlum_P3_150
+  - first:
+      213: -226016320700743254
+    second: Modern_Hoodlum_P3_151
+  - first:
+      213: 2632792645928633552
+    second: Modern_Hoodlum_P3_152
+  - first:
+      213: 2565785578552664156
+    second: Modern_Hoodlum_P3_153
+  - first:
+      213: 3738319588674025470
+    second: Modern_Hoodlum_P3_154
+  - first:
+      213: 7335138918839744557
+    second: Modern_Hoodlum_P3_155
+  - first:
+      213: -6170305751006330182
+    second: Modern_Hoodlum_P3_156
+  - first:
+      213: 799019611428187048
+    second: Modern_Hoodlum_P3_157
+  - first:
+      213: -2618201590233521356
+    second: Modern_Hoodlum_P3_158
+  - first:
+      213: 404318583304438734
+    second: Modern_Hoodlum_P3_159
+  - first:
+      213: 5640354098400330662
+    second: Modern_Hoodlum_P3_160
+  - first:
+      213: 1414253303993983439
+    second: Modern_Hoodlum_P3_161
+  - first:
+      213: -4527534034621489915
+    second: Modern_Hoodlum_P3_162
+  - first:
+      213: -9220154844758306495
+    second: Modern_Hoodlum_P3_163
+  - first:
+      213: 4852185562007064804
+    second: Modern_Hoodlum_P3_164
+  - first:
+      213: 5273323452783283360
+    second: Modern_Hoodlum_P3_165
+  - first:
+      213: 2875813071084101013
+    second: Modern_Hoodlum_P3_166
+  - first:
+      213: 4402427161497378094
+    second: Modern_Hoodlum_P3_167
+  - first:
+      213: 2351575411347745165
+    second: Modern_Hoodlum_P3_168
+  - first:
+      213: 8677697659272075617
+    second: Modern_Hoodlum_P3_169
+  - first:
+      213: 3605307881011883399
+    second: Modern_Hoodlum_P3_170
+  - first:
+      213: -3667486154484175261
+    second: Modern_Hoodlum_P3_171
+  - first:
+      213: -2614001574906061002
+    second: Modern_Hoodlum_P3_172
+  - first:
+      213: 4409215615801482698
+    second: Modern_Hoodlum_P3_173
+  - first:
+      213: 8753587819717885251
+    second: Modern_Hoodlum_P3_174
+  - first:
+      213: -8900342872966229432
+    second: Modern_Hoodlum_P3_175
+  - first:
+      213: 1308947708017260385
+    second: Modern_Hoodlum_P3_176
+  - first:
+      213: 898938192043887272
+    second: Modern_Hoodlum_P3_177
+  - first:
+      213: -8873560576588207548
+    second: Modern_Hoodlum_P3_178
+  - first:
+      213: -3536762689753238710
+    second: Modern_Hoodlum_P3_179
+  - first:
+      213: 3933164916998820862
+    second: Modern_Hoodlum_P3_180
+  - first:
+      213: -4390610341974480471
+    second: Modern_Hoodlum_P3_181
+  - first:
+      213: -3661608116192131235
+    second: Modern_Hoodlum_P3_182
+  - first:
+      213: -6576214680344776531
+    second: Modern_Hoodlum_P3_183
+  - first:
+      213: -3690680550614073583
+    second: Modern_Hoodlum_P3_184
+  - first:
+      213: 2656734460093778290
+    second: Modern_Hoodlum_P3_185
+  - first:
+      213: -986728047520107099
+    second: Modern_Hoodlum_P3_186
+  - first:
+      213: -5241230700526441821
+    second: Modern_Hoodlum_P3_187
+  - first:
+      213: -3102764946209425468
+    second: Modern_Hoodlum_P3_188
+  - first:
+      213: 343938811209973232
+    second: Modern_Hoodlum_P3_189
+  - first:
+      213: -4222115405557480998
+    second: Modern_Hoodlum_P3_190
+  - first:
+      213: 7037136306381094489
+    second: Modern_Hoodlum_P3_191
+  - first:
+      213: 8323412793130250408
+    second: Modern_Hoodlum_P3_192
+  - first:
+      213: -815495725521343064
+    second: Modern_Hoodlum_P3_193
+  - first:
+      213: -110028019983946802
+    second: Modern_Hoodlum_P3_194
+  - first:
+      213: -6028053469987229531
+    second: Modern_Hoodlum_P3_195
+  - first:
+      213: -3208834201615141975
+    second: Modern_Hoodlum_P3_196
+  - first:
+      213: -5431593410311567481
+    second: Modern_Hoodlum_P3_197
+  - first:
+      213: 3467651155663415391
+    second: Modern_Hoodlum_P3_198
+  - first:
+      213: -1018395627476039868
+    second: Modern_Hoodlum_P3_199
+  - first:
+      213: -4319653347323885916
+    second: Modern_Hoodlum_P3_200
+  - first:
+      213: -8691283680785288829
+    second: Modern_Hoodlum_P3_201
+  - first:
+      213: -5192286833346993157
+    second: Modern_Hoodlum_P3_202
+  - first:
+      213: -7886624671529605897
+    second: Modern_Hoodlum_P3_203
+  - first:
+      213: -8557878137448131612
+    second: Modern_Hoodlum_P3_204
+  - first:
+      213: 246842614972729723
+    second: Modern_Hoodlum_P3_205
+  - first:
+      213: 4176675947196966805
+    second: Modern_Hoodlum_P3_206
+  - first:
+      213: -9187480036366744390
+    second: Modern_Hoodlum_P3_207
+  - first:
+      213: 6991847959079406310
+    second: Modern_Hoodlum_P3_208
+  - first:
+      213: -4452279297519174738
+    second: Modern_Hoodlum_P3_209
+  - first:
+      213: 2441808910159640042
+    second: Modern_Hoodlum_P3_210
+  - first:
+      213: -2111522313918075593
+    second: Modern_Hoodlum_P3_211
+  - first:
+      213: -1869331197083301061
+    second: Modern_Hoodlum_P3_212
+  - first:
+      213: 2000903339184287429
+    second: Modern_Hoodlum_P3_213
+  - first:
+      213: 2076357632125482147
+    second: Modern_Hoodlum_P3_214
+  - first:
+      213: 7972061171938809427
+    second: Modern_Hoodlum_P3_215
+  - first:
+      213: 6299131447504623627
+    second: Modern_Hoodlum_P3_216
+  - first:
+      213: -5422193249134911999
+    second: Modern_Hoodlum_P3_217
+  - first:
+      213: 7291757422467736773
+    second: Modern_Hoodlum_P3_218
+  - first:
+      213: -2209089911386205239
+    second: Modern_Hoodlum_P3_219
+  - first:
+      213: 475261549672622865
+    second: Modern_Hoodlum_P3_220
+  - first:
+      213: -5038175720632991954
+    second: Modern_Hoodlum_P3_221
+  - first:
+      213: -3633705489747297997
+    second: Modern_Hoodlum_P3_222
+  - first:
+      213: -1107051378899195314
+    second: Modern_Hoodlum_P3_223
+  - first:
+      213: 2074121348562562260
+    second: Modern_Hoodlum_P3_224
+  - first:
+      213: -7675410331631342703
+    second: Modern_Hoodlum_P3_225
+  - first:
+      213: 2857660025755474296
+    second: Modern_Hoodlum_P3_226
+  - first:
+      213: -5545090349689746543
+    second: Modern_Hoodlum_P3_227
+  - first:
+      213: -7660694364817311142
+    second: Modern_Hoodlum_P3_228
+  - first:
+      213: 8329373545221366397
+    second: Modern_Hoodlum_P3_229
+  - first:
+      213: -2969913282174302204
+    second: Modern_Hoodlum_P3_230
+  - first:
+      213: -3818174520766740748
+    second: Modern_Hoodlum_P3_231
+  - first:
+      213: -2011283917450635374
+    second: Modern_Hoodlum_P3_232
+  - first:
+      213: 5072347442572421221
+    second: Modern_Hoodlum_P3_233
+  - first:
+      213: 6263917842348368969
+    second: Modern_Hoodlum_P3_234
+  - first:
+      213: -3223764802448131405
+    second: Modern_Hoodlum_P3_235
+  - first:
+      213: -4908526296192494248
+    second: Modern_Hoodlum_P3_236
+  - first:
+      213: -8942088051753410408
+    second: Modern_Hoodlum_P3_237
+  - first:
+      213: 5506039001033269637
+    second: Modern_Hoodlum_P3_238
+  - first:
+      213: 1218037315603837903
+    second: Modern_Hoodlum_P3_239
+  - first:
+      213: -8699541301881515526
+    second: Modern_Hoodlum_P3_240
+  - first:
+      213: -5833403750247423778
+    second: Modern_Hoodlum_P3_241
+  - first:
+      213: -2249985813908335448
+    second: Modern_Hoodlum_P3_242
+  - first:
+      213: -2982802095833192016
+    second: Modern_Hoodlum_P3_243
+  - first:
+      213: 91286945548794446
+    second: Modern_Hoodlum_P3_244
+  - first:
+      213: 5981521811577076242
+    second: Modern_Hoodlum_P3_245
+  - first:
+      213: 1617508989984456754
+    second: Modern_Hoodlum_P3_246
+  - first:
+      213: 5223065657796515456
+    second: Modern_Hoodlum_P3_247
+  - first:
+      213: 6680187625117189602
+    second: Modern_Hoodlum_P3_248
+  - first:
+      213: 6400518730871786184
+    second: Modern_Hoodlum_P3_249
+  - first:
+      213: -6434508760177990162
+    second: Modern_Hoodlum_P3_250
+  - first:
+      213: 4447336082596566940
+    second: Modern_Hoodlum_P3_251
+  - first:
+      213: 2053275169792838814
+    second: Modern_Hoodlum_P3_252
+  - first:
+      213: 5175832932995831585
+    second: Modern_Hoodlum_P3_253
+  - first:
+      213: 6540848773107965552
+    second: Modern_Hoodlum_P3_254
+  - first:
+      213: -8939706998024574296
+    second: Modern_Hoodlum_P3_255
+  - first:
+      213: 6615280046928283160
+    second: Modern_Hoodlum_P3_256
+  - first:
+      213: 4079215962279059189
+    second: Modern_Hoodlum_P3_257
+  - first:
+      213: 4422435477166390127
+    second: Modern_Hoodlum_P3_258
+  - first:
+      213: 7006029175672775603
+    second: Modern_Hoodlum_P3_259
+  - first:
+      213: 6095645260469413992
+    second: Modern_Hoodlum_P3_260
+  - first:
+      213: -4679272194854725176
+    second: Modern_Hoodlum_P3_261
+  - first:
+      213: -2210743272262963802
+    second: Modern_Hoodlum_P3_262
+  - first:
+      213: 4610645454585154716
+    second: Modern_Hoodlum_P3_263
+  - first:
+      213: 5183679929578258603
+    second: Modern_Hoodlum_P3_264
+  - first:
+      213: -4234911563848391747
+    second: Modern_Hoodlum_P3_265
+  - first:
+      213: 5720295669371410549
+    second: Modern_Hoodlum_P3_266
+  - first:
+      213: -4552768047423379926
+    second: Modern_Hoodlum_P3_267
+  - first:
+      213: -8331674349584030710
+    second: Modern_Hoodlum_P3_268
+  - first:
+      213: -7642426631783538377
+    second: Modern_Hoodlum_P3_269
+  - first:
+      213: 1546591502324118336
+    second: Modern_Hoodlum_P3_270
+  - first:
+      213: 6913454005178831578
+    second: Modern_Hoodlum_P3_271
+  - first:
+      213: -1058457305627867749
+    second: Modern_Hoodlum_P3_272
+  - first:
+      213: -4227278695283034049
+    second: Modern_Hoodlum_P3_273
+  - first:
+      213: 552692481427899830
+    second: Modern_Hoodlum_P3_274
+  - first:
+      213: -1074713369939737356
+    second: Modern_Hoodlum_P3_275
+  - first:
+      213: 7312407758413886309
+    second: Modern_Hoodlum_P3_276
+  - first:
+      213: -4077604468317790024
+    second: Modern_Hoodlum_P3_277
+  - first:
+      213: -977860230055781202
+    second: Modern_Hoodlum_P3_278
+  - first:
+      213: 4620087857563218126
+    second: Modern_Hoodlum_P3_279
+  - first:
+      213: -7597303508962559620
+    second: Modern_Hoodlum_P3_280
+  - first:
+      213: 7490571323447084888
+    second: Modern_Hoodlum_P3_281
+  - first:
+      213: 8364430907657960278
+    second: Modern_Hoodlum_P3_282
+  - first:
+      213: 148375110515568233
+    second: Modern_Hoodlum_P3_283
+  - first:
+      213: 2657094544432345499
+    second: Modern_Hoodlum_P3_284
+  - first:
+      213: 7642668688882539560
+    second: Modern_Hoodlum_P3_285
+  - first:
+      213: 2495543346962944244
+    second: Modern_Hoodlum_P3_286
+  - first:
+      213: 4664214232712662333
+    second: Modern_Hoodlum_P3_287
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 3024
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a6dee077684e120800000000000000
+      internalID: 2442224743851321909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 3024
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327d3fde091d88130800000000000000
+      internalID: 3569333125088794403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 3024
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b843afc6d120bbbb0800000000000000
+      internalID: -4919335842566490997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 3024
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb266109f987c7520800000000000000
+      internalID: 2701166503227974335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 3024
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec87f54db62eb8060800000000000000
+      internalID: 6956903002156267726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 3024
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275eec3e93c81d4a0800000000000000
+      internalID: -6570316201093831310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 3024
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6394ab143a040420800000000000000
+      internalID: 2595210504190595951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 3024
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454d6da1fc3476c80800000000000000
+      internalID: -8329614429010865068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2960
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ea9764da0155b0800000000000000
+      internalID: -5381508172343482168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_9
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2960
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a23173be4bfda60800000000000000
+      internalID: 7701072810161154704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2960
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d13cfa059f104d0800000000000000
+      internalID: -3169978537750618743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2960
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0377410204a7590800000000000000
+      internalID: -7675752108373102428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2960
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31acec1fc7a5c7f60800000000000000
+      internalID: 8033395328001427987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_13
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2960
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebafbfc951f17bdf0800000000000000
+      internalID: -164628683687200066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_14
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2960
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653a4cc310ec73c40800000000000000
+      internalID: 5492084775311418198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_15
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2960
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020f003fc234442b0800000000000000
+      internalID: -5601278176207507424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2896
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf366845435c8be0800000000000000
+      internalID: -1473711421024485447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_17
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdbc4a84e69618c0800000000000000
+      internalID: -4028866908319334919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_18
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40224a998aa129830800000000000000
+      internalID: 4076349924158218756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2896
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2f41a0a29860a40800000000000000
+      internalID: 5334101622317707979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad4dd24c44e2af70800000000000000
+      internalID: 9197164405234421167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_21
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054441aae5b035900800000000000000
+      internalID: 671893270616622160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_22
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a3473658296b720800000000000000
+      internalID: 2861635714837396116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_23
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2896
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118b49140ba448270800000000000000
+      internalID: 8251802538124556305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2832
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d8d87d4e9d317c0800000000000000
+      internalID: -4101695258712240834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_25
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2832
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ec7cc4d1c87ab50800000000000000
+      internalID: 6604401436032224826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2832
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7d52307640c9190800000000000000
+      internalID: -7954478001362184254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_27
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2832
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ec55518e51cce0800000000000000
+      internalID: -1386723300677457540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_28
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2832
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada81f7eef0e92ee0800000000000000
+      internalID: -1285248833219884326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2832
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22e781c18ba40120800000000000000
+      internalID: 2379215076944503339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_30
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2832
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e61ba985916de10800000000000000
+      internalID: 2221991334497054260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_31
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2832
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4474741b98bc4c950800000000000000
+      internalID: 6468518757056071492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_32
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2768
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8cd182caa9884d0800000000000000
+      internalID: -3132083476638086961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_33
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2769
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a35ccb63fc2150800000000000000
+      internalID: 5849317660362515280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2770
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106e25ef9aebd6390800000000000000
+      internalID: -7823387340347087359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_35
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2771
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f393e1cb6c6b9c0800000000000000
+      internalID: -3911720715061477510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2768
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766a6ccf034a8e7a0800000000000000
+      internalID: -6347643144472451481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2769
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046f2eb8172f59ae0800000000000000
+      internalID: -1543060727812393408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_38
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2770
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d37c5e919054f9d0800000000000000
+      internalID: -2741477686804450344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_39
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2771
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855a3c6ae84bfea10800000000000000
+      internalID: 1940968489196168536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_40
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2704
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc2a71580bc79a30800000000000000
+      internalID: 4222066412270267568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2704
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443f931bcf9f223a0800000000000000
+      internalID: -6691511232618695868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_42
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 2704
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ebc11016c394020800000000000000
+      internalID: 2326457069841727015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_43
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 2704
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6ae0a3e2ea94940800000000000000
+      internalID: 5280943551634384627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_44
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2704
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14068718f064e7570800000000000000
+      internalID: 8466281381913714753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_45
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2704
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5574530101dbd41d0800000000000000
+      internalID: -3364825469886838955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_46
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 2704
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726a91026935f44f0800000000000000
+      internalID: -842362701046241753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_47
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2704
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a245c1dfa332d90800000000000000
+      internalID: -7123785326793577896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_48
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2641
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e947fa1b30fe84370800000000000000
+      internalID: 8307152311829886110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_49
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838e58d54ca7e3270800000000000000
+      internalID: 8232152152681080888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_50
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f534d9b92ac1c580800000000000000
+      internalID: -8808537115599817224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_51
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc2c6fd37d131a70800000000000000
+      internalID: 8796406880691563763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_52
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2641
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d74bf9cb2eef2980800000000000000
+      internalID: -8561362494768330795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_53
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2640
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dcf821210a79950800000000000000
+      internalID: 6455804590340164886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef35bc6d85a1f9cf0800000000000000
+      internalID: -243446885991623682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_55
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2639
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d130c40e7a148140800000000000000
+      internalID: 4720927437939028435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_56
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2576
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c23751ea8cc01d0800000000000000
+      internalID: -3383108570052350943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_57
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2576
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a991fd3577896dc0800000000000000
+      internalID: -3645233485759538777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_58
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 2576
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc5b7640db510b10800000000000000
+      internalID: 1945937464094579927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_59
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 2576
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fee7ea9818ebd130800000000000000
+      internalID: 3592720320133852915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_60
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2576
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a807c32a6f2c9f410800000000000000
+      internalID: 1511453514499125386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_61
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2576
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e121bde34174610800000000000000
+      internalID: 1605274052376796799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_62
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 2576
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba16d0f51020ffab0800000000000000
+      internalID: -4972253258680802901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_63
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2576
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3d4830acae41410800000000000000
+      internalID: 1447039533656101849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_64
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2511
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddab1376671bb110800000000000000
+      internalID: 1277640648074964440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_65
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2512
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015cb79c71a8f0730800000000000000
+      internalID: 3967541631505909008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_66
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2516
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac69ee904c2b65550800000000000000
+      internalID: 6149298896270956234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_67
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2517
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4576af001b4d6d0800000000000000
+      internalID: -2966551636771121946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_68
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2511
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282f1085cd2968330800000000000000
+      internalID: 3712816417880535682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_69
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2512
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f397ef9a4df329b0800000000000000
+      internalID: -5105959055555849226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_70
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2516
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23805a6be058b8710800000000000000
+      internalID: 1696595982875428914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_71
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2517
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3fd06d655dc5180800000000000000
+      internalID: -9125184176024325158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2449
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532f2a3105dcb9c40800000000000000
+      internalID: 5520231512083198517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_73
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2449
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a14dc5d234b2a30800000000000000
+      internalID: 4191517740308372126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2448
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b4d04c56f5d0b70800000000000000
+      internalID: 8866848132047915860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2448
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c406fcd1ea28affa0800000000000000
+      internalID: -5766152688558448564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2449
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c234fbfd270ea3b30800000000000000
+      internalID: 4267970380871713580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_77
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 2449
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18374b12520c22a80800000000000000
+      internalID: -8493014681555537023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2448
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfacec8b2e556a200800000000000000
+      internalID: 190934466461354749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_79
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 2448
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82438d4afa37cafa0800000000000000
+      internalID: -5788124222855826392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_80
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2381
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b515621b70f82dc90800000000000000
+      internalID: -7146492395483934373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_81
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2383
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc227e77607eb82e0800000000000000
+      internalID: -2122348784407600437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_82
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2381
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7e7e865d3850b10800000000000000
+      internalID: 1947107366518908840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_83
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2381
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d4859e03f130210800000000000000
+      internalID: 1297915412546604321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_84
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2381
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637fe29823baf81a0800000000000000
+      internalID: -6805032278395259082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_85
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2383
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f67f19d1cffee20800000000000000
+      internalID: 3382199049111695211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_86
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2381
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b963a524eb329a690800000000000000
+      internalID: -7590496396892293477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_87
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 2381
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c7b4fe4ab861ee0800000000000000
+      internalID: -1290690702689469375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_88
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2321
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be4c4c4d6bfa1b10800000000000000
+      internalID: 1953149835268607672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_89
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2321
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9db0a90d7d22740800000000000000
+      internalID: 5125896616838683053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_90
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2320
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3b55908b25769f0800000000000000
+      internalID: -475320285280226333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_91
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2320
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b62cb95f1773880800000000000000
+      internalID: -8631304861138130042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_92
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2321
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775daade2b8079300800000000000000
+      internalID: 258685068181689719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_93
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2321
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8692588ffef62b1e0800000000000000
+      internalID: -2183559792863925912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_94
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2320
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b88646247f1fb300800000000000000
+      internalID: 269969086384343222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_95
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 2320
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab329f24dcfdda170800000000000000
+      internalID: 8191449369941713850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_96
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2258
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd467ee07ad11630800000000000000
+      internalID: 3896135331224112563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_97
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2253
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e864d0b5b67ee280800000000000000
+      internalID: -9012135281593915167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_98
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2253
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea346471a8ae34d0800000000000000
+      internalID: -3152897277716841748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_99
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2255
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b575b6b69740fb410800000000000000
+      internalID: 1494918520850044763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_100
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2256
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862c5d8df0d9eadb0800000000000000
+      internalID: -4778709463205559704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_101
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2256
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f813239456c7e06d0800000000000000
+      internalID: -3022341525457456753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_102
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2191
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3810d74912531f690800000000000000
+      internalID: -7570211080291679869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2191
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c91535ebe6afb80800000000000000
+      internalID: -8360247994539205632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_104
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2191
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa398db27aaf807a0800000000000000
+      internalID: -6410598473659804753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_105
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2191
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd44c78ea9336370800000000000000
+      internalID: 8314552758820949440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_106
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2191
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286c50c1759a9afe0800000000000000
+      internalID: -1177223635983284606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_107
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2191
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9db8281d331c7d0800000000000000
+      internalID: -2899979710118503985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_108
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2126
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73100cdc362aebb10800000000000000
+      internalID: 1999213834136453431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_109
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 2126
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24d0dfc3b330acd0800000000000000
+      internalID: -2548980541712968662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_110
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2127
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358f89bf845114390800000000000000
+      internalID: -7835958473445017517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_111
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2127
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9d7cde55d3979d0800000000000000
+      internalID: -2776120256026388032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_112
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2126
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fa22b21fbd924d0800000000000000
+      internalID: -3158751834766397594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_113
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2126
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e2f75bd3a225af0800000000000000
+      internalID: -409218171610911105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_114
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2063
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b36af1eee7bcbcd0800000000000000
+      internalID: -2540953853122419789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_115
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 2063
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdba51b032f00ca0800000000000000
+      internalID: -6052571608238080591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_116
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2063
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d065a03e1a02850800000000000000
+      internalID: 6350253471095459215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_117
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2063
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ad82da9e6391ac0800000000000000
+      internalID: -3884012826369926568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_118
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2063
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e43f17b6b55cc70800000000000000
+      internalID: 8990692748146462347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_119
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2063
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f752435bcc682b0800000000000000
+      internalID: -5582549609443131579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_120
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2001
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2490a4869f19ac30800000000000000
+      internalID: 4371059644670448686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_121
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2001
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087c4c70bbc293950800000000000000
+      internalID: 6429219124848936832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_122
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1998
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae6edfe2b8d02f0800000000000000
+      internalID: -1004994107889227228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_123
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1998
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718420aa66193aa70800000000000000
+      internalID: 8837066763956013079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_124
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2000
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30bd87d2d1dfe9b0800000000000000
+      internalID: -5048585953769312196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_125
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2000
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1110beef3c1c9f20800000000000000
+      internalID: 3430648077062508826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_126
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1935
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135b4fbebf0a66930800000000000000
+      internalID: 4136170311642297649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_127
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1935
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f69164e96c68de40800000000000000
+      internalID: 5681410131986847475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_128
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1935
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd3ce65c597015d0800000000000000
+      internalID: -3093839506501255691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_129
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1935
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7e58f138ecf5b60800000000000000
+      internalID: 7737129747410708411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_130
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1935
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd96aea75bab7c730800000000000000
+      internalID: 4019386481065486811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_131
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1935
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8ef197516837be0800000000000000
+      internalID: -1480692425690191700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_132
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1870
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da23eaded2b389f20800000000000000
+      internalID: 3429556184689816237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_133
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1870
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5148dc4c91774c20800000000000000
+      internalID: 3190643777133363546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_134
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1871
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b953888d623b32fe0800000000000000
+      internalID: -1214930495036967525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_135
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1871
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0181a1885b30a1b20800000000000000
+      internalID: 3105798971232753680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_136
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1870
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49117d9b8ad812c0800000000000000
+      internalID: -4460575137733732021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_137
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1870
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da24652930e252ec0800000000000000
+      internalID: -3592414534883196243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_138
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1807
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ebcc3853f8016d0800000000000000
+      internalID: -3021757889958330792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_139
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1807
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2756ec1dd1db607e0800000000000000
+      internalID: -1799543065316268686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_140
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1807
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4ef4387377e1690800000000000000
+      internalID: -7629529638409083660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1807
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1585f2fb68c4b6fe0800000000000000
+      internalID: -1194777134519855023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_142
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1807
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a105ed86ced7c310800000000000000
+      internalID: 1425352751451537827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_143
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1807
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d161f075aa65fadc0800000000000000
+      internalID: -3625583885404924387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_144
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1745
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa7f48b6ed087b40800000000000000
+      internalID: 5438111834635729569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_145
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1744
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f002752740295f0800000000000000
+      internalID: -751533298682949836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_146
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1743
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6463e1340ff93b0800000000000000
+      internalID: -5503416048563108100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_147
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1743
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebff03d99947d470800000000000000
+      internalID: 8419278953412295648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_148
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1743
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4054bef19fd5395c0800000000000000
+      internalID: -4209917902097529596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_149
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1743
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1ab7b2c74274460800000000000000
+      internalID: 7225784242863317474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_150
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1743
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e88cfa24c14ae70800000000000000
+      internalID: 9125449817702043188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_151
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1743
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa101339a570ddcf0800000000000000
+      internalID: -226016320700743254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_152
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1744
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d446db56fe898420800000000000000
+      internalID: 2632792645928633552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_153
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1744
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50a37bb3608b9320800000000000000
+      internalID: 2565785578552664156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_154
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1679
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7bcc30cdd21e330800000000000000
+      internalID: 3738319588674025470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_155
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1679
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28f593cbf5abc560800000000000000
+      internalID: 7335138918839744557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_156
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1679
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2c7b37c9bae5aa0800000000000000
+      internalID: -6170305751006330182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_157
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1679
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab6fbb6a10b61b00800000000000000
+      internalID: 799019611428187048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_158
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1679
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433a4c786874aabd0800000000000000
+      internalID: -2618201590233521356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_159
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1679
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec343fdfb9d6c9500800000000000000
+      internalID: 404318583304438734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_160
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1679
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3029a2b20964e40800000000000000
+      internalID: 5640354098400330662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_161
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1679
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1ebfe03ef60a310800000000000000
+      internalID: 1414253303993983439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_162
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1680
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d15ed88c7fa21c0800000000000000
+      internalID: -4527534034621489915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_163
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1680
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1419518e40e6b0080800000000000000
+      internalID: -9220154844758306495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_164
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1615
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0d5b78f0d665340800000000000000
+      internalID: 4852185562007064804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_165
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1615
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac42e4bdbb9e2940800000000000000
+      internalID: 5273323452783283360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_166
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1615
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d946e50c0f8e720800000000000000
+      internalID: 2875813071084101013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_167
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1615
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d1596ad20981d30800000000000000
+      internalID: 4402427161497378094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_168
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1615
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89ecef906972a020800000000000000
+      internalID: 2351575411347745165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_169
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1615
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16996217b006d6870800000000000000
+      internalID: 8677697659272075617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_170
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1615
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d21a18a60a80230800000000000000
+      internalID: 3605307881011883399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_171
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1614
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36eae4f06c87a1dc0800000000000000
+      internalID: -3667486154484175261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_172
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1614
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f996dca6339bbd0800000000000000
+      internalID: -2614001574906061002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_173
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1614
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdd3f5dd3ea03d30800000000000000
+      internalID: 4409215615801482698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_174
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1551
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d78785ebdfa7970800000000000000
+      internalID: 8753587819717885251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_175
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1551
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8421ba52051ab7480800000000000000
+      internalID: -8900342872966229432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_176
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1551
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1673eed51015a2210800000000000000
+      internalID: 1308947708017260385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_177
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1551
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aacecbd58ba97c00800000000000000
+      internalID: 898938192043887272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_178
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1551
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aac837ba7cad480800000000000000
+      internalID: -8873560576588207548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_179
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1551
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43376e7215eaeec0800000000000000
+      internalID: -3536762689753238710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_180
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1551
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef35eb837a8659630800000000000000
+      internalID: 3933164916998820862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_181
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1551
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9647b082b6113c0800000000000000
+      internalID: -4390610341974480471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_182
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1552
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d574eaf71da5f2dc0800000000000000
+      internalID: -3661608116192131235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_183
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1552
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0375b27979cb4a0800000000000000
+      internalID: -6576214680344776531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_184
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1488
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f7431e79118ccc0800000000000000
+      internalID: -3690680550614073583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_185
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1492
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279cd6c5aed9ed420800000000000000
+      internalID: 2656734460093778290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_186
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1489
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a536a591107e42f0800000000000000
+      internalID: -986728047520107099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_187
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1424
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aaef3572786347b0800000000000000
+      internalID: -5241230700526441821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_188
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1424
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c737a778b3c0f4d0800000000000000
+      internalID: -3102764946209425468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_189
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1424
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdf3aac68ae5c400800000000000000
+      internalID: 343938811209973232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_190
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1359
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ca0b88680865c0800000000000000
+      internalID: -4222115405557480998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_191
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1358
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e79d1bf2ee8a160800000000000000
+      internalID: 7037136306381094489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_192
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1356
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0787506d3b28370800000000000000
+      internalID: 8323412793130250408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_193
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1296
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad637455f6cea4f0800000000000000
+      internalID: -815495725521343064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_194
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1296
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6489491a197ef0800000000000000
+      internalID: -110028019983946802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_195
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1296
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0b95a9e4d085ca0800000000000000
+      internalID: -6028053469987229531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_196
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1232
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3fa957b4ee773d0800000000000000
+      internalID: -3208834201615141975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_197
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1232
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787c606329a1f94b0800000000000000
+      internalID: -5431593410311567481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_198
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1168
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f586a4a8a529f1030800000000000000
+      internalID: 3467651155663415391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_199
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1168
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447ca7f829eedd1f0800000000000000
+      internalID: -1018395627476039868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_200
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1104
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6cee7ca228d04c0800000000000000
+      internalID: -4319653347323885916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_201
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1104
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381b4ac6a8b526780800000000000000
+      internalID: -8691283680785288829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_202
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1040
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf32a6e82aa41f7b0800000000000000
+      internalID: -5192286833346993157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_203
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1040
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f465a875a41d8290800000000000000
+      internalID: -7886624671529605897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_204
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 976
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e39252fc2f4c3980800000000000000
+      internalID: -8557878137448131612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_205
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 976
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79c0ecec06fc6300800000000000000
+      internalID: 246842614972729723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_206
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 976
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597e79e15a886f930800000000000000
+      internalID: 4176675947196966805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_207
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 976
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab40e5395938f7080800000000000000
+      internalID: -9187480036366744390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_208
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 976
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eac774aca8080160800000000000000
+      internalID: 6991847959079406310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_209
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 976
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab3b8e61935632c0800000000000000
+      internalID: -4452279297519174738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_210
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 976
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5f27b344c03e120800000000000000
+      internalID: 2441808910159640042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_211
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 976
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d2a9f84ad52b2e0800000000000000
+      internalID: -2111522313918075593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_212
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 912
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b4b4e2e2dce06e0800000000000000
+      internalID: -1869331197083301061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_213
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 912
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cee8f95cf2a4cb10800000000000000
+      internalID: 2000903339184287429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_214
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 912
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4b281f344b0dc10800000000000000
+      internalID: 2076357632125482147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_215
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 912
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356d819e56372ae60800000000000000
+      internalID: 7972061171938809427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_216
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 912
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0851026da20b6750800000000000000
+      internalID: 6299131447504623627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_217
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 912
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10edac9c7ff70c4b0800000000000000
+      internalID: -5422193249134911999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_218
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 912
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4e18a0eb6813560800000000000000
+      internalID: 7291757422467736773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_219
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 912
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c31dea0e6cb751e0800000000000000
+      internalID: -2209089911386205239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_220
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 848
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b63a38cd7789600800000000000000
+      internalID: 475261549672622865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_221
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 848
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f3caf10edc41ab0800000000000000
+      internalID: -5038175720632991954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_222
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339b939fb1c729dc0800000000000000
+      internalID: -3633705489747297997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_223
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a6b94e2a6f2a0f0800000000000000
+      internalID: -1107051378899195314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 848
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc202a9062c8cc10800000000000000
+      internalID: 2074121348562562260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_225
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 848
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b20cd28f67b7590800000000000000
+      internalID: -7675410331631342703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_226
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 848
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8791df327a278a720800000000000000
+      internalID: 2857660025755474296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_227
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 848
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bcb43c4b1eb03b0800000000000000
+      internalID: -5545090349689746543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_228
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 784
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a3a34301fbfa590800000000000000
+      internalID: -7660694364817311142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_229
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 784
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72a474cb11e79370800000000000000
+      internalID: 8329373545221366397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_230
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 784
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408494aea9fb8c6d0800000000000000
+      internalID: -2969913282174302204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_231
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 784
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6404fb08e130bc0800000000000000
+      internalID: -3818174520766740748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_232
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 784
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29716edeeeb7614e0800000000000000
+      internalID: -2011283917450635374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_233
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 784
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568e3e3ef19946640800000000000000
+      internalID: 5072347442572421221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_234
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 784
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944e7670718ede650800000000000000
+      internalID: 6263917842348368969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_235
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 784
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bafbae0ef2e243d0800000000000000
+      internalID: -3223764802448131405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_236
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 720
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85558c0175961ebb0800000000000000
+      internalID: -4908526296192494248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_237
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 721
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89029fc4b4257e380800000000000000
+      internalID: -8942088051753410408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_238
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 722
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581e8089c41696c40800000000000000
+      internalID: 5506039001033269637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_239
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 723
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3bcbf2c7657e010800000000000000
+      internalID: 1218037315603837903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_240
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 720
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af153803745054780800000000000000
+      internalID: -8699541301881515526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_241
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 721
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0221322369b0fa0800000000000000
+      internalID: -5833403750247423778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_242
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 722
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4535cb2d176c0e0800000000000000
+      internalID: -2249985813908335448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_243
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 723
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b962922c45fa96d0800000000000000
+      internalID: -2982802095833192016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_244
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 656
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4af01a4ef0544100800000000000000
+      internalID: 91286945548794446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 656
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a7d4b6562a20350800000000000000
+      internalID: 5981521811577076242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_246
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 656
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23046014bdb827610800000000000000
+      internalID: 1617508989984456754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_247
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 656
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086d083fa8e0c7840800000000000000
+      internalID: 5223065657796515456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_248
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 656
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5021c704bc4bc50800000000000000
+      internalID: 6680187625117189602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 656
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cac8d3dfd533d850800000000000000
+      internalID: 6400518730871786184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_250
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 656
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5a375cf5804b6a0800000000000000
+      internalID: -6434508760177990162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_251
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 656
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9712f7aa9c18bd30800000000000000
+      internalID: 4447336082596566940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_252
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 593
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cc1a163e2be7c10800000000000000
+      internalID: 2053275169792838814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_253
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1271cfb31a044d740800000000000000
+      internalID: 5175832932995831585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_254
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e56a2ed43c5ca50800000000000000
+      internalID: 6540848773107965552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_255
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaeba299d7cfe380800000000000000
+      internalID: -8939706998024574296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_256
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 593
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816c3e647223ecb50800000000000000
+      internalID: 6615280046928283160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_257
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 592
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe1fb91e494c9830800000000000000
+      internalID: 4079215962279059189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_258
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b769aa2a5af5d30800000000000000
+      internalID: 4422435477166390127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_259
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 591
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3affd6a6a6a3160800000000000000
+      internalID: 7006029175672775603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_260
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 528
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868a21b7115189450800000000000000
+      internalID: 6095645260469413992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_261
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 528
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9525a0bb2ef0fb0800000000000000
+      internalID: -4679272194854725176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_262
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 528
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad6e27f4bcd151e0800000000000000
+      internalID: -2210743272262963802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_263
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 528
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c41d9dc9d4cff30800000000000000
+      internalID: 4610645454585154716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_264
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 528
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba085df7e6120f740800000000000000
+      internalID: 5183679929578258603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_265
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 528
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db36f95ce529a35c0800000000000000
+      internalID: -4234911563848391747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_266
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 528
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57896179a92926f40800000000000000
+      internalID: 5720295669371410549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_267
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 528
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26a49c159151d0c0800000000000000
+      internalID: -4552768047423379926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_268
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 464
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a046fc87252ff5c80800000000000000
+      internalID: -8331674349584030710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_269
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 468
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731ae8e3875a0f590800000000000000
+      internalID: -7642426631783538377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_270
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 465
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043baa4f6c8967510800000000000000
+      internalID: 1546591502324118336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_271
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 400
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad29fa5e9c581ff50800000000000000
+      internalID: 6913454005178831578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_272
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 400
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95422040ba9f41f0800000000000000
+      internalID: -1058457305627867749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_273
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 400
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38f3197c60b555c0800000000000000
+      internalID: -4227278695283034049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_274
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 335
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50a8132ee8ba700800000000000000
+      internalID: 552692481427899830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_275
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 334
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4016552e9d511f0800000000000000
+      internalID: -1074713369939737356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_276
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 332
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563f11d0d14ea7560800000000000000
+      internalID: 7312407758413886309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_277
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 272
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b06f5317507967c0800000000000000
+      internalID: -4077604468317790024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_278
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 272
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac1b8b3d41fd62f0800000000000000
+      internalID: -977860230055781202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_279
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 272
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0b62d9d69dd1040800000000000000
+      internalID: 4620087857563218126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_280
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c793579f5b4f09690800000000000000
+      internalID: -7597303508962559620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_281
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 208
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8578ac29eead3f760800000000000000
+      internalID: 7490571323447084888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_282
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 144
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b3047089d641470800000000000000
+      internalID: 8364430907657960278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_283
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 144
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e2acb70622f0200800000000000000
+      internalID: 148375110515568233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_284
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 80
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91b4870965efd420800000000000000
+      internalID: 2657094544432345499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_285
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 80
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c18d01ea6301a60800000000000000
+      internalID: 7642668688882539560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_286
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 16
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0d05db373f1a220800000000000000
+      internalID: 2495543346962944244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Modern_Hoodlum_P3_287
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 16
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dc821f12e9ab040800000000000000
+      internalID: 4664214232712662333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Modern_Hoodlum_P3_0: 2442224743851321909
+      Modern_Hoodlum_P3_1: 3569333125088794403
+      Modern_Hoodlum_P3_10: -3169978537750618743
+      Modern_Hoodlum_P3_100: -4778709463205559704
+      Modern_Hoodlum_P3_101: -3022341525457456753
+      Modern_Hoodlum_P3_102: -7570211080291679869
+      Modern_Hoodlum_P3_103: -8360247994539205632
+      Modern_Hoodlum_P3_104: -6410598473659804753
+      Modern_Hoodlum_P3_105: 8314552758820949440
+      Modern_Hoodlum_P3_106: -1177223635983284606
+      Modern_Hoodlum_P3_107: -2899979710118503985
+      Modern_Hoodlum_P3_108: 1999213834136453431
+      Modern_Hoodlum_P3_109: -2548980541712968662
+      Modern_Hoodlum_P3_11: -7675752108373102428
+      Modern_Hoodlum_P3_110: -7835958473445017517
+      Modern_Hoodlum_P3_111: -2776120256026388032
+      Modern_Hoodlum_P3_112: -3158751834766397594
+      Modern_Hoodlum_P3_113: -409218171610911105
+      Modern_Hoodlum_P3_114: -2540953853122419789
+      Modern_Hoodlum_P3_115: -6052571608238080591
+      Modern_Hoodlum_P3_116: 6350253471095459215
+      Modern_Hoodlum_P3_117: -3884012826369926568
+      Modern_Hoodlum_P3_118: 8990692748146462347
+      Modern_Hoodlum_P3_119: -5582549609443131579
+      Modern_Hoodlum_P3_12: 8033395328001427987
+      Modern_Hoodlum_P3_120: 4371059644670448686
+      Modern_Hoodlum_P3_121: 6429219124848936832
+      Modern_Hoodlum_P3_122: -1004994107889227228
+      Modern_Hoodlum_P3_123: 8837066763956013079
+      Modern_Hoodlum_P3_124: -5048585953769312196
+      Modern_Hoodlum_P3_125: 3430648077062508826
+      Modern_Hoodlum_P3_126: 4136170311642297649
+      Modern_Hoodlum_P3_127: 5681410131986847475
+      Modern_Hoodlum_P3_128: -3093839506501255691
+      Modern_Hoodlum_P3_129: 7737129747410708411
+      Modern_Hoodlum_P3_13: -164628683687200066
+      Modern_Hoodlum_P3_130: 4019386481065486811
+      Modern_Hoodlum_P3_131: -1480692425690191700
+      Modern_Hoodlum_P3_132: 3429556184689816237
+      Modern_Hoodlum_P3_133: 3190643777133363546
+      Modern_Hoodlum_P3_134: -1214930495036967525
+      Modern_Hoodlum_P3_135: 3105798971232753680
+      Modern_Hoodlum_P3_136: -4460575137733732021
+      Modern_Hoodlum_P3_137: -3592414534883196243
+      Modern_Hoodlum_P3_138: -3021757889958330792
+      Modern_Hoodlum_P3_139: -1799543065316268686
+      Modern_Hoodlum_P3_14: 5492084775311418198
+      Modern_Hoodlum_P3_140: -7629529638409083660
+      Modern_Hoodlum_P3_141: -1194777134519855023
+      Modern_Hoodlum_P3_142: 1425352751451537827
+      Modern_Hoodlum_P3_143: -3625583885404924387
+      Modern_Hoodlum_P3_144: 5438111834635729569
+      Modern_Hoodlum_P3_145: -751533298682949836
+      Modern_Hoodlum_P3_146: -5503416048563108100
+      Modern_Hoodlum_P3_147: 8419278953412295648
+      Modern_Hoodlum_P3_148: -4209917902097529596
+      Modern_Hoodlum_P3_149: 7225784242863317474
+      Modern_Hoodlum_P3_15: -5601278176207507424
+      Modern_Hoodlum_P3_150: 9125449817702043188
+      Modern_Hoodlum_P3_151: -226016320700743254
+      Modern_Hoodlum_P3_152: 2632792645928633552
+      Modern_Hoodlum_P3_153: 2565785578552664156
+      Modern_Hoodlum_P3_154: 3738319588674025470
+      Modern_Hoodlum_P3_155: 7335138918839744557
+      Modern_Hoodlum_P3_156: -6170305751006330182
+      Modern_Hoodlum_P3_157: 799019611428187048
+      Modern_Hoodlum_P3_158: -2618201590233521356
+      Modern_Hoodlum_P3_159: 404318583304438734
+      Modern_Hoodlum_P3_16: -1473711421024485447
+      Modern_Hoodlum_P3_160: 5640354098400330662
+      Modern_Hoodlum_P3_161: 1414253303993983439
+      Modern_Hoodlum_P3_162: -4527534034621489915
+      Modern_Hoodlum_P3_163: -9220154844758306495
+      Modern_Hoodlum_P3_164: 4852185562007064804
+      Modern_Hoodlum_P3_165: 5273323452783283360
+      Modern_Hoodlum_P3_166: 2875813071084101013
+      Modern_Hoodlum_P3_167: 4402427161497378094
+      Modern_Hoodlum_P3_168: 2351575411347745165
+      Modern_Hoodlum_P3_169: 8677697659272075617
+      Modern_Hoodlum_P3_17: -4028866908319334919
+      Modern_Hoodlum_P3_170: 3605307881011883399
+      Modern_Hoodlum_P3_171: -3667486154484175261
+      Modern_Hoodlum_P3_172: -2614001574906061002
+      Modern_Hoodlum_P3_173: 4409215615801482698
+      Modern_Hoodlum_P3_174: 8753587819717885251
+      Modern_Hoodlum_P3_175: -8900342872966229432
+      Modern_Hoodlum_P3_176: 1308947708017260385
+      Modern_Hoodlum_P3_177: 898938192043887272
+      Modern_Hoodlum_P3_178: -8873560576588207548
+      Modern_Hoodlum_P3_179: -3536762689753238710
+      Modern_Hoodlum_P3_18: 4076349924158218756
+      Modern_Hoodlum_P3_180: 3933164916998820862
+      Modern_Hoodlum_P3_181: -4390610341974480471
+      Modern_Hoodlum_P3_182: -3661608116192131235
+      Modern_Hoodlum_P3_183: -6576214680344776531
+      Modern_Hoodlum_P3_184: -3690680550614073583
+      Modern_Hoodlum_P3_185: 2656734460093778290
+      Modern_Hoodlum_P3_186: -986728047520107099
+      Modern_Hoodlum_P3_187: -5241230700526441821
+      Modern_Hoodlum_P3_188: -3102764946209425468
+      Modern_Hoodlum_P3_189: 343938811209973232
+      Modern_Hoodlum_P3_19: 5334101622317707979
+      Modern_Hoodlum_P3_190: -4222115405557480998
+      Modern_Hoodlum_P3_191: 7037136306381094489
+      Modern_Hoodlum_P3_192: 8323412793130250408
+      Modern_Hoodlum_P3_193: -815495725521343064
+      Modern_Hoodlum_P3_194: -110028019983946802
+      Modern_Hoodlum_P3_195: -6028053469987229531
+      Modern_Hoodlum_P3_196: -3208834201615141975
+      Modern_Hoodlum_P3_197: -5431593410311567481
+      Modern_Hoodlum_P3_198: 3467651155663415391
+      Modern_Hoodlum_P3_199: -1018395627476039868
+      Modern_Hoodlum_P3_2: -4919335842566490997
+      Modern_Hoodlum_P3_20: 9197164405234421167
+      Modern_Hoodlum_P3_200: -4319653347323885916
+      Modern_Hoodlum_P3_201: -8691283680785288829
+      Modern_Hoodlum_P3_202: -5192286833346993157
+      Modern_Hoodlum_P3_203: -7886624671529605897
+      Modern_Hoodlum_P3_204: -8557878137448131612
+      Modern_Hoodlum_P3_205: 246842614972729723
+      Modern_Hoodlum_P3_206: 4176675947196966805
+      Modern_Hoodlum_P3_207: -9187480036366744390
+      Modern_Hoodlum_P3_208: 6991847959079406310
+      Modern_Hoodlum_P3_209: -4452279297519174738
+      Modern_Hoodlum_P3_21: 671893270616622160
+      Modern_Hoodlum_P3_210: 2441808910159640042
+      Modern_Hoodlum_P3_211: -2111522313918075593
+      Modern_Hoodlum_P3_212: -1869331197083301061
+      Modern_Hoodlum_P3_213: 2000903339184287429
+      Modern_Hoodlum_P3_214: 2076357632125482147
+      Modern_Hoodlum_P3_215: 7972061171938809427
+      Modern_Hoodlum_P3_216: 6299131447504623627
+      Modern_Hoodlum_P3_217: -5422193249134911999
+      Modern_Hoodlum_P3_218: 7291757422467736773
+      Modern_Hoodlum_P3_219: -2209089911386205239
+      Modern_Hoodlum_P3_22: 2861635714837396116
+      Modern_Hoodlum_P3_220: 475261549672622865
+      Modern_Hoodlum_P3_221: -5038175720632991954
+      Modern_Hoodlum_P3_222: -3633705489747297997
+      Modern_Hoodlum_P3_223: -1107051378899195314
+      Modern_Hoodlum_P3_224: 2074121348562562260
+      Modern_Hoodlum_P3_225: -7675410331631342703
+      Modern_Hoodlum_P3_226: 2857660025755474296
+      Modern_Hoodlum_P3_227: -5545090349689746543
+      Modern_Hoodlum_P3_228: -7660694364817311142
+      Modern_Hoodlum_P3_229: 8329373545221366397
+      Modern_Hoodlum_P3_23: 8251802538124556305
+      Modern_Hoodlum_P3_230: -2969913282174302204
+      Modern_Hoodlum_P3_231: -3818174520766740748
+      Modern_Hoodlum_P3_232: -2011283917450635374
+      Modern_Hoodlum_P3_233: 5072347442572421221
+      Modern_Hoodlum_P3_234: 6263917842348368969
+      Modern_Hoodlum_P3_235: -3223764802448131405
+      Modern_Hoodlum_P3_236: -4908526296192494248
+      Modern_Hoodlum_P3_237: -8942088051753410408
+      Modern_Hoodlum_P3_238: 5506039001033269637
+      Modern_Hoodlum_P3_239: 1218037315603837903
+      Modern_Hoodlum_P3_24: -4101695258712240834
+      Modern_Hoodlum_P3_240: -8699541301881515526
+      Modern_Hoodlum_P3_241: -5833403750247423778
+      Modern_Hoodlum_P3_242: -2249985813908335448
+      Modern_Hoodlum_P3_243: -2982802095833192016
+      Modern_Hoodlum_P3_244: 91286945548794446
+      Modern_Hoodlum_P3_245: 5981521811577076242
+      Modern_Hoodlum_P3_246: 1617508989984456754
+      Modern_Hoodlum_P3_247: 5223065657796515456
+      Modern_Hoodlum_P3_248: 6680187625117189602
+      Modern_Hoodlum_P3_249: 6400518730871786184
+      Modern_Hoodlum_P3_25: 6604401436032224826
+      Modern_Hoodlum_P3_250: -6434508760177990162
+      Modern_Hoodlum_P3_251: 4447336082596566940
+      Modern_Hoodlum_P3_252: 2053275169792838814
+      Modern_Hoodlum_P3_253: 5175832932995831585
+      Modern_Hoodlum_P3_254: 6540848773107965552
+      Modern_Hoodlum_P3_255: -8939706998024574296
+      Modern_Hoodlum_P3_256: 6615280046928283160
+      Modern_Hoodlum_P3_257: 4079215962279059189
+      Modern_Hoodlum_P3_258: 4422435477166390127
+      Modern_Hoodlum_P3_259: 7006029175672775603
+      Modern_Hoodlum_P3_26: -7954478001362184254
+      Modern_Hoodlum_P3_260: 6095645260469413992
+      Modern_Hoodlum_P3_261: -4679272194854725176
+      Modern_Hoodlum_P3_262: -2210743272262963802
+      Modern_Hoodlum_P3_263: 4610645454585154716
+      Modern_Hoodlum_P3_264: 5183679929578258603
+      Modern_Hoodlum_P3_265: -4234911563848391747
+      Modern_Hoodlum_P3_266: 5720295669371410549
+      Modern_Hoodlum_P3_267: -4552768047423379926
+      Modern_Hoodlum_P3_268: -8331674349584030710
+      Modern_Hoodlum_P3_269: -7642426631783538377
+      Modern_Hoodlum_P3_27: -1386723300677457540
+      Modern_Hoodlum_P3_270: 1546591502324118336
+      Modern_Hoodlum_P3_271: 6913454005178831578
+      Modern_Hoodlum_P3_272: -1058457305627867749
+      Modern_Hoodlum_P3_273: -4227278695283034049
+      Modern_Hoodlum_P3_274: 552692481427899830
+      Modern_Hoodlum_P3_275: -1074713369939737356
+      Modern_Hoodlum_P3_276: 7312407758413886309
+      Modern_Hoodlum_P3_277: -4077604468317790024
+      Modern_Hoodlum_P3_278: -977860230055781202
+      Modern_Hoodlum_P3_279: 4620087857563218126
+      Modern_Hoodlum_P3_28: -1285248833219884326
+      Modern_Hoodlum_P3_280: -7597303508962559620
+      Modern_Hoodlum_P3_281: 7490571323447084888
+      Modern_Hoodlum_P3_282: 8364430907657960278
+      Modern_Hoodlum_P3_283: 148375110515568233
+      Modern_Hoodlum_P3_284: 2657094544432345499
+      Modern_Hoodlum_P3_285: 7642668688882539560
+      Modern_Hoodlum_P3_286: 2495543346962944244
+      Modern_Hoodlum_P3_287: 4664214232712662333
+      Modern_Hoodlum_P3_29: 2379215076944503339
+      Modern_Hoodlum_P3_3: 2701166503227974335
+      Modern_Hoodlum_P3_30: 2221991334497054260
+      Modern_Hoodlum_P3_31: 6468518757056071492
+      Modern_Hoodlum_P3_32: -3132083476638086961
+      Modern_Hoodlum_P3_33: 5849317660362515280
+      Modern_Hoodlum_P3_34: -7823387340347087359
+      Modern_Hoodlum_P3_35: -3911720715061477510
+      Modern_Hoodlum_P3_36: -6347643144472451481
+      Modern_Hoodlum_P3_37: -1543060727812393408
+      Modern_Hoodlum_P3_38: -2741477686804450344
+      Modern_Hoodlum_P3_39: 1940968489196168536
+      Modern_Hoodlum_P3_4: 6956903002156267726
+      Modern_Hoodlum_P3_40: 4222066412270267568
+      Modern_Hoodlum_P3_41: -6691511232618695868
+      Modern_Hoodlum_P3_42: 2326457069841727015
+      Modern_Hoodlum_P3_43: 5280943551634384627
+      Modern_Hoodlum_P3_44: 8466281381913714753
+      Modern_Hoodlum_P3_45: -3364825469886838955
+      Modern_Hoodlum_P3_46: -842362701046241753
+      Modern_Hoodlum_P3_47: -7123785326793577896
+      Modern_Hoodlum_P3_48: 8307152311829886110
+      Modern_Hoodlum_P3_49: 8232152152681080888
+      Modern_Hoodlum_P3_5: -6570316201093831310
+      Modern_Hoodlum_P3_50: -8808537115599817224
+      Modern_Hoodlum_P3_51: 8796406880691563763
+      Modern_Hoodlum_P3_52: -8561362494768330795
+      Modern_Hoodlum_P3_53: 6455804590340164886
+      Modern_Hoodlum_P3_54: -243446885991623682
+      Modern_Hoodlum_P3_55: 4720927437939028435
+      Modern_Hoodlum_P3_56: -3383108570052350943
+      Modern_Hoodlum_P3_57: -3645233485759538777
+      Modern_Hoodlum_P3_58: 1945937464094579927
+      Modern_Hoodlum_P3_59: 3592720320133852915
+      Modern_Hoodlum_P3_6: 2595210504190595951
+      Modern_Hoodlum_P3_60: 1511453514499125386
+      Modern_Hoodlum_P3_61: 1605274052376796799
+      Modern_Hoodlum_P3_62: -4972253258680802901
+      Modern_Hoodlum_P3_63: 1447039533656101849
+      Modern_Hoodlum_P3_64: 1277640648074964440
+      Modern_Hoodlum_P3_65: 3967541631505909008
+      Modern_Hoodlum_P3_66: 6149298896270956234
+      Modern_Hoodlum_P3_67: -2966551636771121946
+      Modern_Hoodlum_P3_68: 3712816417880535682
+      Modern_Hoodlum_P3_69: -5105959055555849226
+      Modern_Hoodlum_P3_7: -8329614429010865068
+      Modern_Hoodlum_P3_70: 1696595982875428914
+      Modern_Hoodlum_P3_71: -9125184176024325158
+      Modern_Hoodlum_P3_72: 5520231512083198517
+      Modern_Hoodlum_P3_73: 4191517740308372126
+      Modern_Hoodlum_P3_74: 8866848132047915860
+      Modern_Hoodlum_P3_75: -5766152688558448564
+      Modern_Hoodlum_P3_76: 4267970380871713580
+      Modern_Hoodlum_P3_77: -8493014681555537023
+      Modern_Hoodlum_P3_78: 190934466461354749
+      Modern_Hoodlum_P3_79: -5788124222855826392
+      Modern_Hoodlum_P3_8: -5381508172343482168
+      Modern_Hoodlum_P3_80: -7146492395483934373
+      Modern_Hoodlum_P3_81: -2122348784407600437
+      Modern_Hoodlum_P3_82: 1947107366518908840
+      Modern_Hoodlum_P3_83: 1297915412546604321
+      Modern_Hoodlum_P3_84: -6805032278395259082
+      Modern_Hoodlum_P3_85: 3382199049111695211
+      Modern_Hoodlum_P3_86: -7590496396892293477
+      Modern_Hoodlum_P3_87: -1290690702689469375
+      Modern_Hoodlum_P3_88: 1953149835268607672
+      Modern_Hoodlum_P3_89: 5125896616838683053
+      Modern_Hoodlum_P3_9: 7701072810161154704
+      Modern_Hoodlum_P3_90: -475320285280226333
+      Modern_Hoodlum_P3_91: -8631304861138130042
+      Modern_Hoodlum_P3_92: 258685068181689719
+      Modern_Hoodlum_P3_93: -2183559792863925912
+      Modern_Hoodlum_P3_94: 269969086384343222
+      Modern_Hoodlum_P3_95: 8191449369941713850
+      Modern_Hoodlum_P3_96: 3896135331224112563
+      Modern_Hoodlum_P3_97: -9012135281593915167
+      Modern_Hoodlum_P3_98: -3152897277716841748
+      Modern_Hoodlum_P3_99: 1494918520850044763
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

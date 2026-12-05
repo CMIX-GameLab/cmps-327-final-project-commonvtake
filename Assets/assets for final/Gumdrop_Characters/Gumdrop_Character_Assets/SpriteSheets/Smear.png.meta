@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: b7244ee313ba5994a9e95944aec001a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4284655256880257284
+    second: Smear_0
+  - first:
+      213: 6284472376401102254
+    second: Smear_1
+  - first:
+      213: -3807370042343780439
+    second: Smear_2
+  - first:
+      213: -4385756968871502261
+    second: Smear_3
+  - first:
+      213: 1880676340735757994
+    second: Smear_4
+  - first:
+      213: 8493900620104157837
+    second: Smear_5
+  - first:
+      213: 8764594566152895720
+    second: Smear_6
+  - first:
+      213: 4426307448677503178
+    second: Smear_7
+  - first:
+      213: -5112419061158670139
+    second: Smear_8
+  - first:
+      213: 3194109871795918272
+    second: Smear_9
+  - first:
+      213: -5676922078855801984
+    second: Smear_10
+  - first:
+      213: 2517160055526377185
+    second: Smear_11
+  - first:
+      213: 8563934942784780345
+    second: Smear_12
+  - first:
+      213: -1704485432026748068
+    second: Smear_13
+  - first:
+      213: -6634935537825475317
+    second: Smear_14
+  - first:
+      213: 5770394859335348276
+    second: Smear_15
+  - first:
+      213: -6344060613914177722
+    second: Smear_16
+  - first:
+      213: -4844893486526861792
+    second: Smear_17
+  - first:
+      213: 764415180791769729
+    second: Smear_18
+  - first:
+      213: -4296156727533104956
+    second: Smear_19
+  - first:
+      213: -2548367390442496349
+    second: Smear_20
+  - first:
+      213: 8921207736793065828
+    second: Smear_21
+  - first:
+      213: 4401039721173210415
+    second: Smear_22
+  - first:
+      213: -2544284077512643210
+    second: Smear_23
+  - first:
+      213: 2950411628215454343
+    second: Smear_24
+  - first:
+      213: -1975377313946986085
+    second: Smear_25
+  - first:
+      213: -7108453534609174666
+    second: Smear_26
+  - first:
+      213: -7641573174595717551
+    second: Smear_27
+  - first:
+      213: -405339964594453624
+    second: Smear_28
+  - first:
+      213: 7589236686121903531
+    second: Smear_29
+  - first:
+      213: -1922702586230025482
+    second: Smear_30
+  - first:
+      213: 4191854695732844150
+    second: Smear_31
+  - first:
+      213: -4966631706725039688
+    second: Smear_32
+  - first:
+      213: -3629163353197843754
+    second: Smear_33
+  - first:
+      213: -6446562325647111217
+    second: Smear_34
+  - first:
+      213: -5567516172171999349
+    second: Smear_35
+  - first:
+      213: 1268667772036803923
+    second: Smear_36
+  - first:
+      213: 7072471406277098205
+    second: Smear_37
+  - first:
+      213: 4358132519239333247
+    second: Smear_38
+  - first:
+      213: 8925412102996658062
+    second: Smear_39
+  - first:
+      213: 183875602865144280
+    second: Smear_40
+  - first:
+      213: -121157655920655743
+    second: Smear_41
+  - first:
+      213: 2470403351509411489
+    second: Smear_42
+  - first:
+      213: -3489195484892246849
+    second: Smear_43
+  - first:
+      213: 8166168223267305722
+    second: Smear_44
+  - first:
+      213: 2007710275608464794
+    second: Smear_45
+  - first:
+      213: 7281494654967297115
+    second: Smear_46
+  - first:
+      213: -6911014178771494418
+    second: Smear_47
+  - first:
+      213: -8434365920328020062
+    second: Smear_48
+  - first:
+      213: -1056930023008625412
+    second: Smear_49
+  - first:
+      213: -7169302428935305737
+    second: Smear_50
+  - first:
+      213: -5655827554190198637
+    second: Smear_51
+  - first:
+      213: 2683997007263129038
+    second: Smear_52
+  - first:
+      213: -6805153799460316574
+    second: Smear_53
+  - first:
+      213: -2945547797011229209
+    second: Smear_54
+  - first:
+      213: 4513981579705846284
+    second: Smear_55
+  - first:
+      213: -212117898578155351
+    second: Smear_56
+  - first:
+      213: -6149184399662240130
+    second: Smear_57
+  - first:
+      213: -7567059618920609764
+    second: Smear_58
+  - first:
+      213: -9063697661578956501
+    second: Smear_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Smear_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2238
+        width: 513
+        height: 834
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4099b5b4147267b30800000000000000
+      internalID: 4284655256880257284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2242
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5842c645ee63750800000000000000
+      internalID: 6284472376401102254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 2242
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af82a96e11892bc0800000000000000
+      internalID: -3807370042343780439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_3
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 2197
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e58370649a223c0800000000000000
+      internalID: -4385756968871502261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_4
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2179
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae490bea21891a10800000000000000
+      internalID: 1880676340735757994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_5
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2179
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a47c28c9560e570800000000000000
+      internalID: 8493900620104157837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2110
+        width: 170
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecbcd3325812a970800000000000000
+      internalID: 8764594566152895720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2046
+        width: 158
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac096194c276d6d30800000000000000
+      internalID: 4426307448677503178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_8
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2110
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c093bc53f90d09b0800000000000000
+      internalID: -5112419061158670139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2110
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5d6f95102c35c20800000000000000
+      internalID: 3194109871795918272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_10
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2046
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0835a3862758731b0800000000000000
+      internalID: -5676922078855801984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 2046
+        width: 67
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6c378ebbfbee220800000000000000
+      internalID: 2517160055526377185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1982
+        width: 155
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938fd30f47539d670800000000000000
+      internalID: 8563934942784780345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1982
+        width: 67
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ba733c7837858e0800000000000000
+      internalID: -1704485432026748068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_14
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1982
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b051c402849fbe3a0800000000000000
+      internalID: -6634935537825475317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_15
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1925
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4307c6c3d8f841050800000000000000
+      internalID: 5770394859335348276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_16
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1956
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f4912eb7e55f7a0800000000000000
+      internalID: -6344060613914177722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1918
+        width: 191
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e66f81b0b73ccb0800000000000000
+      internalID: -4844893486526861792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1887
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a62009e8fbb9a00800000000000000
+      internalID: 764415180791769729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_19
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1878
+        width: 59
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c01cf3e73cf064c0800000000000000
+      internalID: -4296156727533104956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_20
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1854
+        width: 131
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae5c773c5162acd0800000000000000
+      internalID: -2548367390442496349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1790
+        width: 169
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46964078b2f7ecb70800000000000000
+      internalID: 8921207736793065828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_22
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1797
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25d9e60f42a31d30800000000000000
+      internalID: 4401039721173210415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_23
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1828
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d2d289c13e0bcd0800000000000000
+      internalID: -2544284077512643210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1726
+        width: 128
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ac6f07eb7f1f820800000000000000
+      internalID: 2950411628215454343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_25
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1728
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9913d88ccc0694e0800000000000000
+      internalID: -1975377313946986085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_26
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1726
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f00472c23b95d90800000000000000
+      internalID: -7108453534609174666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_27
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1755
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156711b3fada3f590800000000000000
+      internalID: -7641573174595717551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1728
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88304152371ff5af0800000000000000
+      internalID: -405339964594453624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_29
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1728
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5a8a87e82625960800000000000000
+      internalID: 7589236686121903531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_30
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1728
+        width: 62
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2d80b4f203155e0800000000000000
+      internalID: -1922702586230025482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_31
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1726
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6769539e2a57c2a30800000000000000
+      internalID: 4191854695732844150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1686
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1467ee6caf21bb0800000000000000
+      internalID: -4966631706725039688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1664
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dae6cc882f92adc0800000000000000
+      internalID: -3629163353197843754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1664
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb436d58b53986a0800000000000000
+      internalID: -6446562325647111217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_35
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1662
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8702741a853cb2b0800000000000000
+      internalID: -5567516172171999349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_36
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1691
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d6d32fd963b9110800000000000000
+      internalID: 1268667772036803923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_37
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1664
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddaf04fb547762260800000000000000
+      internalID: 7072471406277098205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_38
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1664
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75b6559f623b7c30800000000000000
+      internalID: 4358132519239333247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1635
+        width: 106
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e878611d40f6ddb70800000000000000
+      internalID: 8925412102996658062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_40
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1627
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d143a7f2e14d8200800000000000000
+      internalID: 183875602865144280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_41
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1600
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c70df0cf815ef0800000000000000
+      internalID: -121157655920655743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_42
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1607
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a627aa62c2a84220800000000000000
+      internalID: 2470403351509411489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_43
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1632
+        width: 60
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcc91b6133e39fc0800000000000000
+      internalID: -3489195484892246849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_44
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1664
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af83eeb9bbe045170800000000000000
+      internalID: 8166168223267305722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_45
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1598
+        width: 78
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d4b8dbbd1dcdb10800000000000000
+      internalID: 2007710275608464794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1342
+        width: 193
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b543b374fc01d0560800000000000000
+      internalID: 7281494654967297115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1534
+        width: 94
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee913a478352710a0800000000000000
+      internalID: -6911014178771494418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_48
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1536
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af0035f1ec13fa80800000000000000
+      internalID: -8434365920328020062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_49
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1598
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc10227eb70551f0800000000000000
+      internalID: -1056930023008625412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_50
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1600
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f547fbec65818c90800000000000000
+      internalID: -7169302428935305737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_51
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1536
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39870a92ec67281b0800000000000000
+      internalID: -5655827554190198637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_52
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1563
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd5124ce097f3520800000000000000
+      internalID: 2683997007263129038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_53
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1536
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a9445bcac3f81a0800000000000000
+      internalID: -6805153799460316574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_54
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1536
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5163282ef4f17d0800000000000000
+      internalID: -2945547797011229209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_55
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1536
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a0605a452e4ae30800000000000000
+      internalID: 4513981579705846284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1214
+        width: 108
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a82fb425e76e0df0800000000000000
+      internalID: -212117898578155351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_57
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1177
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e22c74e55b9aaa0800000000000000
+      internalID: -6149184399662240130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1115
+        width: 116
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18c80c5e576cf690800000000000000
+      internalID: -7567059618920609764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smear_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 513
+        height: 1027
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b213c029ff6473280800000000000000
+      internalID: -9063697661578956501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Smear_0: 4284655256880257284
+      Smear_1: 6284472376401102254
+      Smear_10: -5676922078855801984
+      Smear_11: 2517160055526377185
+      Smear_12: 8563934942784780345
+      Smear_13: -1704485432026748068
+      Smear_14: -6634935537825475317
+      Smear_15: 5770394859335348276
+      Smear_16: -6344060613914177722
+      Smear_17: -4844893486526861792
+      Smear_18: 764415180791769729
+      Smear_19: -4296156727533104956
+      Smear_2: -3807370042343780439
+      Smear_20: -2548367390442496349
+      Smear_21: 8921207736793065828
+      Smear_22: 4401039721173210415
+      Smear_23: -2544284077512643210
+      Smear_24: 2950411628215454343
+      Smear_25: -1975377313946986085
+      Smear_26: -7108453534609174666
+      Smear_27: -7641573174595717551
+      Smear_28: -405339964594453624
+      Smear_29: 7589236686121903531
+      Smear_3: -4385756968871502261
+      Smear_30: -1922702586230025482
+      Smear_31: 4191854695732844150
+      Smear_32: -4966631706725039688
+      Smear_33: -3629163353197843754
+      Smear_34: -6446562325647111217
+      Smear_35: -5567516172171999349
+      Smear_36: 1268667772036803923
+      Smear_37: 7072471406277098205
+      Smear_38: 4358132519239333247
+      Smear_39: 8925412102996658062
+      Smear_4: 1880676340735757994
+      Smear_40: 183875602865144280
+      Smear_41: -121157655920655743
+      Smear_42: 2470403351509411489
+      Smear_43: -3489195484892246849
+      Smear_44: 8166168223267305722
+      Smear_45: 2007710275608464794
+      Smear_46: 7281494654967297115
+      Smear_47: -6911014178771494418
+      Smear_48: -8434365920328020062
+      Smear_49: -1056930023008625412
+      Smear_5: 8493900620104157837
+      Smear_50: -7169302428935305737
+      Smear_51: -5655827554190198637
+      Smear_52: 2683997007263129038
+      Smear_53: -6805153799460316574
+      Smear_54: -2945547797011229209
+      Smear_55: 4513981579705846284
+      Smear_56: -212117898578155351
+      Smear_57: -6149184399662240130
+      Smear_58: -7567059618920609764
+      Smear_59: -9063697661578956501
+      Smear_6: 8764594566152895720
+      Smear_7: 4426307448677503178
+      Smear_8: -5112419061158670139
+      Smear_9: 3194109871795918272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
