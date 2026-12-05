@@ -3,17 +3,14 @@ guid: a18a23ab62cc1d54793e672c3134c3da
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6331980819534964110
-    second: Lancer_Right_Attack_0
+      213: 998969928142237802
+    second: Lancer_Right_Attack_rl_atk_0
   - first:
-      213: 7232042838751349278
-    second: Lancer_Right_Attack_1
+      213: 862418296234447793
+    second: Lancer_Right_Attack_rl_atk_1
   - first:
-      213: -4157329051755591257
-    second: Lancer_Right_Attack_2
-  - first:
-      213: -4391963831756658790
-    second: Lancer_Right_Attack_3
+      213: 1050252543516334262
+    second: Lancer_Right_Attack_rl_atk_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,10 +40,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -57,10 +54,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -81,10 +78,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -94,10 +91,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,91 +106,69 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Lancer_Right_Attack_0
+      name: Lancer_Right_Attack_rl_atk_0
       rect:
         serializedVersion: 2
-        x: 143
-        y: 121
-        width: 165
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e85e7f0d107bfd750800000000000000
-      internalID: 6331980819534964110
+      spriteID: 3591aa3379cbe5f076a284e6839767ce
+      internalID: 998969928142237802
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Right_Attack_1
+      name: Lancer_Right_Attack_rl_atk_1
       rect:
         serializedVersion: 2
-        x: 463
-        y: 121
-        width: 157
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e1a8e2415a06d5460800000000000000
-      internalID: 7232042838751349278
+      spriteID: 57a7852b44bf2b13e926fb1c8fc143b8
+      internalID: 862418296234447793
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Right_Attack_2
+      name: Lancer_Right_Attack_rl_atk_2
       rect:
         serializedVersion: 2
-        x: 611
-        y: 141
-        width: 17
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7a942bff0433e46c0800000000000000
-      internalID: -4157329051755591257
+      spriteID: 6f3ae5d51da69cd8eefc441333e3977e
+      internalID: 1050252543516334262
       vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Lancer_Right_Attack_3
-      rect:
-        serializedVersion: 2
-        x: 760
-        y: 121
-        width: 152
-        height: 77
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a97e7c52a2c9c03c0800000000000000
-      internalID: -4391963831756658790
-      vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -210,10 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Lancer_Right_Attack_0: 6331980819534964110
-      Lancer_Right_Attack_1: 7232042838751349278
-      Lancer_Right_Attack_2: -4157329051755591257
-      Lancer_Right_Attack_3: -4391963831756658790
+      Lancer_Right_Attack_rl_atk_0: 998969928142237802
+      Lancer_Right_Attack_rl_atk_1: 862418296234447793
+      Lancer_Right_Attack_rl_atk_2: 1050252543516334262
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

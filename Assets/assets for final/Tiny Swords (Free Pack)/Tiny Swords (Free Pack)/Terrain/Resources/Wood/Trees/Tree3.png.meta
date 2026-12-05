@@ -3,29 +3,29 @@ guid: 935d81aec9ac5c64f84fd7e2c434bc2e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5490517706564299302
-    second: Tree3_0
+      213: 93190336049813034
+    second: Tree3_tree3_0
   - first:
-      213: 6298380449833275366
-    second: Tree3_1
+      213: 526433750820693753
+    second: Tree3_tree3_1
   - first:
-      213: 2824195752816409085
-    second: Tree3_2
+      213: 1009177583415659971
+    second: Tree3_tree3_2
   - first:
-      213: 1194283620096228996
-    second: Tree3_3
+      213: 1064806560170418179
+    second: Tree3_tree3_3
   - first:
-      213: 1588640195615601357
-    second: Tree3_4
+      213: 671530969981337112
+    second: Tree3_tree3_4
   - first:
-      213: 5002216177705252053
-    second: Tree3_5
+      213: 1009730876320102329
+    second: Tree3_tree3_5
   - first:
-      213: -5242237701343363396
-    second: Tree3_6
+      213: 276962552655955886
+    second: Tree3_tree3_6
   - first:
-      213: -1336393745153393164
-    second: Tree3_7
+      213: 978434671858859676
+    second: Tree3_tree3_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,10 +55,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,10 +69,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,10 +106,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -121,179 +121,179 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Tree3_0
+      name: Tree3_tree3_0
       rect:
         serializedVersion: 2
-        x: 50
-        y: 21
-        width: 92
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 62ae1cc93cc323c40800000000000000
-      internalID: 5490517706564299302
+      spriteID: 5f2a5530a82f3ead4add54fa3aa9197d
+      internalID: 93190336049813034
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_1
+      name: Tree3_tree3_1
       rect:
         serializedVersion: 2
-        x: 243
-        y: 21
-        width: 91
-        height: 149
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6efc39c16a7586750800000000000000
-      internalID: 6298380449833275366
+      spriteID: 0891aa2b293445ea0bb68bb93ca38764
+      internalID: 526433750820693753
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_2
+      name: Tree3_tree3_2
       rect:
         serializedVersion: 2
-        x: 435
-        y: 21
-        width: 91
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: df9f9cee21f813720800000000000000
-      internalID: 2824195752816409085
+      spriteID: 8b237b95e5a7c5060db5234fff2c26ac
+      internalID: 1009177583415659971
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_3
+      name: Tree3_tree3_3
       rect:
         serializedVersion: 2
-        x: 627
-        y: 21
-        width: 91
-        height: 147
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 48e37e8ff92f29010800000000000000
-      internalID: 1194283620096228996
+      spriteID: bb06f2f14144807da16ea368586a93e3
+      internalID: 1064806560170418179
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_4
+      name: Tree3_tree3_4
       rect:
         serializedVersion: 2
-        x: 818
-        y: 21
-        width: 93
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dc2339747dbfb0610800000000000000
-      internalID: 1588640195615601357
+      spriteID: d543b89ed5d31cf7c4a778f833de767e
+      internalID: 671530969981337112
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_5
+      name: Tree3_tree3_5
       rect:
         serializedVersion: 2
-        x: 1010
-        y: 21
-        width: 92
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5d475d95c117b6540800000000000000
-      internalID: 5002216177705252053
+      spriteID: 9e8bf4e556d2514d68b73906282dcc1f
+      internalID: 1009730876320102329
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_6
+      name: Tree3_tree3_6
       rect:
         serializedVersion: 2
-        x: 1201
-        y: 21
-        width: 92
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cbeb44fc594df37b0800000000000000
-      internalID: -5242237701343363396
+      spriteID: 157ea100092b7aef6664b78b6ff8c4ef
+      internalID: 276962552655955886
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tree3_7
+      name: Tree3_tree3_7
       rect:
         serializedVersion: 2
-        x: 1392
-        y: 21
-        width: 94
-        height: 148
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4fdf31428fc247de0800000000000000
-      internalID: -1336393745153393164
+      spriteID: 6bcbc09a82485b3f6391c9bb975a12ce
+      internalID: 978434671858859676
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -310,14 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Tree3_0: 5490517706564299302
-      Tree3_1: 6298380449833275366
-      Tree3_2: 2824195752816409085
-      Tree3_3: 1194283620096228996
-      Tree3_4: 1588640195615601357
-      Tree3_5: 5002216177705252053
-      Tree3_6: -5242237701343363396
-      Tree3_7: -1336393745153393164
+      Tree3_tree3_0: 93190336049813034
+      Tree3_tree3_1: 526433750820693753
+      Tree3_tree3_2: 1009177583415659971
+      Tree3_tree3_3: 1064806560170418179
+      Tree3_tree3_4: 671530969981337112
+      Tree3_tree3_5: 1009730876320102329
+      Tree3_tree3_6: 276962552655955886
+      Tree3_tree3_7: 978434671858859676
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

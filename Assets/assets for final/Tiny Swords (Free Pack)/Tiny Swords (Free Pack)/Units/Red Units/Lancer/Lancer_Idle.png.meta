@@ -3,47 +3,41 @@ guid: 857d7d9349e5500429f9fffd1e5ff0a4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -594197781322936934
-    second: Lancer_Idle_0
+      213: 221492253294131278
+    second: Lancer_Idle_rl_idle_0
   - first:
-      213: 455444515322244926
-    second: Lancer_Idle_1
+      213: 305648775740377422
+    second: Lancer_Idle_rl_idle_1
   - first:
-      213: 517828865657036009
-    second: Lancer_Idle_2
+      213: 931015953687450046
+    second: Lancer_Idle_rl_idle_2
   - first:
-      213: -3032027852008287605
-    second: Lancer_Idle_3
+      213: 292886553678470936
+    second: Lancer_Idle_rl_idle_3
   - first:
-      213: -5574184733968180747
-    second: Lancer_Idle_4
+      213: 128888425372830193
+    second: Lancer_Idle_rl_idle_4
   - first:
-      213: -1753309511941541117
-    second: Lancer_Idle_5
+      213: 337777542751912782
+    second: Lancer_Idle_rl_idle_5
   - first:
-      213: 4863313082578348910
-    second: Lancer_Idle_6
+      213: 245583028765797116
+    second: Lancer_Idle_rl_idle_6
   - first:
-      213: -5592250592134132327
-    second: Lancer_Idle_7
+      213: 948185045651250270
+    second: Lancer_Idle_rl_idle_7
   - first:
-      213: 2319514263577396720
-    second: Lancer_Idle_8
+      213: 792410418530361997
+    second: Lancer_Idle_rl_idle_8
   - first:
-      213: -4102534018874827341
-    second: Lancer_Idle_9
+      213: 1041849343206428021
+    second: Lancer_Idle_rl_idle_9
   - first:
-      213: 9164178780147294991
-    second: Lancer_Idle_10
+      213: 857135018039674804
+    second: Lancer_Idle_rl_idle_10
   - first:
-      213: 8611835898225032345
-    second: Lancer_Idle_11
-  - first:
-      213: -7768453889059909605
-    second: Lancer_Idle_12
-  - first:
-      213: 5416337837642302037
-    second: Lancer_Idle_13
+      213: 291989406939737480
+    second: Lancer_Idle_rl_idle_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -73,10 +67,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -87,10 +81,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -111,10 +105,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,10 +118,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -139,311 +133,267 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Lancer_Idle_0
+      name: Lancer_Idle_rl_idle_0
       rect:
         serializedVersion: 2
-        x: 114
-        y: 121
-        width: 71
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a9dcbed144cf0c7f0800000000000000
-      internalID: -594197781322936934
+      spriteID: 9c5f353fcc645aff91bef5ec90e65184
+      internalID: 221492253294131278
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_1
+      name: Lancer_Idle_rl_idle_1
       rect:
         serializedVersion: 2
-        x: 433
-        y: 122
-        width: 29
-        height: 151
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3faea6af50125600800000000000000
-      internalID: 455444515322244926
+      spriteID: 94a7e463c265ab1598f344f0a2e91958
+      internalID: 305648775740377422
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_2
+      name: Lancer_Idle_rl_idle_2
       rect:
         serializedVersion: 2
-        x: 457
-        y: 121
-        width: 48
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9ec5ee71c92bf2700800000000000000
-      internalID: 517828865657036009
+      spriteID: 34b19159ba67e6e6c378710fd9520cde
+      internalID: 931015953687450046
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_3
+      name: Lancer_Idle_rl_idle_3
       rect:
         serializedVersion: 2
-        x: 754
-        y: 122
-        width: 28
-        height: 151
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b8294f3abb21ce5d0800000000000000
-      internalID: -3032027852008287605
+      spriteID: a56ea4d11690d5a24eb2813c63243d78
+      internalID: 292886553678470936
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_4
+      name: Lancer_Idle_rl_idle_4
       rect:
         serializedVersion: 2
-        x: 778
-        y: 121
-        width: 47
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5f9db6b848484a2b0800000000000000
-      internalID: -5574184733968180747
+      spriteID: 7030d61bd83204c96186f759ebfef271
+      internalID: 128888425372830193
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_5
+      name: Lancer_Idle_rl_idle_5
       rect:
         serializedVersion: 2
-        x: 1074
-        y: 121
-        width: 70
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1600
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 303396fc94efaa7e0800000000000000
-      internalID: -1753309511941541117
+      spriteID: cfcaf122c11a0dcdfc91034f0457531c
+      internalID: 337777542751912782
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_6
+      name: Lancer_Idle_rl_idle_6
       rect:
         serializedVersion: 2
-        x: 1395
-        y: 121
-        width: 68
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e6ba79e4b75fd7340800000000000000
-      internalID: 4863313082578348910
+      spriteID: 46b4546039ae24d1335e7af0adfb9cab
+      internalID: 245583028765797116
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_7
+      name: Lancer_Idle_rl_idle_7
       rect:
         serializedVersion: 2
-        x: 1716
-        y: 121
-        width: 67
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2240
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 99d80e827b55462b0800000000000000
-      internalID: -5592250592134132327
+      spriteID: e20878b1cc539badd3a6106b5c66ec34
+      internalID: 948185045651250270
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_8
+      name: Lancer_Idle_rl_idle_8
       rect:
         serializedVersion: 2
-        x: 2038
-        y: 121
-        width: 64
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2560
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0f58bf3fee1903020800000000000000
-      internalID: 2319514263577396720
+      spriteID: b8e113f64c93c64f137166edf8a010ca
+      internalID: 792410418530361997
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_9
+      name: Lancer_Idle_rl_idle_9
       rect:
         serializedVersion: 2
-        x: 2358
-        y: 121
-        width: 63
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2880
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3bd9206cb0fd017c0800000000000000
-      internalID: -4102534018874827341
+      spriteID: a87151fcad745c71bea712f6c92015c7
+      internalID: 1041849343206428021
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_10
+      name: Lancer_Idle_rl_idle_10
       rect:
         serializedVersion: 2
-        x: 2677
-        y: 121
-        width: 64
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3200
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f032ad0fb04bd2f70800000000000000
-      internalID: 9164178780147294991
+      spriteID: e60f47a0d644cb56fb7fee8950c95439
+      internalID: 857135018039674804
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Lancer_Idle_11
+      name: Lancer_Idle_rl_idle_11
       rect:
         serializedVersion: 2
-        x: 2996
-        y: 121
-        width: 66
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3520
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.378}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 99cf8a93f13638770800000000000000
-      internalID: 8611835898225032345
+      spriteID: 01c1f1a1cdb30b079abf2e9533f7c217
+      internalID: 291989406939737480
       vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Lancer_Idle_12
-      rect:
-        serializedVersion: 2
-        x: 3315
-        y: 121
-        width: 68
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b101590d858e03490800000000000000
-      internalID: -7768453889059909605
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Lancer_Idle_13
-      rect:
-        serializedVersion: 2
-        x: 3634
-        y: 121
-        width: 70
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5524d2cf092ba2b40800000000000000
-      internalID: 5416337837642302037
-      vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -460,20 +410,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Lancer_Idle_0: -594197781322936934
-      Lancer_Idle_1: 455444515322244926
-      Lancer_Idle_10: 9164178780147294991
-      Lancer_Idle_11: 8611835898225032345
-      Lancer_Idle_12: -7768453889059909605
-      Lancer_Idle_13: 5416337837642302037
-      Lancer_Idle_2: 517828865657036009
-      Lancer_Idle_3: -3032027852008287605
-      Lancer_Idle_4: -5574184733968180747
-      Lancer_Idle_5: -1753309511941541117
-      Lancer_Idle_6: 4863313082578348910
-      Lancer_Idle_7: -5592250592134132327
-      Lancer_Idle_8: 2319514263577396720
-      Lancer_Idle_9: -4102534018874827341
+      Lancer_Idle_rl_idle_0: 221492253294131278
+      Lancer_Idle_rl_idle_1: 305648775740377422
+      Lancer_Idle_rl_idle_2: 931015953687450046
+      Lancer_Idle_rl_idle_3: 292886553678470936
+      Lancer_Idle_rl_idle_4: 128888425372830193
+      Lancer_Idle_rl_idle_5: 337777542751912782
+      Lancer_Idle_rl_idle_6: 245583028765797116
+      Lancer_Idle_rl_idle_7: 948185045651250270
+      Lancer_Idle_rl_idle_8: 792410418530361997
+      Lancer_Idle_rl_idle_9: 1041849343206428021
+      Lancer_Idle_rl_idle_10: 857135018039674804
+      Lancer_Idle_rl_idle_11: 291989406939737480
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

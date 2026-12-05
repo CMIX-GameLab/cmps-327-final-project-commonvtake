@@ -17,6 +17,11 @@ public class BattleManager : MonoBehaviour
     [Tooltip("Each encounter is a parent object whose child BattleUnits are the enemies. Fought top to bottom.")]
     public List<GameObject> encounters = new List<GameObject>();
 
+    [Header("Overworld link")]
+    [Tooltip("Scene to return to after a battle started from the field.")]
+    public string overworldSceneName = "Overworld";
+    public ScreenFader fader;
+
     [Header("Shared inventory")]
     public List<BattleItem> items = new List<BattleItem>();
 
@@ -63,6 +68,7 @@ public class BattleManager : MonoBehaviour
         if (ui == null) ui = FindFirstObjectByType<BattleUI>();
 
         foreach (BattleItem item in items) startingItemCounts.Add(item.count);
+        if (fader == null) fader = FindFirstObjectByType<ScreenFader>();
 
         Camera cam = Camera.main;
         if (cam != null)
@@ -80,8 +86,17 @@ public class BattleManager : MonoBehaviour
 
     // ================= Game flow =================
 
+    // True when the player walked into an enemy on the field (otherwise the Battle scene was played directly).
+    bool FromOverworld => GameSession.pendingEncounter >= 0;
+
     IEnumerator RunGame()
     {
+        if (FromOverworld)
+        {
+            yield return RunFieldEncounter(Mathf.Clamp(GameSession.pendingEncounter, 0, encounters.Count - 1));
+            yield break;
+        }
+
         totalTurns = 0;
         for (int i = 0; i < items.Count && i < startingItemCounts.Count; i++) items[i].count = startingItemCounts[i];
         foreach (BattleUnit hero in party) if (hero != null) { hero.team = Team.Party; hero.ResetForBattle(true); }
@@ -98,6 +113,7 @@ public class BattleManager : MonoBehaviour
 
             if (!won)
             {
+                GameAudio.Play(a => a.defeat);
                 ui.ShowMessage("The party has fallen...");
                 yield return ShowResultAndWait("Defeat", $"The party fell in battle {e + 1} of {encounters.Count}.", "Try Again");
                 StartCoroutine(RunGame());
@@ -105,6 +121,7 @@ public class BattleManager : MonoBehaviour
             }
 
             foreach (BattleUnit hero in party) if (hero != null && hero.IsAlive) hero.TryTrigger(hero.victoryTrigger);
+            GameAudio.Play(a => a.victory);
             ui.ShowMessage("Victory!");
 
             if (e < encounters.Count - 1)
@@ -118,6 +135,84 @@ public class BattleManager : MonoBehaviour
 
         yield return ShowResultAndWait("Prototype Cleared!", $"All {encounters.Count} battles won in {totalTurns} turns.", "Play Again");
         StartCoroutine(RunGame());
+    }
+
+    // One battle started from the overworld: restore party state, fight, save state, go back.
+    IEnumerator RunFieldEncounter(int index)
+    {
+        totalTurns = 0;
+        LoadPartyFromSession();
+        SetupEncounter(index);
+        ui.RefreshAll();
+        ui.ShowMessage(string.Join(", ", Enemies.Select(x => x.unitName)) + " attack!");
+        while (fader != null && fader.IsFading) yield return null;
+        yield return new WaitForSeconds(introDelay * 0.6f);
+
+        bool won = false;
+        yield return BattleLoop(result => won = result);
+
+        if (won)
+        {
+            foreach (BattleUnit hero in party) if (hero != null && hero.IsAlive) hero.TryTrigger(hero.victoryTrigger);
+            GameAudio.StopMusic();
+            GameAudio.Play(a => a.victory);
+            ui.ShowMessage("Victory!");
+            RecoverParty();
+            SavePartyToSession();
+            GameSession.defeatedEnemies.Add(GameSession.pendingEnemyId ?? ("encounter" + index));
+            GameSession.pendingEncounter = -1;
+            ui.RefreshAll();
+            int pct = Mathf.RoundToInt(recoverBetweenEncounters * 100f);
+            yield return ShowResultAndWait("Victory!", $"Won in {totalTurns} turns.\nThe party recovers {pct}% HP and MP.", "Continue");
+        }
+        else
+        {
+            GameAudio.StopMusic();
+            GameAudio.Play(a => a.defeat);
+            ui.ShowMessage("The party has fallen...");
+            yield return ShowResultAndWait("Defeat", "The party has fallen.\nThe adventure starts over.", "Try Again");
+            GameSession.ResetAll();
+        }
+
+        if (fader != null) fader.LoadScene(overworldSceneName);
+        else UnityEngine.SceneManagement.SceneManager.LoadScene(overworldSceneName);
+    }
+
+    void LoadPartyFromSession()
+    {
+        for (int i = 0; i < party.Count; i++)
+        {
+            BattleUnit hero = party[i];
+            if (hero == null) continue;
+            hero.team = Team.Party;
+            hero.ResetForBattle(true);
+            if (GameSession.heroHP != null && i < GameSession.heroHP.Length)
+            {
+                hero.currentHP = Mathf.Clamp(GameSession.heroHP[i], 0, hero.maxHP);
+                hero.currentMP = Mathf.Clamp(GameSession.heroMP[i], 0, hero.maxMP);
+                hero.RefreshKOVisual(true);
+            }
+        }
+        for (int i = 0; i < items.Count; i++)
+        {
+            items[i].count = GameSession.itemCounts != null && i < GameSession.itemCounts.Length
+                ? GameSession.itemCounts[i]
+                : (i < startingItemCounts.Count ? startingItemCounts[i] : items[i].count);
+        }
+    }
+
+    void SavePartyToSession()
+    {
+        GameSession.heroHP = new int[party.Count];
+        GameSession.heroMP = new int[party.Count];
+        for (int i = 0; i < party.Count; i++)
+        {
+            if (party[i] == null) continue;
+            GameSession.heroHP[i] = party[i].currentHP;
+            GameSession.heroMP[i] = party[i].currentMP;
+        }
+        GameSession.itemCounts = new int[items.Count];
+        for (int i = 0; i < items.Count; i++) GameSession.itemCounts[i] = items[i].count;
     }
 
     void SetupEncounter(int index)
@@ -351,6 +446,7 @@ public class BattleManager : MonoBehaviour
         float dir = targets.Count > 0 ? Mathf.Sign(targets[0].transform.position.x - actor.transform.position.x) : 0f;
 
         actor.TryTrigger(trigger);
+        if (magical && effect == SkillEffect.Damage && !flatAmount) GameAudio.Play(a => a.magicCast);
         if (physical) yield return actor.StepForward(dir);
         else yield return actor.SmallHop();
         yield return new WaitForSeconds(0.1f);
@@ -366,14 +462,20 @@ public class BattleManager : MonoBehaviour
                     t.ApplyDamage(dmg);
                     ui.SpawnPopup(t, dmg.ToString(), crit ? ui.critColor : ui.damageColor, crit);
                     StartCoroutine(t.HitReaction());
+                    GameAudio.Play(a => crit ? (a.criticalHit != null ? a.criticalHit : a.attackHit) : a.attackHit);
                     if (crit) StartCoroutine(ShakeCamera(cameraShakeOnCrit));
-                    if (!t.IsAlive) t.OnKnockedOut();
+                    if (!t.IsAlive)
+                    {
+                        t.OnKnockedOut();
+                        if (t.team == Team.Enemy) GameAudio.Play(a => a.enemyDefeated);
+                    }
                     break;
                 }
                 case SkillEffect.Heal:
                 {
                     int amount = flatAmount ? power : ScaledAmount(actor.magic, power);
                     int healed = t.ApplyHeal(amount);
+                    GameAudio.Play(a => a.heal);
                     ui.SpawnPopup(t, healed.ToString(), ui.healColor, false);
                     break;
                 }
@@ -386,6 +488,7 @@ public class BattleManager : MonoBehaviour
                 }
                 case SkillEffect.Revive:
                     t.Revive(power);
+                    GameAudio.Play(a => a.heal);
                     ui.SpawnPopup(t, "Revived", ui.healColor, false);
                     break;
             }

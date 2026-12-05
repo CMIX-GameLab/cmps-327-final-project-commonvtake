@@ -3,23 +3,23 @@ guid: b0694cab6f7a4db4f9eb581cb17f104a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6879290243380990860
-    second: Sheep_Idle_0
+      213: 798082203081110294
+    second: Sheep_Idle_sheep_0
   - first:
-      213: 6416055995298698269
-    second: Sheep_Idle_1
+      213: 366493829734526419
+    second: Sheep_Idle_sheep_1
   - first:
-      213: -1385137418063276101
-    second: Sheep_Idle_2
+      213: 189377606527397215
+    second: Sheep_Idle_sheep_2
   - first:
-      213: -6629803274111058658
-    second: Sheep_Idle_3
+      213: 587957173985047864
+    second: Sheep_Idle_sheep_3
   - first:
-      213: -8493763510348472219
-    second: Sheep_Idle_4
+      213: 966653248070088894
+    second: Sheep_Idle_sheep_4
   - first:
-      213: 6094259631630437551
-    second: Sheep_Idle_5
+      213: 1129389906534720374
+    second: Sheep_Idle_sheep_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,10 +49,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,10 +63,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,10 +87,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -100,10 +100,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,135 +115,135 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sheep_Idle_0
+      name: Sheep_Idle_sheep_0
       rect:
         serializedVersion: 2
-        x: 40
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 47c2770c8f9d780a0800000000000000
-      internalID: -6879290243380990860
+      spriteID: 2924dfe71f3c928b437a8756586d00ec
+      internalID: 798082203081110294
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Idle_1
+      name: Sheep_Idle_sheep_1
       rect:
         serializedVersion: 2
-        x: 168
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d145bca1fe86a0950800000000000000
-      internalID: 6416055995298698269
+      spriteID: fa90bf7f6773a1565898bf5fab362503
+      internalID: 366493829734526419
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Idle_2
+      name: Sheep_Idle_sheep_2
       rect:
         serializedVersion: 2
-        x: 296
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb79c376bd007cce0800000000000000
-      internalID: -1385137418063276101
+      spriteID: c2f195aceb574f1b9a11cc064ce1ec93
+      internalID: 189377606527397215
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Idle_3
+      name: Sheep_Idle_sheep_3
       rect:
         serializedVersion: 2
-        x: 424
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e1d73e36c053ef3a0800000000000000
-      internalID: -6629803274111058658
+      spriteID: 332d7c45736b33689c05941737c4d65d
+      internalID: 587957173985047864
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Idle_4
+      name: Sheep_Idle_sheep_4
       rect:
         serializedVersion: 2
-        x: 552
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5602187d617102a80800000000000000
-      internalID: -8493763510348472219
+      spriteID: 3ed53f992afd716b8115f11fea3e1305
+      internalID: 966653248070088894
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Idle_5
+      name: Sheep_Idle_sheep_5
       rect:
         serializedVersion: 2
-        x: 680
-        y: 43
-        width: 47
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: facc550a8d8239450800000000000000
-      internalID: 6094259631630437551
+      spriteID: cc2d7703e0e50cb028b45fe9fd7d6ee9
+      internalID: 1129389906534720374
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -260,12 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sheep_Idle_0: -6879290243380990860
-      Sheep_Idle_1: 6416055995298698269
-      Sheep_Idle_2: -1385137418063276101
-      Sheep_Idle_3: -6629803274111058658
-      Sheep_Idle_4: -8493763510348472219
-      Sheep_Idle_5: 6094259631630437551
+      Sheep_Idle_sheep_0: 798082203081110294
+      Sheep_Idle_sheep_1: 366493829734526419
+      Sheep_Idle_sheep_2: 189377606527397215
+      Sheep_Idle_sheep_3: 587957173985047864
+      Sheep_Idle_sheep_4: 966653248070088894
+      Sheep_Idle_sheep_5: 1129389906534720374
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

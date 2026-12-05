@@ -3,23 +3,23 @@ guid: 272420ece2cd2ca4a8000de984a76ff7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7257567913506708742
-    second: Archer_Idle_0
+      213: 665702170080463139
+    second: Archer_Idle_ra_idle_0
   - first:
-      213: -7989796299022447421
-    second: Archer_Idle_1
+      213: 718410865670171330
+    second: Archer_Idle_ra_idle_1
   - first:
-      213: 7725435616784934678
-    second: Archer_Idle_2
+      213: 68315120756695725
+    second: Archer_Idle_ra_idle_2
   - first:
-      213: -1293103732667120055
-    second: Archer_Idle_3
+      213: 559333429328347719
+    second: Archer_Idle_ra_idle_3
   - first:
-      213: 427913027731640163
-    second: Archer_Idle_4
+      213: 451187663579079969
+    second: Archer_Idle_ra_idle_4
   - first:
-      213: -9045297040117572726
-    second: Archer_Idle_5
+      213: 508292665757349948
+    second: Archer_Idle_ra_idle_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,10 +49,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,10 +63,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,10 +87,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -100,10 +100,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,135 +115,135 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Archer_Idle_0
+      name: Archer_Idle_ra_idle_0
       rect:
         serializedVersion: 2
-        x: 57
-        y: 55
-        width: 72
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60d17d9a09f08b460800000000000000
-      internalID: 7257567913506708742
+      spriteID: d2c15892cf54382bbf26e9cf8912c7c3
+      internalID: 665702170080463139
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer_Idle_1
+      name: Archer_Idle_ra_idle_1
       rect:
         serializedVersion: 2
-        x: 248
-        y: 55
-        width: 73
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3cc4909099a8e1190800000000000000
-      internalID: -7989796299022447421
+      spriteID: 944adaa9456d1dffb3a8b8d24ad8b3f4
+      internalID: 718410865670171330
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer_Idle_2
+      name: Archer_Idle_ra_idle_2
       rect:
         serializedVersion: 2
-        x: 439
-        y: 55
-        width: 74
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 617ed9923c2463b60800000000000000
-      internalID: 7725435616784934678
+      spriteID: ed34da3a859e0d38df73861125fc4256
+      internalID: 68315120756695725
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer_Idle_3
+      name: Archer_Idle_ra_idle_3
       rect:
         serializedVersion: 2
-        x: 632
-        y: 55
-        width: 73
-        height: 91
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 94605ac9109fd0ee0800000000000000
-      internalID: -1293103732667120055
+      spriteID: 845387139d9427d03c85f34d84e0ba0b
+      internalID: 559333429328347719
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer_Idle_4
+      name: Archer_Idle_ra_idle_4
       rect:
         serializedVersion: 2
-        x: 825
-        y: 55
-        width: 72
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 36fc4bca1a040f500800000000000000
-      internalID: 427913027731640163
+      spriteID: 084dd11fa00189014ea26fbcc73be92e
+      internalID: 451187663579079969
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer_Idle_5
+      name: Archer_Idle_ra_idle_5
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 55
-        width: 72
-        height: 88
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a8b56eb1446a87280800000000000000
-      internalID: -9045297040117572726
+      spriteID: 587a3b6dd434337cf66dad06a510f7a6
+      internalID: 508292665757349948
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -260,12 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Archer_Idle_0: 7257567913506708742
-      Archer_Idle_1: -7989796299022447421
-      Archer_Idle_2: 7725435616784934678
-      Archer_Idle_3: -1293103732667120055
-      Archer_Idle_4: 427913027731640163
-      Archer_Idle_5: -9045297040117572726
+      Archer_Idle_ra_idle_0: 665702170080463139
+      Archer_Idle_ra_idle_1: 718410865670171330
+      Archer_Idle_ra_idle_2: 68315120756695725
+      Archer_Idle_ra_idle_3: 559333429328347719
+      Archer_Idle_ra_idle_4: 451187663579079969
+      Archer_Idle_ra_idle_5: 508292665757349948
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

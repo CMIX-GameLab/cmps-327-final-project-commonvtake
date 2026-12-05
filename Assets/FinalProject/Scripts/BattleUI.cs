@@ -27,6 +27,8 @@ public class BattleUI : MonoBehaviour
     [Tooltip("Pointing-hand cursor sprite (points RIGHT). Used for menus and targeting.")]
     public Sprite cursorSprite;
     public Vector2 cursorSpriteSize = new Vector2(56f, 40f);
+    [Tooltip("Rotation (degrees) applied to the cursor sprite so it points right. -90 turns an upward-pointing hand to the right.")]
+    public float cursorSpriteRotation = 0f;
     [Tooltip("Adds a dark drop shadow to every Text at runtime (FF-style).")]
     public bool addTextShadows = true;
     [Tooltip("Show enemy HP in the target list (handy while tuning; classic FF hides it).")]
@@ -132,7 +134,7 @@ public class BattleUI : MonoBehaviour
             img.color = Color.white;
             img.preserveAspect = true;
         }
-        cursor.localRotation = Quaternion.identity; // placeholder diamond is rotated 45 degrees
+        cursor.localRotation = Quaternion.Euler(0f, 0f, cursorSpriteRotation);
         cursor.sizeDelta = cursorSpriteSize;
     }
 

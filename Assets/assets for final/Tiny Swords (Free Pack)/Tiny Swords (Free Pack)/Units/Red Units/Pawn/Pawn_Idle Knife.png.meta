@@ -3,29 +3,29 @@ guid: e40a4ae1915876f47af1e678649691fe
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8426932590203072280
-    second: Pawn_Idle Knife_0
+      213: 55207034624142284
+    second: Pawn_Idle_Knife_rp_idle_0
   - first:
-      213: -7229173609508137377
-    second: Pawn_Idle Knife_1
+      213: 529306445842759338
+    second: Pawn_Idle_Knife_rp_idle_1
   - first:
-      213: -7005977519903919691
-    second: Pawn_Idle Knife_2
+      213: 526206643601792690
+    second: Pawn_Idle_Knife_rp_idle_2
   - first:
-      213: -6993651681036626996
-    second: Pawn_Idle Knife_3
+      213: 7581770940985637
+    second: Pawn_Idle_Knife_rp_idle_3
   - first:
-      213: 6905167437935120088
-    second: Pawn_Idle Knife_4
+      213: 472163190205092418
+    second: Pawn_Idle_Knife_rp_idle_4
   - first:
-      213: -9195265649778357946
-    second: Pawn_Idle Knife_5
+      213: 476647046932827237
+    second: Pawn_Idle_Knife_rp_idle_5
   - first:
-      213: 1213044548952237618
-    second: Pawn_Idle Knife_6
+      213: 518077381076441282
+    second: Pawn_Idle_Knife_rp_idle_6
   - first:
-      213: 5529155541571196464
-    second: Pawn_Idle Knife_7
+      213: 768918071990669996
+    second: Pawn_Idle_Knife_rp_idle_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,10 +55,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,10 +69,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,10 +106,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -121,179 +121,179 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Pawn_Idle Knife_0
+      name: Pawn_Idle_Knife_rp_idle_0
       rect:
         serializedVersion: 2
-        x: 68
-        y: 56
-        width: 64
-        height: 73
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e098cef4758d0b80800000000000000
-      internalID: -8426932590203072280
+      spriteID: 0f1bf58e682d5ca27c6ce32b6e92f913
+      internalID: 55207034624142284
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_1
+      name: Pawn_Idle_Knife_rp_idle_1
       rect:
         serializedVersion: 2
-        x: 262
-        y: 56
-        width: 64
-        height: 74
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f5693a967e0dcab90800000000000000
-      internalID: -7229173609508137377
+      spriteID: 11efee4b45fb91554f528dcce5f1847b
+      internalID: 529306445842759338
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_2
+      name: Pawn_Idle_Knife_rp_idle_2
       rect:
         serializedVersion: 2
-        x: 455
-        y: 56
-        width: 64
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5b131cd9094c5ce90800000000000000
-      internalID: -7005977519903919691
+      spriteID: ff5122620d6ed66fcecfe2f4bd113978
+      internalID: 526206643601792690
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_3
+      name: Pawn_Idle_Knife_rp_idle_3
       rect:
         serializedVersion: 2
-        x: 648
-        y: 56
-        width: 64
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cc39ffc99de81fe90800000000000000
-      internalID: -6993651681036626996
+      spriteID: b24f5f3f9bb96d29f6e70bfd924dc803
+      internalID: 7581770940985637
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_4
+      name: Pawn_Idle_Knife_rp_idle_4
       rect:
         serializedVersion: 2
-        x: 838
-        y: 56
-        width: 66
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8de87bc133514df50800000000000000
-      internalID: 6905167437935120088
+      spriteID: 43b918ca2b58caa56a2e1b4ccfc9f453
+      internalID: 472163190205092418
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_5
+      name: Pawn_Idle_Knife_rp_idle_5
       rect:
         serializedVersion: 2
-        x: 1028
-        y: 56
-        width: 66
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6490c913c9ad36080800000000000000
-      internalID: -9195265649778357946
+      spriteID: c2349da6b9407d151ddfe66113eeed63
+      internalID: 476647046932827237
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_6
+      name: Pawn_Idle_Knife_rp_idle_6
       rect:
         serializedVersion: 2
-        x: 1219
-        y: 56
-        width: 66
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 236a50d179995d010800000000000000
-      internalID: 1213044548952237618
+      spriteID: 13e23d895cda49f4e87ceca073a75a71
+      internalID: 518077381076441282
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pawn_Idle Knife_7
+      name: Pawn_Idle_Knife_rp_idle_7
       rect:
         serializedVersion: 2
-        x: 1410
-        y: 56
-        width: 66
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 036db3b9ba18bbc40800000000000000
-      internalID: 5529155541571196464
+      spriteID: 90a237eddb9f041c74ab6bc9b18cc146
+      internalID: 768918071990669996
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -310,14 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Pawn_Idle Knife_0: -8426932590203072280
-      Pawn_Idle Knife_1: -7229173609508137377
-      Pawn_Idle Knife_2: -7005977519903919691
-      Pawn_Idle Knife_3: -6993651681036626996
-      Pawn_Idle Knife_4: 6905167437935120088
-      Pawn_Idle Knife_5: -9195265649778357946
-      Pawn_Idle Knife_6: 1213044548952237618
-      Pawn_Idle Knife_7: 5529155541571196464
+      Pawn_Idle_Knife_rp_idle_0: 55207034624142284
+      Pawn_Idle_Knife_rp_idle_1: 529306445842759338
+      Pawn_Idle_Knife_rp_idle_2: 526206643601792690
+      Pawn_Idle_Knife_rp_idle_3: 7581770940985637
+      Pawn_Idle_Knife_rp_idle_4: 472163190205092418
+      Pawn_Idle_Knife_rp_idle_5: 476647046932827237
+      Pawn_Idle_Knife_rp_idle_6: 518077381076441282
+      Pawn_Idle_Knife_rp_idle_7: 768918071990669996
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

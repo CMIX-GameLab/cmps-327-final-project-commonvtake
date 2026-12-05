@@ -3,29 +3,29 @@ guid: 33928ff182f4d7541b39ff1ec244b83c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7384290322352760091
-    second: Warrior_Idle_0
+      213: 216070635661350248
+    second: Warrior_Idle_rw_idle_0
   - first:
-      213: 5558041129755138300
-    second: Warrior_Idle_1
+      213: 838555527292511317
+    second: Warrior_Idle_rw_idle_1
   - first:
-      213: 5494728702781700201
-    second: Warrior_Idle_2
+      213: 46110641683954269
+    second: Warrior_Idle_rw_idle_2
   - first:
-      213: 855971943943930739
-    second: Warrior_Idle_3
+      213: 647750592749826464
+    second: Warrior_Idle_rw_idle_3
   - first:
-      213: 8590257050535953886
-    second: Warrior_Idle_4
+      213: 141000623457773144
+    second: Warrior_Idle_rw_idle_4
   - first:
-      213: -1175184007495930954
-    second: Warrior_Idle_5
+      213: 51904749917879386
+    second: Warrior_Idle_rw_idle_5
   - first:
-      213: -4675935811743254547
-    second: Warrior_Idle_6
+      213: 1134550310075419147
+    second: Warrior_Idle_rw_idle_6
   - first:
-      213: 1839488653993705794
-    second: Warrior_Idle_7
+      213: 854380010973205984
+    second: Warrior_Idle_rw_idle_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,10 +55,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,10 +69,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,10 +106,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -121,179 +121,179 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Warrior_Idle_0
+      name: Warrior_Idle_rw_idle_0
       rect:
         serializedVersion: 2
-        x: 61
-        y: 54
-        width: 81
-        height: 91
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b15e03eace44a7660800000000000000
-      internalID: 7384290322352760091
+      spriteID: 2cc5dd2c4a0f37958074697fc0ae0e2d
+      internalID: 216070635661350248
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_1
+      name: Warrior_Idle_rw_idle_1
       rect:
         serializedVersion: 2
-        x: 253
-        y: 54
-        width: 81
-        height: 91
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cf8d012b5f0222d40800000000000000
-      internalID: 5558041129755138300
+      spriteID: c0fb1ce28ee60cfbe6d38590713006b9
+      internalID: 838555527292511317
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_2
+      name: Warrior_Idle_rw_idle_2
       rect:
         serializedVersion: 2
-        x: 445
-        y: 54
-        width: 81
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 968327294a2314c40800000000000000
-      internalID: 5494728702781700201
+      spriteID: f1ba55eaf759b02238377940dabc05e6
+      internalID: 46110641683954269
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_3
+      name: Warrior_Idle_rw_idle_3
       rect:
         serializedVersion: 2
-        x: 635
-        y: 54
-        width: 83
-        height: 88
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3738a78a2f501eb00800000000000000
-      internalID: 855971943943930739
+      spriteID: cce71092aa76f4bff396bdc77f0877d8
+      internalID: 647750592749826464
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_4
+      name: Warrior_Idle_rw_idle_4
       rect:
         serializedVersion: 2
-        x: 826
-        y: 54
-        width: 85
-        height: 87
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ed58d7a3649b63770800000000000000
-      internalID: 8590257050535953886
+      spriteID: 0e0e7ab5498febd3999f107bd649d0ab
+      internalID: 141000623457773144
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_5
+      name: Warrior_Idle_rw_idle_5
       rect:
         serializedVersion: 2
-        x: 1019
-        y: 54
-        width: 85
-        height: 87
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6bb2c7f1f58e0bfe0800000000000000
-      internalID: -1175184007495930954
+      spriteID: bc7a0e4740aa29b0011eee3dc7c89b43
+      internalID: 51904749917879386
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_6
+      name: Warrior_Idle_rw_idle_6
       rect:
         serializedVersion: 2
-        x: 1211
-        y: 54
-        width: 84
-        height: 89
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: de7f384472dbb1fb0800000000000000
-      internalID: -4675935811743254547
+      spriteID: a059195bcb0872abc453e3cddb3ab4f7
+      internalID: 1134550310075419147
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Warrior_Idle_7
+      name: Warrior_Idle_rw_idle_7
       rect:
         serializedVersion: 2
-        x: 1404
-        y: 54
-        width: 82
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 24108ad4f2d278910800000000000000
-      internalID: 1839488653993705794
+      spriteID: 2faa4d91eb7fb2a6e83448bbe5ff350a
+      internalID: 854380010973205984
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -310,14 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Warrior_Idle_0: 7384290322352760091
-      Warrior_Idle_1: 5558041129755138300
-      Warrior_Idle_2: 5494728702781700201
-      Warrior_Idle_3: 855971943943930739
-      Warrior_Idle_4: 8590257050535953886
-      Warrior_Idle_5: -1175184007495930954
-      Warrior_Idle_6: -4675935811743254547
-      Warrior_Idle_7: 1839488653993705794
+      Warrior_Idle_rw_idle_0: 216070635661350248
+      Warrior_Idle_rw_idle_1: 838555527292511317
+      Warrior_Idle_rw_idle_2: 46110641683954269
+      Warrior_Idle_rw_idle_3: 647750592749826464
+      Warrior_Idle_rw_idle_4: 141000623457773144
+      Warrior_Idle_rw_idle_5: 51904749917879386
+      Warrior_Idle_rw_idle_6: 1134550310075419147
+      Warrior_Idle_rw_idle_7: 854380010973205984
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -34,6 +34,8 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     [Header("Visuals")]
     [Tooltip("Child holding the SpriteRenderer (and Animator if you add one). Found automatically if it is named 'Visual'.")]
     public Transform visual;
+    [Tooltip("Size of the character's body in the Visual's local units (feet at the pivot). Used for clicking, the target hand and damage numbers.")]
+    public Vector2 bodySize = new Vector2(1.2f, 1.4f);
     public float lungeDistance = 0.8f;
     public float lungeTime = 0.12f;
     public Color hurtFlashColor = new Color(1f, 0.35f, 0.35f, 1f);
@@ -57,6 +59,7 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     public bool IsAlive => currentHP > 0;
     public SpriteRenderer SpriteRend { get; private set; }
     public Animator Anim { get; private set; }
+    public SpriteAnimator SpriteAnim { get; private set; }
 
     Vector3 visualHome;
     Color baseColor = Color.white;
@@ -84,6 +87,7 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
 
         SpriteRend = visual.GetComponentInChildren<SpriteRenderer>(true);
         Anim = visual.GetComponentInChildren<Animator>(true);
+        SpriteAnim = visual.GetComponentInChildren<SpriteAnimator>(true);
         if (SpriteRend != null) baseColor = SpriteRend.color;
 
         // Collider so the unit can be clicked/hovered when targeting.
@@ -92,7 +96,12 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
         if (clickCollider == null)
         {
             BoxCollider2D box = host.AddComponent<BoxCollider2D>();
-            if (SpriteRend != null && SpriteRend.sprite != null)
+            if (bodySize.x > 0f && bodySize.y > 0f)
+            {
+                box.size = bodySize;
+                box.offset = new Vector2(0f, bodySize.y * 0.5f);
+            }
+            else if (SpriteRend != null && SpriteRend.sprite != null)
             {
                 Bounds b = SpriteRend.sprite.bounds; // local space of the sprite
                 box.size = b.size;
@@ -154,10 +163,12 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
 
     // ---------- Animation helpers ----------
 
-    // Fires an Animator trigger only if the Animator exists, has a controller,
-    // and actually has a trigger parameter with that name (so missing ones never error).
+    // Plays an animation by name: a SpriteAnimator clip with that name if there is one,
+    // otherwise an Animator trigger parameter with that name. Missing ones are simply skipped.
     public bool TryTrigger(string triggerName)
     {
+        if (SpriteAnim != null && !string.IsNullOrEmpty(triggerName) && SpriteAnim.Play(triggerName, true))
+            return true;
         if (Anim == null || Anim.runtimeAnimatorController == null || string.IsNullOrEmpty(triggerName))
             return false;
         foreach (AnimatorControllerParameter p in Anim.parameters)
@@ -229,6 +240,7 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     // Updates tint/collider for alive vs knocked out. Dead enemies fade away; dead heroes go gray.
     public void RefreshKOVisual(bool instant)
     {
+        if (SpriteAnim != null) SpriteAnim.paused = !IsAlive;
         if (SpriteRend == null) return;
         if (fadeRoutine != null) { StopCoroutine(fadeRoutine); fadeRoutine = null; }
 
@@ -264,6 +276,8 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     // Top-center of the sprite in world space (damage numbers spawn here).
     public Vector3 TopPoint()
     {
+        if (bodySize.y > 0f)
+            return visual.position + Vector3.up * (bodySize.y * Mathf.Abs(visual.lossyScale.y) + 0.15f);
         if (SpriteRend != null && SpriteRend.sprite != null)
         {
             Bounds b = SpriteRend.bounds;
@@ -275,6 +289,9 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     // Left-middle of the sprite in world space (the targeting hand points here).
     public Vector3 CursorPoint()
     {
+        if (bodySize.x > 0f && bodySize.y > 0f)
+            return visual.position + new Vector3(-bodySize.x * 0.5f * Mathf.Abs(visual.lossyScale.x),
+                                                 bodySize.y * 0.5f * Mathf.Abs(visual.lossyScale.y), 0f);
         if (SpriteRend != null && SpriteRend.sprite != null)
         {
             Bounds b = SpriteRend.bounds;
