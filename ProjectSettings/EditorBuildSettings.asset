@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/FinalProject/Scenes/MainMenu.unity
+    guid: ee3f2c146c1a8511f20ce206cd761ccf
+  - enabled: 1
     path: Assets/FinalProject/Scenes/Overworld.unity
     guid: acf1dce8b24967ac7527a25f11f34983
   - enabled: 1

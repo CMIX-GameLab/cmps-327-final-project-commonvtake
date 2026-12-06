@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f) return; // paused
         input = canMove ? ReadInput() : Vector2.zero;
         if (input.sqrMagnitude > 1f) input.Normalize();
 

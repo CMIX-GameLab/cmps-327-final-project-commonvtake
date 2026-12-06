@@ -42,6 +42,7 @@ public class OverworldManager : MonoBehaviour
 
     void Start()
     {
+        Time.timeScale = 1f;
         if (GameSession.playerPosition.HasValue && player != null)
             player.transform.position = GameSession.playerPosition.Value;
         if (cameraFollow != null) cameraFollow.SnapToTarget();
@@ -50,7 +51,21 @@ public class OverworldManager : MonoBehaviour
             if (e != null && GameSession.IsDefeated(e.enemyId)) e.gameObject.SetActive(false);
 
         RefreshObjective();
+
+        // Autosave after returning from a won battle.
+        if (GameSession.autosavePending)
+        {
+            GameSession.autosavePending = false;
+            if (player != null) GameSession.playerPosition = player.transform.position;
+            SaveSystem.Write(0);
+        }
+
         if (DefeatedCount() >= enemies.Count && enemies.Count > 0) ShowCleared();
+    }
+
+    void Update()
+    {
+        if (Time.timeScale > 0f && !IsTransitioning) GameSession.playTime += Time.unscaledDeltaTime;
     }
 
     int DefeatedCount()

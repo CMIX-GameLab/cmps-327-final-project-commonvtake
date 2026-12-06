@@ -30,6 +30,7 @@ public class GameAudio : MonoBehaviour
     void Awake()
     {
         Instance = this;
+        GameSettings.Load();
         musicSource = gameObject.AddComponent<AudioSource>();
         musicSource.playOnAwake = false;
         musicSource.loop = true;
@@ -46,7 +47,7 @@ public class GameAudio : MonoBehaviour
     {
         if (Instance == null || Instance.sfxSource == null) return;
         AudioClip clip = pick(Instance);
-        if (clip != null) Instance.sfxSource.PlayOneShot(clip, volume * Instance.sfxVolume);
+        if (clip != null) Instance.sfxSource.PlayOneShot(clip, volume * Instance.sfxVolume * GameSettings.sfxVolume);
     }
 
     public static void PlayMusic(AudioClip clip, bool loop)
@@ -54,8 +55,15 @@ public class GameAudio : MonoBehaviour
         if (Instance == null || Instance.musicSource == null || clip == null) return;
         Instance.musicSource.clip = clip;
         Instance.musicSource.loop = loop;
-        Instance.musicSource.volume = Instance.musicVolume;
+        Instance.musicSource.volume = Instance.musicVolume * GameSettings.musicVolume;
         Instance.musicSource.Play();
+    }
+
+    // Re-applies the Settings music volume to whatever is playing.
+    public static void RefreshVolume()
+    {
+        if (Instance != null && Instance.musicSource != null)
+            Instance.musicSource.volume = Instance.musicVolume * GameSettings.musicVolume;
     }
 
     public static void StopMusic()

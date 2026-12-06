@@ -17,6 +17,10 @@ public static class GameSession
     public static int[] heroMP;
     public static int[] itemCounts;
 
+    // Seconds played (shown on save slots) and whether the field should autosave when it loads.
+    public static float playTime;
+    public static bool autosavePending;
+
     public static bool IsDefeated(string enemyId) => !string.IsNullOrEmpty(enemyId) && defeatedEnemies.Contains(enemyId);
 
     public static void ResetAll()
@@ -28,6 +32,8 @@ public static class GameSession
         heroHP = null;
         heroMP = null;
         itemCounts = null;
+        playTime = 0f;
+        autosavePending = false;
     }
 
     // Static data survives between Play sessions when domain reload is off; clear it on every Play.

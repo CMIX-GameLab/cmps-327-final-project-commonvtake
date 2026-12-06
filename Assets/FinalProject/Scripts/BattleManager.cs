@@ -20,6 +20,8 @@ public class BattleManager : MonoBehaviour
     [Header("Overworld link")]
     [Tooltip("Scene to return to after a battle started from the field.")]
     public string overworldSceneName = "Overworld";
+    [Tooltip("Scene to go to after losing a battle started from the field.")]
+    public string gameOverSceneName = "MainMenu";
     public ScreenFader fader;
 
     [Header("Shared inventory")]
@@ -81,7 +83,19 @@ public class BattleManager : MonoBehaviour
 
     void Start()
     {
+        GameSettings.Load();
+        Time.timeScale = GameSettings.BattleTimeScale; // Settings > Battle Speed
         StartCoroutine(RunGame());
+    }
+
+    void Update()
+    {
+        GameSession.playTime += Time.unscaledDeltaTime;
+    }
+
+    void OnDestroy()
+    {
+        Time.timeScale = 1f;
     }
 
     // ================= Game flow =================
@@ -161,6 +175,7 @@ public class BattleManager : MonoBehaviour
             SavePartyToSession();
             GameSession.defeatedEnemies.Add(GameSession.pendingEnemyId ?? ("encounter" + index));
             GameSession.pendingEncounter = -1;
+            GameSession.autosavePending = true;
             ui.RefreshAll();
             int pct = Mathf.RoundToInt(recoverBetweenEncounters * 100f);
             yield return ShowResultAndWait("Victory!", $"Won in {totalTurns} turns.\nThe party recovers {pct}% HP and MP.", "Continue");
@@ -170,8 +185,11 @@ public class BattleManager : MonoBehaviour
             GameAudio.StopMusic();
             GameAudio.Play(a => a.defeat);
             ui.ShowMessage("The party has fallen...");
-            yield return ShowResultAndWait("Defeat", "The party has fallen.\nThe adventure starts over.", "Try Again");
+            yield return ShowResultAndWait("Game Over", "The party has fallen.\nLoad a save from the title screen to try again.", "Return to Title");
             GameSession.ResetAll();
+            if (fader != null) fader.LoadScene(gameOverSceneName);
+            else UnityEngine.SceneManagement.SceneManager.LoadScene(gameOverSceneName);
+            yield break;
         }
 
         if (fader != null) fader.LoadScene(overworldSceneName);
