@@ -23,13 +23,8 @@ public class MainMenu : MonoBehaviour
     public MenuOption[] loadSlots;
     public MenuOption loadBackOption;
 
-    [Header("Settings window")]
-    public GameObject settingsWindow;
-    public MenuOption musicOption;
-    public MenuOption sfxOption;
-    public MenuOption speedOption;
-    public MenuOption fullscreenOption;
-    public MenuOption settingsBackOption;
+    [Header("Settings (shared panel with accessibility options)")]
+    public SettingsPanel settingsPanel;
 
     [Header("Info bar")]
     public Text infoText;
@@ -73,7 +68,6 @@ public class MainMenu : MonoBehaviour
     {
         if (mainWindow != null) mainWindow.SetActive(window == mainWindow);
         if (loadWindow != null) loadWindow.SetActive(window == loadWindow);
-        if (settingsWindow != null) settingsWindow.SetActive(window == settingsWindow);
     }
 
     // ---------- Main ----------
@@ -88,7 +82,7 @@ public class MainMenu : MonoBehaviour
         continueOption.Setup("Continue", "", hasSave, Continue,
             () => Info(hasSave ? $"Resume your latest save ({SaveSystem.SlotName(recent)}: {SaveSystem.Summary(recent)})." : "No save data yet."));
         loadOption.Setup("Load Game", "", hasSave, ShowLoad, () => Info(hasSave ? "Choose a save to load." : "No save data yet."));
-        settingsOption.Setup("Settings", "", true, ShowSettings, () => Info("Volume, battle speed and display."));
+        settingsOption.Setup("Settings", "", true, ShowSettings, () => Info("Volume, battle speed, accessibility and controls."));
         quitOption.Setup("Quit", "", true, Quit, () => Info("Close the game."));
 
         Select(hasSave ? continueOption : newGameOption);
@@ -152,63 +146,8 @@ public class MainMenu : MonoBehaviour
 
     void ShowSettings()
     {
-        Show(settingsWindow);
-        musicOption.Setup("Music Volume", Percent(GameSettings.musicVolume), true, () => AdjustMusic(1),
-            () => Info("Left / Right or click to change."));
-        musicOption.SetExtras(CloseSettings, AdjustMusic);
-        sfxOption.Setup("Sound Effects", Percent(GameSettings.sfxVolume), true, () => AdjustSfx(1),
-            () => Info("Left / Right or click to change."));
-        sfxOption.SetExtras(CloseSettings, AdjustSfx);
-        speedOption.Setup("Battle Speed", GameSettings.BattleSpeedName, true, () => AdjustSpeed(1),
-            () => Info("Fast speeds up battle animations and turns."));
-        speedOption.SetExtras(CloseSettings, AdjustSpeed);
-        fullscreenOption.Setup("Fullscreen", GameSettings.fullscreen ? "On" : "Off", true, () => AdjustFullscreen(1),
-            () => Info("Fullscreen applies in the built game (not in the editor)."));
-        fullscreenOption.SetExtras(CloseSettings, AdjustFullscreen);
-        settingsBackOption.Setup("Back", "", true, CloseSettings, () => Info("Save settings and return."));
-        settingsBackOption.SetExtras(CloseSettings);
-        Select(musicOption);
-    }
-
-    static string Percent(float v) => Mathf.RoundToInt(v * 100f) + "%";
-
-    void AdjustMusic(int dir)
-    {
-        GameSettings.musicVolume = Step(GameSettings.musicVolume, dir);
-        musicOption.SetRightText(Percent(GameSettings.musicVolume));
-        GameAudio.RefreshVolume();
-    }
-
-    void AdjustSfx(int dir)
-    {
-        GameSettings.sfxVolume = Step(GameSettings.sfxVolume, dir);
-        sfxOption.SetRightText(Percent(GameSettings.sfxVolume));
-    }
-
-    void AdjustSpeed(int dir)
-    {
-        GameSettings.battleSpeed = GameSettings.battleSpeed == 0 ? 1 : 0;
-        speedOption.SetRightText(GameSettings.BattleSpeedName);
-    }
-
-    void AdjustFullscreen(int dir)
-    {
-        GameSettings.fullscreen = !GameSettings.fullscreen;
-        Screen.fullScreen = GameSettings.fullscreen;
-        fullscreenOption.SetRightText(GameSettings.fullscreen ? "On" : "Off");
-    }
-
-    // 10% steps. Going up past 100% wraps to 0% (so clicking cycles); going down stops at 0%.
-    static float Step(float value, int dir)
-    {
-        int v = Mathf.RoundToInt(value * 10f) + (dir > 0 ? 1 : -1);
-        if (v > 10) v = 0;
-        return Mathf.Clamp(v, 0, 10) / 10f;
-    }
-
-    void CloseSettings()
-    {
-        GameSettings.Save();
-        ShowMain();
+        if (settingsPanel == null) return;
+        Show(null);
+        settingsPanel.Open(ShowMain);
     }
 }

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 // One named animation: a list of sprite frames played at a fixed speed.
 [System.Serializable]
@@ -20,6 +21,8 @@ public class SpriteClip
 public class SpriteAnimator : MonoBehaviour
 {
     public SpriteRenderer target;
+    [Tooltip("Optional: animate a UI Image instead (menus).")]
+    public Image uiTarget;
     public string defaultClip = "Idle";
     public float speed = 1f;
     [Tooltip("Start looping clips on a random frame so groups (trees, bushes) don't move in sync.")]
@@ -85,7 +88,7 @@ public class SpriteAnimator : MonoBehaviour
     {
         if (paused || finished || current == null) return;
         float frameTime = 1f / Mathf.Max(1f, current.fps);
-        timer += Time.deltaTime * speed;
+        timer += (uiTarget != null ? Time.unscaledDeltaTime : Time.deltaTime) * speed;
         bool changed = false;
         while (timer >= frameTime)
         {
@@ -108,7 +111,9 @@ public class SpriteAnimator : MonoBehaviour
 
     void Apply()
     {
-        if (target != null && current != null && current.frames.Length > 0)
-            target.sprite = current.frames[Mathf.Clamp(frame, 0, current.frames.Length - 1)];
+        if (current == null || current.frames.Length == 0) return;
+        Sprite s = current.frames[Mathf.Clamp(frame, 0, current.frames.Length - 1)];
+        if (target != null) target.sprite = s;
+        if (uiTarget != null) uiTarget.sprite = s;
     }
 }

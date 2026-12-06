@@ -3,59 +3,29 @@ guid: 3c39c1f5918e42343b53e49dccf09878
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3938067102993155475
-    second: Dust_01_0
+      213: 210412685937366649
+    second: Dust_01_dust1_0
   - first:
-      213: -2814413885907626888
-    second: Dust_01_1
+      213: 353925954310977397
+    second: Dust_01_dust1_1
   - first:
-      213: 511644010118226858
-    second: Dust_01_2
+      213: 863194186967470662
+    second: Dust_01_dust1_2
   - first:
-      213: 5573429324852406649
-    second: Dust_01_3
+      213: 60762773288971109
+    second: Dust_01_dust1_3
   - first:
-      213: -437083963760578091
-    second: Dust_01_4
+      213: 730632461865179969
+    second: Dust_01_dust1_4
   - first:
-      213: 5397500908387719711
-    second: Dust_01_5
+      213: 1010921106889544480
+    second: Dust_01_dust1_5
   - first:
-      213: -7625881852923091777
-    second: Dust_01_6
+      213: 564707966827326728
+    second: Dust_01_dust1_6
   - first:
-      213: -1636112882996861530
-    second: Dust_01_7
-  - first:
-      213: 8646307795552120656
-    second: Dust_01_8
-  - first:
-      213: 4530638602353412588
-    second: Dust_01_9
-  - first:
-      213: -622702830143218699
-    second: Dust_01_10
-  - first:
-      213: -1919923005362503506
-    second: Dust_01_11
-  - first:
-      213: -1011340185929379641
-    second: Dust_01_12
-  - first:
-      213: 513597892209643044
-    second: Dust_01_13
-  - first:
-      213: -8087746674037851077
-    second: Dust_01_14
-  - first:
-      213: -4668552306571604789
-    second: Dust_01_15
-  - first:
-      213: 2578763368512071614
-    second: Dust_01_16
-  - first:
-      213: 672487377873690096
-    second: Dust_01_17
+      213: 385570766128579500
+    second: Dust_01_dust1_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -85,10 +55,10 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 2048
+  maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -99,10 +69,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -123,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,10 +106,10 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -151,399 +121,179 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Dust_01_0
+      name: Dust_01_dust1_0
       rect:
         serializedVersion: 2
-        x: 14
-        y: 17
-        width: 34
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d6af078a5dc2959c0800000000000000
-      internalID: -3938067102993155475
+      spriteID: 51a14a579c50980fb275647120559fd9
+      internalID: 210412685937366649
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_1
+      name: Dust_01_dust1_1
       rect:
         serializedVersion: 2
-        x: 79
-        y: 19
-        width: 32
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8749c8f6b7131f8d0800000000000000
-      internalID: -2814413885907626888
+      spriteID: cae6941f46ca454b1e85f664984cecbe
+      internalID: 353925954310977397
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_2
+      name: Dust_01_dust1_2
       rect:
         serializedVersion: 2
-        x: 143
-        y: 21
-        width: 35
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aa3ad823489b91700800000000000000
-      internalID: 511644010118226858
+      spriteID: 8e750b79a58d3347a69edd63bebafbf9
+      internalID: 863194186967470662
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_3
+      name: Dust_01_dust1_3
       rect:
         serializedVersion: 2
-        x: 206
-        y: 26
-        width: 37
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 979a290117cc85d40800000000000000
-      internalID: 5573429324852406649
+      spriteID: d96ceec1ccb8f8d35697b8f68b9f9305
+      internalID: 60762773288971109
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_4
+      name: Dust_01_dust1_4
       rect:
         serializedVersion: 2
-        x: 282
-        y: 30
-        width: 25
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5d1f703637a2fe9f0800000000000000
-      internalID: -437083963760578091
+      spriteID: 216ee7892a44dea50b208af9e992a194
+      internalID: 730632461865179969
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_5
+      name: Dust_01_dust1_5
       rect:
         serializedVersion: 2
-        x: 287
-        y: 46
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f1a5c4f9a76c7ea40800000000000000
-      internalID: 5397500908387719711
+      spriteID: d63bfa9c83ffd28587aa5efbb4558ac1
+      internalID: 1010921106889544480
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_6
+      name: Dust_01_dust1_6
       rect:
         serializedVersion: 2
-        x: 354
-        y: 35
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fb4eb61cbdc6b2690800000000000000
-      internalID: -7625881852923091777
+      spriteID: 43b78e7a445383072696c6d96f439a91
+      internalID: 564707966827326728
       vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dust_01_7
+      name: Dust_01_dust1_7
       rect:
         serializedVersion: 2
-        x: 418
-        y: 41
-        width: 15
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
+      customData:
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6a5288c500c5b49e0800000000000000
-      internalID: -1636112882996861530
+      spriteID: b67dcd81699a1da965dcafc0c3fbbe41
+      internalID: 385570766128579500
       vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_8
-      rect:
-        serializedVersion: 2
-        x: 465
-        y: 32
-        width: 32
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05f2394412bddf770800000000000000
-      internalID: 8646307795552120656
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_9
-      rect:
-        serializedVersion: 2
-        x: 270
-        y: 29
-        width: 13
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce982f2fdcf00ee30800000000000000
-      internalID: 4530638602353412588
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_10
-      rect:
-        serializedVersion: 2
-        x: 336
-        y: 33
-        width: 10
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5fbdea04317bb57f0800000000000000
-      internalID: -622702830143218699
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_11
-      rect:
-        serializedVersion: 2
-        x: 345
-        y: 30
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ea08445e2301b55e0800000000000000
-      internalID: -1919923005362503506
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_12
-      rect:
-        serializedVersion: 2
-        x: 400
-        y: 32
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c01a9e857ff6f1f0800000000000000
-      internalID: -1011340185929379641
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_13
-      rect:
-        serializedVersion: 2
-        x: 411
-        y: 30
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42e8b82df8aa02700800000000000000
-      internalID: 513597892209643044
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_14
-      rect:
-        serializedVersion: 2
-        x: 424
-        y: 37
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3c70ac204d82cf80800000000000000
-      internalID: -8087746674037851077
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_15
-      rect:
-        serializedVersion: 2
-        x: 227
-        y: 22
-        width: 12
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bcc08778968f53fb0800000000000000
-      internalID: -4668552306571604789
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_16
-      rect:
-        serializedVersion: 2
-        x: 292
-        y: 22
-        width: 11
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eb7a3fbee9b99c320800000000000000
-      internalID: 2578763368512071614
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dust_01_17
-      rect:
-        serializedVersion: 2
-        x: 359
-        y: 24
-        width: 6
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0fd581a05b7255900800000000000000
-      internalID: 672487377873690096
-      vertices: []
-      indices: 
+      indices:
       edges: []
       weights: []
     outline: []
@@ -560,24 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Dust_01_0: -3938067102993155475
-      Dust_01_1: -2814413885907626888
-      Dust_01_10: -622702830143218699
-      Dust_01_11: -1919923005362503506
-      Dust_01_12: -1011340185929379641
-      Dust_01_13: 513597892209643044
-      Dust_01_14: -8087746674037851077
-      Dust_01_15: -4668552306571604789
-      Dust_01_16: 2578763368512071614
-      Dust_01_17: 672487377873690096
-      Dust_01_2: 511644010118226858
-      Dust_01_3: 5573429324852406649
-      Dust_01_4: -437083963760578091
-      Dust_01_5: 5397500908387719711
-      Dust_01_6: -7625881852923091777
-      Dust_01_7: -1636112882996861530
-      Dust_01_8: 8646307795552120656
-      Dust_01_9: 4530638602353412588
+      Dust_01_dust1_0: 210412685937366649
+      Dust_01_dust1_1: 353925954310977397
+      Dust_01_dust1_2: 863194186967470662
+      Dust_01_dust1_3: 60762773288971109
+      Dust_01_dust1_4: 730632461865179969
+      Dust_01_dust1_5: 1010921106889544480
+      Dust_01_dust1_6: 564707966827326728
+      Dust_01_dust1_7: 385570766128579500
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

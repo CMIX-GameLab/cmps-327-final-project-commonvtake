@@ -3334,6 +3334,9 @@ MonoBehaviour:
   defense: 14
   magic: 6
   speed: 9
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Power Slash"
     description: "A heavy two-handed blow to one enemy."
@@ -3343,6 +3346,9 @@ MonoBehaviour:
     power: 180
     magical: 0
     animatorTrigger: "Attack2"
+    vfx: "Crit"
+    sound: 1
+    projectile: 0
   - skillName: "Cleave"
     description: "A wide swing that hits every enemy."
     mpCost: 8
@@ -3351,6 +3357,9 @@ MonoBehaviour:
     power: 80
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Hit"
+    sound: 1
+    projectile: 0
   skillChance: 0.35
   targetWeakestChance: 0.4
   visual: {fileID: 1111}
@@ -3597,6 +3606,9 @@ MonoBehaviour:
   defense: 7
   magic: 22
   speed: 13
+  attackVfx: "Hit"
+  attackSound: 2
+  attackProjectile: 1
   skills:
   - skillName: "Fire Arrow"
     description: "A blazing arrow at one enemy."
@@ -3606,6 +3618,9 @@ MonoBehaviour:
     power: 160
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Fire"
+    sound: 2
+    projectile: 1
   - skillName: "Arrow Rain"
     description: "A volley that hits all enemies."
     mpCost: 9
@@ -3614,14 +3629,20 @@ MonoBehaviour:
     power: 105
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Hit"
+    sound: 2
+    projectile: 1
   - skillName: "Piercing Shot"
-    description: "A powerful shot at one enemy."
+    description: "A powerful exploding shot at one enemy."
     mpCost: 12
     effect: 0
     target: 0
     power: 240
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Explosion"
+    sound: 2
+    projectile: 1
   skillChance: 0.35
   targetWeakestChance: 0.4
   visual: {fileID: 1118}
@@ -3841,6 +3862,9 @@ MonoBehaviour:
   defense: 9
   magic: 18
   speed: 10
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Cure"
     description: "Restores HP to one ally."
@@ -3850,6 +3874,9 @@ MonoBehaviour:
     power: 220
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Heal"
+    sound: 4
+    projectile: 0
   - skillName: "Cura"
     description: "Restores HP to the whole party."
     mpCost: 10
@@ -3858,6 +3885,9 @@ MonoBehaviour:
     power: 130
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Heal"
+    sound: 4
+    projectile: 0
   - skillName: "Raise"
     description: "Revives a fallen ally with 50% HP."
     mpCost: 12
@@ -3866,14 +3896,20 @@ MonoBehaviour:
     power: 50
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Heal"
+    sound: 4
+    projectile: 0
   - skillName: "Holy"
-    description: "Light damage to one enemy."
+    description: "Holy light damages one enemy."
     mpCost: 6
     effect: 0
     target: 0
     power: 140
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Holy"
+    sound: 3
+    projectile: 0
   skillChance: 0.35
   targetWeakestChance: 0.4
   visual: {fileID: 1125}
@@ -4182,6 +4218,9 @@ MonoBehaviour:
   defense: 4
   magic: 4
   speed: 8
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Knife Jab"
     description: "A quick stab."
@@ -4191,6 +4230,9 @@ MonoBehaviour:
     power: 150
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Hit"
+    sound: 0
+    projectile: 0
   skillChance: 0.3
   targetWeakestChance: 0.3
   visual: {fileID: 1140}
@@ -4406,6 +4448,9 @@ MonoBehaviour:
   defense: 4
   magic: 4
   speed: 8
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Knife Jab"
     description: "A quick stab."
@@ -4415,6 +4460,9 @@ MonoBehaviour:
     power: 150
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Hit"
+    sound: 0
+    projectile: 0
   skillChance: 0.3
   targetWeakestChance: 0.3
   visual: {fileID: 1147}
@@ -4664,6 +4712,9 @@ MonoBehaviour:
   defense: 8
   magic: 4
   speed: 10
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Shield Bash"
     description: "Slams one target with a shield."
@@ -4673,6 +4724,9 @@ MonoBehaviour:
     power: 150
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Crit"
+    sound: 0
+    projectile: 0
   skillChance: 0.3
   targetWeakestChance: 0.5
   visual: {fileID: 1154}
@@ -4899,6 +4953,9 @@ MonoBehaviour:
   defense: 4
   magic: 12
   speed: 14
+  attackVfx: "Hit"
+  attackSound: 2
+  attackProjectile: 1
   skills:
   - skillName: "Volley"
     description: "Arrows rain on the whole party."
@@ -4908,6 +4965,9 @@ MonoBehaviour:
     power: 60
     magical: 1
     animatorTrigger: "Attack"
+    vfx: "Hit"
+    sound: 2
+    projectile: 1
   skillChance: 0.4
   targetWeakestChance: 0.2
   visual: {fileID: 1161}
@@ -5127,6 +5187,9 @@ MonoBehaviour:
   defense: 10
   magic: 4
   speed: 7
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Lance Charge"
     description: "A charging thrust at one target."
@@ -5136,6 +5199,9 @@ MonoBehaviour:
     power: 170
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Crit"
+    sound: 0
+    projectile: 0
   skillChance: 0.35
   targetWeakestChance: 0.5
   visual: {fileID: 1168}
@@ -5376,6 +5442,9 @@ MonoBehaviour:
   defense: 12
   magic: 10
   speed: 9
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Whirlwind"
     description: "A spinning slash that hits the whole party."
@@ -5385,6 +5454,9 @@ MonoBehaviour:
     power: 90
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Hit"
+    sound: 0
+    projectile: 0
   - skillName: "Crushing Blow"
     description: "A devastating hit on one target."
     mpCost: 8
@@ -5393,6 +5465,9 @@ MonoBehaviour:
     power: 170
     magical: 0
     animatorTrigger: "Attack"
+    vfx: "Explosion"
+    sound: 0
+    projectile: 0
   skillChance: 0.4
   targetWeakestChance: 0.5
   visual: {fileID: 1175}
@@ -5619,6 +5694,9 @@ MonoBehaviour:
   defense: 6
   magic: 16
   speed: 12
+  attackVfx: "Hit"
+  attackSound: 1
+  attackProjectile: 0
   skills:
   - skillName: "Mend"
     description: "Heals one ally."
@@ -5628,6 +5706,9 @@ MonoBehaviour:
     power: 150
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Heal"
+    sound: 4
+    projectile: 0
   - skillName: "Smite"
     description: "Holy damage to one target."
     mpCost: 4
@@ -5636,6 +5717,9 @@ MonoBehaviour:
     power: 120
     magical: 1
     animatorTrigger: "Cast"
+    vfx: "Holy"
+    sound: 3
+    projectile: 0
   skillChance: 0.6
   targetWeakestChance: 0.3
   visual: {fileID: 1182}
@@ -5820,6 +5904,7 @@ GameObject:
   - component: {fileID: 1189}
   - component: {fileID: 1190}
   - component: {fileID: 1588}
+  - component: {fileID: 1589}
   m_Layer: 5
   m_Name: Battle Canvas
   m_TagString: Untagged
@@ -6005,6 +6090,22 @@ MonoBehaviour:
   popupTemplate: {fileID: 1579}
   popupRise: 70
   popupDuration: 0.9
+--- !u!114 &1589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99e45d649380c66e71e3b958a146e7e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  contrastTop: {r: 0, g: 0, b: 0, a: 1}
+  contrastBottom: {r: 0.04, g: 0.04, b: 0.08, a: 1}
+  contrastBorder: {r: 1, g: 1, b: 1, a: 1}
+  largeTextScale: 1.15
 --- !u!1 &1191
 GameObject:
   m_ObjectHideFlags: 0
@@ -13728,7 +13829,7 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &1589
+--- !u!1 &1590
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13736,10 +13837,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1590}
   - component: {fileID: 1591}
   - component: {fileID: 1592}
   - component: {fileID: 1593}
+  - component: {fileID: 1594}
   m_Layer: 5
   m_Name: Fader Canvas
   m_TagString: Untagged
@@ -13747,19 +13848,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &1590
+--- !u!224 &1591
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1589}
+  m_GameObject: {fileID: 1590}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1595}
+  - {fileID: 1596}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -13767,13 +13868,13 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!223 &1591
+--- !u!223 &1592
 Canvas:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1589}
+  m_GameObject: {fileID: 1590}
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 0
@@ -13790,13 +13891,13 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 100
   m_TargetDisplay: 0
---- !u!114 &1592
+--- !u!114 &1593
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1589}
+  m_GameObject: {fileID: 1590}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
@@ -13813,13 +13914,13 @@ MonoBehaviour:
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
   m_PresetInfoIsWorld: 0
---- !u!114 &1593
+--- !u!114 &1594
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1589}
+  m_GameObject: {fileID: 1590}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
@@ -13830,7 +13931,7 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!1 &1594
+--- !u!1 &1595
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13838,10 +13939,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1595}
   - component: {fileID: 1596}
   - component: {fileID: 1597}
   - component: {fileID: 1598}
+  - component: {fileID: 1599}
   m_Layer: 5
   m_Name: Screen Fade
   m_TagString: Untagged
@@ -13849,40 +13950,40 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &1595
+--- !u!224 &1596
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594}
+  m_GameObject: {fileID: 1595}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1590}
+  m_Father: {fileID: 1591}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &1596
+--- !u!222 &1597
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594}
+  m_GameObject: {fileID: 1595}
   m_CullTransparentMesh: 1
---- !u!114 &1597
+--- !u!114 &1598
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594}
+  m_GameObject: {fileID: 1595}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
@@ -13906,25 +14007,25 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &1598
+--- !u!114 &1599
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594}
+  m_GameObject: {fileID: 1595}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b1181d995994b56dc4eeddad2199b99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fadeImage: {fileID: 1597}
+  fadeImage: {fileID: 1598}
   fadeDuration: 0.6
   fadeInOnStart: 1
   flashCount: 3
   flashTime: 0.06
   flashColor: {r: 1, g: 1, b: 1, a: 0.85}
---- !u!1 &1599
+--- !u!1 &1600
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13932,9 +14033,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1600}
   - component: {fileID: 1601}
   - component: {fileID: 1602}
+  - component: {fileID: 1603}
   m_Layer: 0
   m_Name: EventSystem
   m_TagString: Untagged
@@ -13942,13 +14043,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1600
+--- !u!4 &1601
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1599}
+  m_GameObject: {fileID: 1600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -13957,13 +14058,13 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1601
+--- !u!114 &1602
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1599}
+  m_GameObject: {fileID: 1600}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
@@ -13972,19 +14073,19 @@ MonoBehaviour:
   m_FirstSelected: {fileID: 0}
   m_sendNavigationEvents: 1
   m_DragThreshold: 10
---- !u!114 &1602
+--- !u!114 &1603
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1599}
+  m_GameObject: {fileID: 1600}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bf596beb1a26bee37676512ad65a03ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &1603
+--- !u!1 &1604
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13992,8 +14093,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1604}
   - component: {fileID: 1605}
+  - component: {fileID: 1606}
   m_Layer: 0
   m_Name: Game Audio
   m_TagString: Untagged
@@ -14001,13 +14102,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1604
+--- !u!4 &1605
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1603}
+  m_GameObject: {fileID: 1604}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -14016,33 +14117,46 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1605
+--- !u!114 &1606
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1603}
+  m_GameObject: {fileID: 1604}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 031da7b55a3b419dce033a51bdf9352f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   music: {fileID: 0}
-  musicVolume: 0.5
-  sfxVolume: 0.8
-  menuMove: {fileID: 0}
-  menuConfirm: {fileID: 0}
-  menuCancel: {fileID: 0}
-  attackHit: {fileID: 0}
-  criticalHit: {fileID: 0}
-  magicCast: {fileID: 0}
-  heal: {fileID: 0}
-  enemyDefeated: {fileID: 0}
-  victory: {fileID: 0}
-  defeat: {fileID: 0}
-  encounter: {fileID: 0}
---- !u!1 &1606
+  musicVolume: 0.6
+  sfxVolume: 0.9
+  menuMove: {fileID: 8300000, guid: 59270d470fa7a785152df74c81657047, type: 3}
+  menuConfirm: {fileID: 8300000, guid: 4c1ecf96732ddebee161e1b561099090, type: 3}
+  menuCancel: {fileID: 8300000, guid: c882d28dafee6b6d7d70ad3d72a8edb8, type: 3}
+  menuError: {fileID: 8300000, guid: f5e34da74de8b4990631b333e494a676, type: 3}
+  menuOpen: {fileID: 8300000, guid: 50df640661c545b6734659c18765107a, type: 3}
+  menuClose: {fileID: 8300000, guid: 468c01114df7265190bf99efdd264f1d, type: 3}
+  save: {fileID: 8300000, guid: 5ac40a6d42051a050b3cb088e1821b60, type: 3}
+  footsteps:
+  - {fileID: 8300000, guid: 664cd536f473636120ba7298f1e685ec, type: 3}
+  - {fileID: 8300000, guid: 3bfa7707107695590759c7b93a493e61, type: 3}
+  footstepVolume: 0.45
+  encounter: {fileID: 8300000, guid: 9e3a13c16bd1b6c479017d9fed19b4ce, type: 3}
+  attackHit: {fileID: 8300000, guid: ca35559f4538496a56e6f028ed29d47d, type: 3}
+  criticalHit: {fileID: 8300000, guid: 83a1ca2e5ca48acf1daa5a3232c92d88, type: 3}
+  arrowShot: {fileID: 8300000, guid: bd301de32616b3eade4c281e917c2cd0, type: 3}
+  magicCast: {fileID: 8300000, guid: 96569fbaae399b613547c5ad6167fe35, type: 3}
+  magicHit: {fileID: 8300000, guid: 83174be97dfc61c2155b22df3421ebb6, type: 3}
+  heal: {fileID: 8300000, guid: 541c1a7ba36c8ef49131832730303774, type: 3}
+  itemUse: {fileID: 8300000, guid: 2cc03d4d98665a9ab01c173295ac41b1, type: 3}
+  defend: {fileID: 8300000, guid: ee19206b9c2e4da9a008268a428b4c3d, type: 3}
+  enemyDefeated: {fileID: 8300000, guid: b9b5feba8d405504b9b492064cd0facd, type: 3}
+  heroDown: {fileID: 8300000, guid: 2da056f88e9aa2ae16025c610d9218f9, type: 3}
+  victory: {fileID: 8300000, guid: 0b3788bec46c57b9d2305cd9c1e0ed61, type: 3}
+  defeat: {fileID: 8300000, guid: 98a295fd63edb1c3b9a17ff405effad9, type: 3}
+--- !u!1 &1607
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -14050,22 +14164,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1607}
   - component: {fileID: 1608}
+  - component: {fileID: 1609}
   m_Layer: 0
-  m_Name: Battle Manager
+  m_Name: Battle Effects
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1607
+--- !u!4 &1608
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606}
+  m_GameObject: {fileID: 1607}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -14074,19 +14188,203 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1608
+--- !u!114 &1609
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1606}
+  m_GameObject: {fileID: 1607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a965c48d42b4614fc3be69557555d8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effects:
+  - name: "Hit"
+    frames:
+    - {fileID: 210412685937366649, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 353925954310977397, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 863194186967470662, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 60762773288971109, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 730632461865179969, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 1010921106889544480, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 564707966827326728, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    - {fileID: 385570766128579500, guid: 3c39c1f5918e42343b53e49dccf09878, type: 3}
+    fps: 16
+    scale: 1.5
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Crit"
+    frames:
+    - {fileID: 477859051083915508, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 253383394420075484, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 703055348817659730, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 111892997452806860, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 276393017818939453, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 706895157376172589, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 86001238474364696, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    - {fileID: 990163629848707584, guid: 62a5d901ae47ab047a47f85b460652ee, type: 3}
+    fps: 16
+    scale: 0.6
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Fire"
+    frames:
+    - {fileID: 297109558426761221, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 1050470356809851933, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 513624855433468175, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 350735746570210916, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 465676782748088954, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 68662840127980851, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 902776249973045589, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 922395779435075673, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 485531063520290317, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 840343480854637485, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 16612989520981393, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    - {fileID: 169845034262964189, guid: 5ec8813e4082a3b48bae7582c06c7b38, type: 3}
+    fps: 14
+    scale: 1.8
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Ice"
+    frames:
+    - {fileID: 238922419555015127, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 1011731698363023872, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 672046880133043606, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 360948577960850800, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 813651282150931517, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 1004174376463415749, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 545304726973228439, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 1046825905680988088, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    - {fileID: 938381548147554408, guid: 174748154cf60fe429231dafa060433d, type: 3}
+    fps: 14
+    scale: 0.7
+    tint: {r: 0.55, g: 0.9, b: 1, a: 1}
+  - name: "Holy"
+    frames:
+    - {fileID: 470479009894605112, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 829175541993437967, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 878630121377105727, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 565761521284563411, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 739239248325763271, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 181710398332171658, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 413086275297213342, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 1121513929707235009, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 308905685074432629, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 113722557670558899, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    fps: 14
+    scale: 0.7
+    tint: {r: 1, g: 1, b: 0.65, a: 1}
+  - name: "Heal"
+    frames:
+    - {fileID: 538090431501593525, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 715574175006601079, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 234202603609812604, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 415364091750470012, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 647821173251811351, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 385086032993502623, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 594755520437528886, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 322745335701720044, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 246792116386651963, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 252626685501823492, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 377469233227020895, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    fps: 16
+    scale: 1.8
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Mana"
+    frames:
+    - {fileID: 538090431501593525, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 715574175006601079, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 234202603609812604, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 415364091750470012, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 647821173251811351, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 385086032993502623, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 594755520437528886, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 322745335701720044, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 246792116386651963, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 252626685501823492, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    - {fileID: 377469233227020895, guid: 323a3ddb75cbfa644bc648e6ea28a162, type: 3}
+    fps: 16
+    scale: 1.8
+    tint: {r: 0.55, g: 0.7, b: 1, a: 1}
+  - name: "Explosion"
+    frames:
+    - {fileID: 470479009894605112, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 829175541993437967, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 878630121377105727, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 565761521284563411, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 739239248325763271, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 181710398332171658, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 413086275297213342, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 1121513929707235009, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 308905685074432629, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    - {fileID: 113722557670558899, guid: 7ab2474f199d8ed42b1e9c686c603e3a, type: 3}
+    fps: 14
+    scale: 0.8
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Death"
+    frames:
+    - {fileID: 907795226260034520, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 947010006859197782, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 414005728330053451, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 309117970982016324, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 717665100126045360, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 671860153445657486, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 1104094716998405955, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 891256723425277994, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 332653583342407509, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    - {fileID: 715302378889296393, guid: 6a0720689363ad249a1d6f2aeb8fac7e, type: 3}
+    fps: 12
+    scale: 2.6
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  arrowSprite: {fileID: 668134811697246453, guid: 34685c9ff9226084c91c8467261c5ba1, type: 3}
+  arrowScale: 1.4
+  arrowTime: 0.25
+  sortingOrder: 500
+--- !u!1 &1610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1611}
+  - component: {fileID: 1612}
+  m_Layer: 0
+  m_Name: Battle Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5ec21f223f6353539fccfd22afa7d802, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ui: {fileID: 1588}
+  roster: {fileID: 11400000, guid: 3b2a7c2fb90e162ed7092e7fcc16c304, type: 2}
   party:
   - {fileID: 1114}
   - {fileID: 1121}
@@ -14096,7 +14394,10 @@ MonoBehaviour:
   - {fileID: 1133}
   - {fileID: 1135}
   overworldSceneName: Overworld
-  fader: {fileID: 1598}
+  fader: {fileID: 1599}
+  battleMusic: {fileID: 8300000, guid: 7af29c5ce892bd06be1d96231c0ff930, type: 3}
+  bossMusic: {fileID: 8300000, guid: 2839090c153839aaa7e2bd9b8a582fbf, type: 3}
+  bossEncounterIndex: 2
   items:
   - itemName: "Potion"
     description: "Restores 60 HP to one ally."
@@ -14104,24 +14405,32 @@ MonoBehaviour:
     effect: 1
     target: 2
     amount: 60
+    vfx: "Heal"
+    sound: 5
   - itemName: "Ether"
     description: "Restores 25 MP to one ally."
     count: 2
     effect: 3
     target: 2
     amount: 25
+    vfx: "Mana"
+    sound: 5
   - itemName: "Phoenix Down"
     description: "Revives a fallen ally with 50% HP."
     count: 1
     effect: 2
     target: 2
     amount: 50
+    vfx: "Heal"
+    sound: 5
   - itemName: "Bomb Fragment"
     description: "Deals 40 damage to all enemies."
     count: 2
     effect: 0
     target: 1
     amount: 40
+    vfx: "Explosion"
+    sound: 5
   damageVariance: 0.1
   critChance: 0.08
   critMultiplier: 1.75
@@ -14144,7 +14453,8 @@ SceneRoots:
   - {fileID: 1107}
   - {fileID: 1130}
   - {fileID: 1187}
-  - {fileID: 1590}
-  - {fileID: 1600}
-  - {fileID: 1604}
-  - {fileID: 1607}
+  - {fileID: 1591}
+  - {fileID: 1601}
+  - {fileID: 1605}
+  - {fileID: 1608}
+  - {fileID: 1611}

@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// Shared data types for the battle system. Edit skills/items in the Inspector
-// on each BattleUnit (skills) and on the BattleManager (items).
+// Shared data types for the battle system. Hero skills and items live in the Party Roster
+// asset (Assets/FinalProject/Data); enemy skills are on each enemy's BattleUnit.
 
 public enum Team { Party, Enemy }
 
@@ -13,6 +13,9 @@ public enum SkillEffect { Damage, Heal, Revive, RestoreMP }
 public enum TargetType { SingleOpponent, AllOpponents, SingleAlly, AllAllies, Self }
 
 public enum ActionKind { Attack, Skill, Item, Defend }
+
+// Which sound plays when an action starts. Auto picks one from the action type.
+public enum BattleSound { Auto, Slash, Arrow, Magic, Heal, Item, None }
 
 [System.Serializable]
 public class BattleSkill
@@ -29,8 +32,15 @@ public class BattleSkill
     [Tooltip("Magical: uses the Magic stat and mostly ignores Defense.\nPhysical: uses Attack, can crit, and the user steps forward to strike.")]
     public bool magical = true;
 
-    [Tooltip("Animator trigger played on the user (only if their Animator has a trigger with this name).")]
+    [Tooltip("Animation clip / Animator trigger played on the user.")]
     public string animatorTrigger = "Cast";
+
+    [Header("Presentation")]
+    [Tooltip("Effect name from the Battle Effects object (Hit, Crit, Fire, Ice, Holy, Heal, Mana, Explosion).")]
+    public string vfx = "";
+    public BattleSound sound = BattleSound.Auto;
+    [Tooltip("Fire an arrow from the user to each target before the hit.")]
+    public bool projectile;
 }
 
 [System.Serializable]
@@ -44,6 +54,12 @@ public class BattleItem
 
     [Tooltip("Flat HP / MP / damage amount. For Revive: % of max HP restored.")]
     public int amount = 60;
+
+    [Header("Presentation")]
+    public string vfx = "Heal";
+    public BattleSound sound = BattleSound.Item;
+
+    public BattleItem Clone() => (BattleItem)MemberwiseClone();
 }
 
 // One chosen action for one turn (built by the menus or the enemy AI).

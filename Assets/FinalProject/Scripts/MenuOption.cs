@@ -38,7 +38,7 @@ public class MenuOption : MonoBehaviour, IPointerEnterHandler, ISelectHandler, I
         ui = GetComponentInParent<BattleUI>(true);
         button.onClick.AddListener(() =>
         {
-            if (!enabledOption) { GameAudio.Play(a => a.menuCancel); return; }
+            if (!enabledOption) { GameAudio.Play(a => a.menuError != null ? a.menuError : a.menuCancel); return; }
             GameAudio.Play(a => a.menuConfirm);
             if (onClick != null) onClick();
         });

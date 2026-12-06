@@ -12,6 +12,8 @@ public class BattleManager : MonoBehaviour
 
     [Header("Scene references")]
     public BattleUI ui;
+    [Tooltip("Hero stats, skills and items. Heroes in the scene get their stats from here when the battle starts.")]
+    public PartyRoster roster;
     [Tooltip("Heroes, in the order they appear in the party status window.")]
     public List<BattleUnit> party = new List<BattleUnit>();
     [Tooltip("Each encounter is a parent object whose child BattleUnits are the enemies. Fought top to bottom.")]
@@ -24,7 +26,13 @@ public class BattleManager : MonoBehaviour
     public string gameOverSceneName = "MainMenu";
     public ScreenFader fader;
 
-    [Header("Shared inventory")]
+    [Header("Music")]
+    public AudioClip battleMusic;
+    public AudioClip bossMusic;
+    [Tooltip("Encounter index that uses the boss music (-1 = none).")]
+    public int bossEncounterIndex = 2;
+
+    [Header("Shared inventory (replaced by the Party Roster's items if a roster is set)")]
     public List<BattleItem> items = new List<BattleItem>();
 
     [Header("Damage tuning")]
@@ -69,6 +77,13 @@ public class BattleManager : MonoBehaviour
         Instance = this;
         if (ui == null) ui = FindFirstObjectByType<BattleUI>();
 
+        if (roster != null)
+        {
+            for (int i = 0; i < party.Count && i < roster.heroes.Count; i++)
+                if (party[i] != null) party[i].ApplyHero(roster.heroes[i]);
+            items = new List<BattleItem>();
+            foreach (BattleItem item in roster.items) items.Add(item.Clone()); // copies, so the asset isn't changed
+        }
         foreach (BattleItem item in items) startingItemCounts.Add(item.count);
         if (fader == null) fader = FindFirstObjectByType<ScreenFader>();
 
@@ -127,6 +142,7 @@ public class BattleManager : MonoBehaviour
 
             if (!won)
             {
+                GameAudio.StopMusic();
                 GameAudio.Play(a => a.defeat);
                 ui.ShowMessage("The party has fallen...");
                 yield return ShowResultAndWait("Defeat", $"The party fell in battle {e + 1} of {encounters.Count}.", "Try Again");
@@ -135,6 +151,7 @@ public class BattleManager : MonoBehaviour
             }
 
             foreach (BattleUnit hero in party) if (hero != null && hero.IsAlive) hero.TryTrigger(hero.victoryTrigger);
+            GameAudio.StopMusic();
             GameAudio.Play(a => a.victory);
             ui.ShowMessage("Victory!");
 
@@ -236,6 +253,8 @@ public class BattleManager : MonoBehaviour
     void SetupEncounter(int index)
     {
         EncounterIndex = index;
+        AudioClip music = index == bossEncounterIndex && bossMusic != null ? bossMusic : battleMusic;
+        if (music != null) GameAudio.PlayMusic(music, true);
         Round = 0;
         for (int i = 0; i < encounters.Count; i++)
             if (encounters[i] != null) encounters[i].SetActive(i == index);
@@ -418,6 +437,7 @@ public class BattleManager : MonoBehaviour
             case ActionKind.Defend:
                 actor.isDefending = true;
                 actor.TryTrigger(actor.defendTrigger);
+                GameAudio.Play(x => x.defend);
                 ui.ShowMessage($"{actor.unitName} is defending.");
                 ui.SpawnPopup(actor, "Defend", ui.infoColor, false);
                 yield return actor.SmallHop();
@@ -427,7 +447,8 @@ public class BattleManager : MonoBehaviour
             case ActionKind.Attack:
                 ui.ShowMessage($"{actor.unitName} attacks!");
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, TargetType.SingleOpponent, SkillEffect.Damage),
-                    SkillEffect.Damage, 100, false, false, actor.attackTrigger);
+                    SkillEffect.Damage, 100, false, false, actor.attackTrigger,
+                    actor.attackVfx, actor.attackSound, actor.attackProjectile);
                 break;
 
             case ActionKind.Skill:
@@ -435,14 +456,16 @@ public class BattleManager : MonoBehaviour
                 ui.ShowMessage($"{actor.unitName}: {a.skill.skillName}");
                 ui.RefreshAll();
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.skill.target, a.skill.effect),
-                    a.skill.effect, a.skill.power, a.skill.magical, false, a.skill.animatorTrigger);
+                    a.skill.effect, a.skill.power, a.skill.magical, false, a.skill.animatorTrigger,
+                    a.skill.vfx, a.skill.sound, a.skill.projectile);
                 break;
 
             case ActionKind.Item:
                 a.item.count = Mathf.Max(0, a.item.count - 1);
                 ui.ShowMessage($"{actor.unitName} uses {a.item.itemName}.");
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.item.target, a.item.effect),
-                    a.item.effect, a.item.amount, true, true, actor.itemTrigger);
+                    a.item.effect, a.item.amount, true, true, actor.itemTrigger,
+                    a.item.vfx, a.item.sound, false);
                 break;
         }
     }
@@ -457,15 +480,33 @@ public class BattleManager : MonoBehaviour
         return kept;
     }
 
-    IEnumerator PerformEffect(BattleUnit actor, List<BattleUnit> targets, SkillEffect effect,
-                              int power, bool magical, bool flatAmount, string trigger)
+    static BattleSound ResolveSound(BattleSound sound, SkillEffect effect, bool magical, bool projectile)
     {
-        bool physical = effect == SkillEffect.Damage && !magical;
+        if (sound != BattleSound.Auto) return sound;
+        if (projectile) return BattleSound.Arrow;
+        if (effect != SkillEffect.Damage) return BattleSound.Heal;
+        return magical ? BattleSound.Magic : BattleSound.Slash;
+    }
+
+    IEnumerator PerformEffect(BattleUnit actor, List<BattleUnit> targets, SkillEffect effect,
+                              int power, bool magical, bool flatAmount, string trigger,
+                              string vfx, BattleSound sound, bool projectile)
+    {
+        bool melee = effect == SkillEffect.Damage && !magical && !projectile && !flatAmount;
         float dir = targets.Count > 0 ? Mathf.Sign(targets[0].transform.position.x - actor.transform.position.x) : 0f;
+        BattleSound resolved = ResolveSound(sound, effect, magical, projectile);
 
         actor.TryTrigger(trigger);
-        if (magical && effect == SkillEffect.Damage && !flatAmount) GameAudio.Play(a => a.magicCast);
-        if (physical) yield return actor.StepForward(dir);
+        if (resolved != BattleSound.Heal) GameAudio.PlayActionSound(resolved); // heal sound plays on impact
+        if (melee) yield return actor.StepForward(dir);
+        else if (projectile)
+        {
+            yield return new WaitForSeconds(0.25f); // draw the bow
+            Coroutine last = null;
+            foreach (BattleUnit t in targets)
+                last = StartCoroutine(BattleEffects.Arrow(actor.BodyCenter(), t.BodyCenter()));
+            if (last != null) yield return last;
+        }
         else yield return actor.SmallHop();
         yield return new WaitForSeconds(0.1f);
 
@@ -478,22 +519,23 @@ public class BattleManager : MonoBehaviour
                     bool crit;
                     int dmg = RollDamage(actor, t, power, magical, flatAmount, out crit);
                     t.ApplyDamage(dmg);
+                    string fx = string.IsNullOrEmpty(vfx) ? "Hit" : vfx;
+                    BattleEffects.Play(crit && fx == "Hit" ? "Crit" : fx, t.BodyCenter(), Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
                     ui.SpawnPopup(t, dmg.ToString(), crit ? ui.critColor : ui.damageColor, crit);
                     StartCoroutine(t.HitReaction());
-                    GameAudio.Play(a => crit ? (a.criticalHit != null ? a.criticalHit : a.attackHit) : a.attackHit);
-                    if (crit) StartCoroutine(ShakeCamera(cameraShakeOnCrit));
-                    if (!t.IsAlive)
-                    {
-                        t.OnKnockedOut();
-                        if (t.team == Team.Enemy) GameAudio.Play(a => a.enemyDefeated);
-                    }
+                    if (crit) GameAudio.Play(x => x.criticalHit != null ? x.criticalHit : x.attackHit);
+                    else if (magical || flatAmount) GameAudio.Play(x => x.magicHit != null ? x.magicHit : x.attackHit);
+                    else GameAudio.Play(x => x.attackHit);
+                    if (crit && GameSettings.screenShake) StartCoroutine(ShakeCamera(cameraShakeOnCrit));
+                    if (!t.IsAlive) KnockOut(t);
                     break;
                 }
                 case SkillEffect.Heal:
                 {
                     int amount = flatAmount ? power : ScaledAmount(actor.magic, power);
                     int healed = t.ApplyHeal(amount);
-                    GameAudio.Play(a => a.heal);
+                    BattleEffects.Play(string.IsNullOrEmpty(vfx) ? "Heal" : vfx, t.visual.position, Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
+                    GameAudio.Play(x => x.heal);
                     ui.SpawnPopup(t, healed.ToString(), ui.healColor, false);
                     break;
                 }
@@ -501,12 +543,15 @@ public class BattleManager : MonoBehaviour
                 {
                     int amount = flatAmount ? power : ScaledAmount(actor.magic, power);
                     int restored = t.ApplyMP(amount);
+                    BattleEffects.Play(string.IsNullOrEmpty(vfx) ? "Mana" : vfx, t.visual.position, Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
+                    GameAudio.Play(x => x.heal);
                     ui.SpawnPopup(t, restored + " MP", ui.mpColor, false);
                     break;
                 }
                 case SkillEffect.Revive:
                     t.Revive(power);
-                    GameAudio.Play(a => a.heal);
+                    BattleEffects.Play(string.IsNullOrEmpty(vfx) ? "Heal" : vfx, t.visual.position, Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
+                    GameAudio.Play(x => x.heal);
                     ui.SpawnPopup(t, "Revived", ui.healColor, false);
                     break;
             }
@@ -514,7 +559,23 @@ public class BattleManager : MonoBehaviour
 
         ui.RefreshAll();
         yield return new WaitForSeconds(0.35f);
-        if (physical) yield return actor.StepBack();
+        if (melee) yield return actor.StepBack();
+    }
+
+    // Death effect + sound.
+    void KnockOut(BattleUnit t)
+    {
+        t.OnKnockedOut();
+        if (t.team == Team.Enemy)
+        {
+            GameAudio.Play(x => x.enemyDefeated);
+            BattleEffects.Play("Death", t.visual.position + Vector3.up * 0.3f, Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
+        }
+        else
+        {
+            GameAudio.Play(x => x.heroDown != null ? x.heroDown : x.enemyDefeated);
+            ui.SpawnPopup(t, "KO", ui.koColor, true);
+        }
     }
 
     int ScaledAmount(int stat, int power)

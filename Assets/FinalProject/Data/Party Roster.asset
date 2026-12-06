@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 822e70df4479d6871559465de26c3533, type: 3}
+  m_Name: Party Roster
+  m_EditorClassIdentifier: 
+  heroes:
+  - heroName: "Knight"
+    role: "Knight"
+    idleFrames:
+    - {fileID: 44807108996375563, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 357149367125902458, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 139581886758385719, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 580832587177305894, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 751107894142403996, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 803883915367511909, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 124263194539322052, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 301412973706674081, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    maxHP: 160
+    maxMP: 20
+    attack: 22
+    defense: 14
+    magic: 6
+    speed: 9
+    attackVfx: "Hit"
+    attackSound: 1
+    attackProjectile: 0
+    skills:
+    - skillName: "Power Slash"
+      description: "A heavy two-handed blow to one enemy."
+      mpCost: 5
+      effect: 0
+      target: 0
+      power: 180
+      magical: 0
+      animatorTrigger: "Attack2"
+      vfx: "Crit"
+      sound: 1
+      projectile: 0
+    - skillName: "Cleave"
+      description: "A wide swing that hits every enemy."
+      mpCost: 8
+      effect: 0
+      target: 1
+      power: 80
+      magical: 0
+      animatorTrigger: "Attack"
+      vfx: "Hit"
+      sound: 1
+      projectile: 0
+  - heroName: "Archer"
+    role: "Archer"
+    idleFrames:
+    - {fileID: 105941059975306939, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    - {fileID: 633794606932810727, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    - {fileID: 390894264494149822, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    - {fileID: 953817191464993310, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    - {fileID: 588892501996685806, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    - {fileID: 453817520050777692, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
+    maxHP: 100
+    maxMP: 40
+    attack: 14
+    defense: 7
+    magic: 22
+    speed: 13
+    attackVfx: "Hit"
+    attackSound: 2
+    attackProjectile: 1
+    skills:
+    - skillName: "Fire Arrow"
+      description: "A blazing arrow at one enemy."
+      mpCost: 4
+      effect: 0
+      target: 0
+      power: 160
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Fire"
+      sound: 2
+      projectile: 1
+    - skillName: "Arrow Rain"
+      description: "A volley that hits all enemies."
+      mpCost: 9
+      effect: 0
+      target: 1
+      power: 105
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Hit"
+      sound: 2
+      projectile: 1
+    - skillName: "Piercing Shot"
+      description: "A powerful exploding shot at one enemy."
+      mpCost: 12
+      effect: 0
+      target: 0
+      power: 240
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Explosion"
+      sound: 2
+      projectile: 1
+  - heroName: "Cleric"
+    role: "White Mage"
+    idleFrames:
+    - {fileID: 975547514159260946, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    - {fileID: 368357660868584513, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    - {fileID: 565215368489122105, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    - {fileID: 754528880504787695, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    - {fileID: 752306540266595409, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    - {fileID: 259219668936173219, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
+    maxHP: 110
+    maxMP: 40
+    attack: 11
+    defense: 9
+    magic: 18
+    speed: 10
+    attackVfx: "Hit"
+    attackSound: 1
+    attackProjectile: 0
+    skills:
+    - skillName: "Cure"
+      description: "Restores HP to one ally."
+      mpCost: 4
+      effect: 1
+      target: 2
+      power: 220
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Heal"
+      sound: 4
+      projectile: 0
+    - skillName: "Cura"
+      description: "Restores HP to the whole party."
+      mpCost: 10
+      effect: 1
+      target: 3
+      power: 130
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Heal"
+      sound: 4
+      projectile: 0
+    - skillName: "Raise"
+      description: "Revives a fallen ally with 50% HP."
+      mpCost: 12
+      effect: 2
+      target: 2
+      power: 50
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Heal"
+      sound: 4
+      projectile: 0
+    - skillName: "Holy"
+      description: "Holy light damages one enemy."
+      mpCost: 6
+      effect: 0
+      target: 0
+      power: 140
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Holy"
+      sound: 3
+      projectile: 0
+  items:
+  - itemName: "Potion"
+    description: "Restores 60 HP to one ally."
+    count: 4
+    effect: 1
+    target: 2
+    amount: 60
+    vfx: "Heal"
+    sound: 5
+  - itemName: "Ether"
+    description: "Restores 25 MP to one ally."
+    count: 2
+    effect: 3
+    target: 2
+    amount: 25
+    vfx: "Mana"
+    sound: 5
+  - itemName: "Phoenix Down"
+    description: "Revives a fallen ally with 50% HP."
+    count: 1
+    effect: 2
+    target: 2
+    amount: 50
+    vfx: "Heal"
+    sound: 5
+  - itemName: "Bomb Fragment"
+    description: "Deals 40 damage to all enemies."
+    count: 2
+    effect: 0
+    target: 1
+    amount: 40
+    vfx: "Explosion"
+    sound: 5

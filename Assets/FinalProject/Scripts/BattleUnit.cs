@@ -22,7 +22,14 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     public int magic = 10;
     public int speed = 10;
 
-    [Header("Magic / Skills")]
+    [Header("Basic attack presentation")]
+    [Tooltip("Effect played on the target (see Battle Effects).")]
+    public string attackVfx = "Hit";
+    public BattleSound attackSound = BattleSound.Slash;
+    [Tooltip("Ranged: fire an arrow instead of stepping forward.")]
+    public bool attackProjectile;
+
+    [Header("Magic / Skills (heroes get theirs from the Party Roster)")]
     public List<BattleSkill> skills = new List<BattleSkill>();
 
     [Header("Enemy AI (ignored for heroes)")]
@@ -284,6 +291,24 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
             return new Vector3(b.center.x, b.max.y, 0f);
         }
         return visual.position + Vector3.up;
+    }
+
+    // Middle of the body in world space (effects and arrows aim here).
+    public Vector3 BodyCenter()
+    {
+        CacheVisuals();
+        return visual.position + Vector3.up * (bodySize.y * 0.5f * Mathf.Abs(visual.lossyScale.y));
+    }
+
+    // Copies a hero's stats/skills from the Party Roster.
+    public void ApplyHero(HeroData h)
+    {
+        if (h == null) return;
+        unitName = h.heroName;
+        maxHP = h.maxHP; maxMP = h.maxMP;
+        attack = h.attack; defense = h.defense; magic = h.magic; speed = h.speed;
+        attackVfx = h.attackVfx; attackSound = h.attackSound; attackProjectile = h.attackProjectile;
+        skills = new List<BattleSkill>(h.skills);
     }
 
     // Left-middle of the sprite in world space (the targeting hand points here).

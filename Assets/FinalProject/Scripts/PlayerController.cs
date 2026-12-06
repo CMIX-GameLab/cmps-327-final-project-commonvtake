@@ -13,12 +13,16 @@ public class PlayerController : MonoBehaviour
     public string idleClip = "Idle";
     public string runClip = "Run";
 
+    [Header("Footsteps")]
+    public float footstepInterval = 0.32f;
+
     [Header("Feet collider (local units)")]
     public Vector2 colliderSize = new Vector2(0.7f, 0.35f);
     public Vector2 colliderOffset = new Vector2(0f, 0.18f);
 
     Rigidbody2D body;
     Vector2 input;
+    float footstepTimer;
 
     void Awake()
     {
@@ -48,6 +52,12 @@ public class PlayerController : MonoBehaviour
 
         bool moving = input.sqrMagnitude > 0.01f;
         if (animator != null) animator.Play(moving ? runClip : idleClip);
+        if (moving)
+        {
+            footstepTimer -= Time.deltaTime;
+            if (footstepTimer <= 0f) { GameAudio.PlayFootstep(); footstepTimer = footstepInterval; }
+        }
+        else footstepTimer = 0.05f;
         if (spriteRenderer != null && Mathf.Abs(input.x) > 0.01f) spriteRenderer.flipX = input.x < 0f;
     }
 
@@ -63,28 +73,10 @@ public class PlayerController : MonoBehaviour
         if (body != null) body.linearVelocity = Vector2.zero;
     }
 
+    // Keys come from Settings > Keybinds (arrow keys and the gamepad always work too).
     static Vector2 ReadInput()
     {
-        Vector2 v = Vector2.zero;
-#if ENABLE_INPUT_SYSTEM
-        var k = UnityEngine.InputSystem.Keyboard.current;
-        if (k != null)
-        {
-            if (k.aKey.isPressed || k.leftArrowKey.isPressed) v.x -= 1f;
-            if (k.dKey.isPressed || k.rightArrowKey.isPressed) v.x += 1f;
-            if (k.sKey.isPressed || k.downArrowKey.isPressed) v.y -= 1f;
-            if (k.wKey.isPressed || k.upArrowKey.isPressed) v.y += 1f;
-        }
-        var g = UnityEngine.InputSystem.Gamepad.current;
-        if (g != null)
-        {
-            Vector2 stick = g.leftStick.ReadValue();
-            if (stick.sqrMagnitude > 0.04f) v = stick;
-        }
-#else
-        v = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
-#endif
-        return v;
+        return GameInput.Move();
     }
 
     void OnDrawGizmosSelected()

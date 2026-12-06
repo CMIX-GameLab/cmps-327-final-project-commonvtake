@@ -67,7 +67,9 @@ public class ScreenFader : MonoBehaviour
     // White flashes, then fade to black.
     public IEnumerator BattleTransition()
     {
-        for (int i = 0; i < flashCount; i++)
+        GameSettings.Load();
+        int flashes = GameSettings.flashingEffects ? flashCount : 0; // Settings > Flashing Effects
+        for (int i = 0; i < flashes; i++)
         {
             SetColor(flashColor, flashColor.a);
             yield return new WaitForSecondsRealtime(flashTime);

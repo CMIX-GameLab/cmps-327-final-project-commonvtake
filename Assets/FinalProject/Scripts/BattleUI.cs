@@ -158,7 +158,8 @@ public class BattleUI : MonoBehaviour
 
         if (menuCursor != null)
         {
-            bool show = menuOpen && sel != null && sel.activeInHierarchy && sel.GetComponent<MenuOption>() != null;
+            // While picking a target only the hand over the target shows (no second pointer on the list).
+            bool show = menuOpen && !targeting && sel != null && sel.activeInHierarchy && sel.GetComponent<MenuOption>() != null;
             menuCursor.gameObject.SetActive(show);
             if (show)
             {
@@ -176,7 +177,8 @@ public class BattleUI : MonoBehaviour
                 targetCursor.SetAsLastSibling();
                 Vector3 p = Camera.main.WorldToScreenPoint(hoveredTarget.CursorPoint());
                 float w = targetCursor.rect.width * targetCursor.lossyScale.x;
-                targetCursor.position = new Vector3(p.x - w * 0.5f, p.y, 0f);
+                float bob = Mathf.Sin(Time.unscaledTime * 8f) * 6f * targetCursor.lossyScale.x;
+                targetCursor.position = new Vector3(p.x - w * 0.5f - 8f * targetCursor.lossyScale.x + bob, p.y, 0f);
             }
         }
     }
@@ -274,6 +276,11 @@ public class BattleUI : MonoBehaviour
             if (row.mpText != null) row.mpText.text = $"{hero.currentMP}/ {hero.maxMP}";
             SetFill(row.hpFill, hpFrac);
             SetFill(row.mpFill, mpFrac);
+            if (row.mpFill != null)
+            {
+                Image mpImg = row.mpFill.GetComponent<Image>();
+                if (mpImg != null) mpImg.color = GameSettings.colorblindMode ? new Color(1f, 0.6f, 0.15f) : new Color(0.4f, 0.9f, 0.55f);
+            }
 
             if (row.highlight != null) row.highlight.enabled = hero == manager.ActiveUnit;
             if (row.portrait != null)
@@ -508,6 +515,13 @@ public class BattleUI : MonoBehaviour
     public void SpawnPopup(BattleUnit unit, string text, Color color, bool big)
     {
         if (popupTemplate == null || unit == null || Camera.main == null) return;
+        if (GameSettings.colorblindMode)
+        {
+            // Blue / orange palette instead of green / red / yellow.
+            if (color == healColor) color = new Color(0.45f, 0.75f, 1f);
+            else if (color == critColor) color = new Color(1f, 0.6f, 0.1f);
+            else if (color == mpColor) color = new Color(0.8f, 0.6f, 1f);
+        }
         Text p = Instantiate(popupTemplate, popupTemplate.transform.parent);
         p.gameObject.SetActive(true);
         p.transform.SetAsLastSibling();
