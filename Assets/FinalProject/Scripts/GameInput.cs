@@ -5,15 +5,15 @@ using UnityEngine.InputSystem.Controls;
 #endif
 
 // Actions the player can rebind in Settings > Keybinds.
-public enum GameAction { MoveUp, MoveDown, MoveLeft, MoveRight, Confirm, Cancel, Menu, Quest }
+public enum GameAction { MoveUp, MoveDown, MoveLeft, MoveRight, Confirm, Cancel, Menu, Quest, Sprint }
 
 // Keyboard bindings for the whole game, saved in PlayerPrefs.
 // Arrow keys, Enter, Esc, the mouse and a gamepad ALWAYS work as well,
 // so a bad rebind can never lock the player out of the menus.
 public static class GameInput
 {
-    public static readonly string[] ActionNames = { "Move Up", "Move Down", "Move Left", "Move Right", "Confirm", "Cancel / Back", "Field Menu", "Quest Log" };
-    static readonly string[] Defaults = { "W", "S", "A", "D", "Space", "Backspace", "M", "Tab" };
+    public static readonly string[] ActionNames = { "Move Up", "Move Down", "Move Left", "Move Right", "Confirm", "Cancel / Back", "Field Menu", "Quest Log", "Sprint (hold)" };
+    static readonly string[] Defaults = { "W", "S", "A", "D", "Space", "Backspace", "M", "Tab", "LeftShift" };
     const int BindVersion = 2; // 2: Tab became Quest Log, Field Menu moved to M
 
     // Raised when a binding changes (menus refresh, the UI input is rebuilt).
@@ -150,6 +150,14 @@ public static class GameInput
         return Pressed(GameAction.Menu) || (g != null && g.startButton.wasPressedThisFrame);
     }
 
+    // Hold to run on the field: the Sprint key, or gamepad B (Circle) / either trigger.
+    public static bool SprintHeld()
+    {
+        Gamepad g = Gamepad.current;
+        return Held(GameAction.Sprint) ||
+               (g != null && (g.buttonEast.isPressed || g.leftTrigger.ReadValue() > 0.5f || g.rightTrigger.ReadValue() > 0.5f));
+    }
+
     // Show / hide the quest tracker: the Quest Log key or gamepad Select (View / Share).
     public static bool QuestPressed()
     {
@@ -214,13 +222,14 @@ public static class GameInput
     }
 #else
     // Old Input Manager fallback: fixed keys, no rebinding.
-    static readonly KeyCode[] Fixed = { KeyCode.W, KeyCode.S, KeyCode.A, KeyCode.D, KeyCode.Space, KeyCode.Backspace, KeyCode.M, KeyCode.Tab };
+    static readonly KeyCode[] Fixed = { KeyCode.W, KeyCode.S, KeyCode.A, KeyCode.D, KeyCode.Space, KeyCode.Backspace, KeyCode.M, KeyCode.Tab, KeyCode.LeftShift };
     public static string KeyName(GameAction a) => Fixed[(int)a].ToString();
     public static string Path(GameAction a) => "";
     public static Vector2 Move() => Vector2.ClampMagnitude(new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")), 1f);
     public static bool OpenMenuPressed() => Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.M);
     public static bool CloseMenuPressed() => Input.GetKeyDown(KeyCode.M);
     public static bool QuestPressed() => Input.GetKeyDown(KeyCode.Tab);
+    public static bool SprintHeld() => Input.GetKey(KeyCode.LeftShift);
     public static bool ConfirmPressed() => Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return);
     public static bool SkipHeld() => Input.GetKey(KeyCode.Escape);
     public static bool UsingGamepad => false;
@@ -246,6 +255,6 @@ public static class GameInput
     // Text for the little controls bar on the field.
     public static string FieldHint()
     {
-        return $"Move: {MoveKeysName()} / Arrows    Talk: {KeyName(GameAction.Confirm)}    Quest: {KeyName(GameAction.Quest)}    Menu: {KeyName(GameAction.Menu)} / Esc";
+        return $"Move: {MoveKeysName()} / Arrows    Run: {KeyName(GameAction.Sprint)}    Talk: {KeyName(GameAction.Confirm)}    Quest: {KeyName(GameAction.Quest)}    Menu: {KeyName(GameAction.Menu)} / Esc";
     }
 }

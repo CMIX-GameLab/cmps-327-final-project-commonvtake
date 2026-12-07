@@ -380,6 +380,7 @@ public class BattleUI : MonoBehaviour
         if (candidates.Count == 0) { cancel(); return; }
 
         OpenList("Target");
+        PlaceListWindow(candidates[0].team == Team.Enemy);
         targeting = true;
         targetCandidates = candidates;
         onTargetsPicked = picked;
@@ -412,9 +413,37 @@ public class BattleUI : MonoBehaviour
         SelectFirstListOption();
     }
 
+    // The list window normally sits over the left (enemy) side. While picking an enemy it moves to the
+    // right side, so it never covers the enemy the hand cursor is pointing at.
+    Vector2 listHomeAnchorMin, listHomeAnchorMax, listHomePivot, listHomePos;
+    bool listHomeSaved;
+
+    void PlaceListWindow(bool rightSide)
+    {
+        RectTransform r = listWindow != null ? listWindow.transform as RectTransform : null;
+        if (r == null) return;
+        if (!listHomeSaved)
+        {
+            listHomeAnchorMin = r.anchorMin; listHomeAnchorMax = r.anchorMax; listHomePivot = r.pivot; listHomePos = r.anchoredPosition;
+            listHomeSaved = true;
+        }
+        if (rightSide)
+        {
+            r.anchorMin = new Vector2(1f, listHomeAnchorMin.y);
+            r.anchorMax = new Vector2(1f, listHomeAnchorMax.y);
+            r.pivot = new Vector2(1f, listHomePivot.y);
+            r.anchoredPosition = new Vector2(-Mathf.Abs(listHomePos.x), listHomePos.y);
+        }
+        else
+        {
+            r.anchorMin = listHomeAnchorMin; r.anchorMax = listHomeAnchorMax; r.pivot = listHomePivot; r.anchoredPosition = listHomePos;
+        }
+    }
+
     void OpenList(string title)
     {
         commandWindow.SetActive(false);
+        PlaceListWindow(false);
         listWindow.SetActive(true);
         if (listTitle != null) listTitle.text = title;
         targeting = false;

@@ -147,6 +147,7 @@ public class OverworldManager : MonoBehaviour
         CurrentRoom = room;
         if (room == null) return;
         GameSession.currentRoom = room.roomName;
+        QuestGuide.Ping();
         if (cameraFollow != null)
         {
             cameraFollow.SetBounds(room.boundsMin, room.boundsMax);

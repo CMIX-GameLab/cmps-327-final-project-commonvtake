@@ -7,6 +7,8 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour
 {
     public float moveSpeed = 4f;
+    [Tooltip("Speed multiplier while the Sprint key (default Left Shift, gamepad B / triggers) is held.")]
+    public float sprintMultiplier = 1.75f;
     public bool canMove = true;
 
     [Header("Visuals")]
@@ -14,6 +16,8 @@ public class PlayerController : MonoBehaviour
     public SpriteAnimator animator;
     public string idlePrefix = "Idle";
     public string walkPrefix = "Walk";
+    [Tooltip("Clip prefix used while sprinting (falls back to the walk clips if missing).")]
+    public string runPrefix = "Run";
 
     [Header("Footsteps")]
     public float footstepInterval = 0.34f;
@@ -33,6 +37,9 @@ public class PlayerController : MonoBehaviour
     float footstepTimer;
     float hurtTimer;
     Interactable focus;
+    bool sprinting;
+
+    public bool IsSprinting => sprinting;
 
     public Vector2 FacingDir => facing;
 
@@ -68,12 +75,18 @@ public class PlayerController : MonoBehaviour
         if (input.sqrMagnitude > 1f) input.Normalize();
 
         bool moving = input.sqrMagnitude > 0.01f;
+        sprinting = moving && GameInput.SprintHeld();
         if (moving) facing = Facing.Snap(input);
-        if (animator != null) animator.Play((moving ? walkPrefix : idlePrefix) + "_" + Facing.Name(facing));
+        if (animator != null)
+        {
+            string dir = "_" + Facing.Name(facing);
+            if (!moving) animator.Play(idlePrefix + dir);
+            else if (!sprinting || !animator.Play(runPrefix + dir)) animator.Play(walkPrefix + dir);
+        }
         if (moving)
         {
             footstepTimer -= Time.deltaTime;
-            if (footstepTimer <= 0f) { GameAudio.PlayFootstep(); footstepTimer = footstepInterval; }
+            if (footstepTimer <= 0f) { GameAudio.PlayFootstep(); footstepTimer = footstepInterval * (sprinting ? 0.62f : 1f); }
         }
         else footstepTimer = 0.05f;
 
@@ -122,7 +135,7 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        body.linearVelocity = input * moveSpeed + push;
+        body.linearVelocity = input * moveSpeed * (sprinting ? sprintMultiplier : 1f) + push;
     }
 
     public void Face(Vector2 dir)

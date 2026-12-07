@@ -81,6 +81,7 @@ public class QuestLog : MonoBehaviour
             pinned = !TrackerVisible;
             popTimer = 0f;
             controlsTimer = 0f;
+            if (pinned) QuestGuide.Ping();
             GameAudio.Play(a => pinned ? a.menuOpen : a.menuClose);
         }
         if (popTimer > 0f) popTimer -= Time.unscaledDeltaTime;

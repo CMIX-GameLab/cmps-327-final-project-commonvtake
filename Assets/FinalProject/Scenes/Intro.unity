@@ -8284,7 +8284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 031da7b55a3b419dce033a51bdf9352f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  music: {fileID: 8300000, guid: 9934dffee236c8d343969bc054d85f70, type: 3}
+  music: {fileID: 8300000, guid: 2839090c153839aaa7e2bd9b8a582fbf, type: 3}
   musicVolume: 0.7
   sfxVolume: 0.9
   menuMove: {fileID: 8300000, guid: 59270d470fa7a785152df74c81657047, type: 3}
@@ -8295,10 +8295,10 @@ MonoBehaviour:
   menuClose: {fileID: 8300000, guid: 468c01114df7265190bf99efdd264f1d, type: 3}
   save: {fileID: 8300000, guid: 5ac40a6d42051a050b3cb088e1821b60, type: 3}
   footsteps:
-  - {fileID: 8300000, guid: 664cd536f473636120ba7298f1e685ec, type: 3}
-  - {fileID: 8300000, guid: 3bfa7707107695590759c7b93a493e61, type: 3}
+  - {fileID: 8300000, guid: 1b21e8aec31037de799ea50699bba628, type: 3}
+  - {fileID: 8300000, guid: e87860d332e37de21c5092bc444df58c, type: 3}
   footstepVolume: 0.45
-  encounter: {fileID: 8300000, guid: 9e3a13c16bd1b6c479017d9fed19b4ce, type: 3}
+  encounter: {fileID: 8300000, guid: 83a1ca2e5ca48acf1daa5a3232c92d88, type: 3}
   attackHit: {fileID: 8300000, guid: ca35559f4538496a56e6f028ed29d47d, type: 3}
   criticalHit: {fileID: 8300000, guid: 83a1ca2e5ca48acf1daa5a3232c92d88, type: 3}
   arrowShot: {fileID: 8300000, guid: bd301de32616b3eade4c281e917c2cd0, type: 3}

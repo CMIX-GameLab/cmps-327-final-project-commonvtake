@@ -263,6 +263,15 @@ public class BattleManager : MonoBehaviour
         if (encounters[index] != null)
             Enemies.AddRange(encounters[index].GetComponentsInChildren<BattleUnit>(true));
 
+        // Random encounters pick a different group from their pool every battle.
+        RandomEncounter random = encounters[index] != null ? encounters[index].GetComponent<RandomEncounter>() : null;
+        if (random != null)
+        {
+            List<BattleUnit> chosen = random.Pick(new List<BattleUnit>(Enemies));
+            Enemies.Clear();
+            Enemies.AddRange(chosen);
+        }
+
         foreach (BattleUnit enemy in Enemies)
         {
             enemy.team = Team.Enemy;
