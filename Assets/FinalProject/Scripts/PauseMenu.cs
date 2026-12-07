@@ -3,7 +3,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // Field menu: Resume, Party, Items, Save Game, Settings, Quit to Title.
-// Opens with the Field Menu key (Settings > Keybinds, default Tab), Esc or gamepad Start.
+// Opens with the Field Menu key (Settings > Keybinds, default M), Esc or gamepad Start.
 // Esc / Cancel goes back one step; the Field Menu key or Start closes the whole menu.
 public class PauseMenu : MonoBehaviour
 {
@@ -67,8 +67,9 @@ public class PauseMenu : MonoBehaviour
         if (!IsOpen)
         {
             if (!GameInput.OpenMenuPressed()) return;
+            if (DialogueBox.IsOpen) return;
             OverworldManager m = OverworldManager.Instance;
-            if (m != null && m.IsTransitioning) return;
+            if (m != null && (m.IsTransitioning || m.IsBusy)) return;
             Open();
         }
         else if (GameInput.CloseMenuPressed())
@@ -165,7 +166,7 @@ public class PauseMenu : MonoBehaviour
     void SaveTo(int slot)
     {
         OverworldManager m = OverworldManager.Instance;
-        if (m != null && m.player != null) GameSession.playerPosition = m.player.transform.position;
+        if (m != null) m.RememberPlayer();
         SaveSystem.Write(slot);
         GameAudio.Play(a => a.save);
         RefreshSlots();
@@ -186,6 +187,7 @@ public class PauseMenu : MonoBehaviour
         if (!IsOpen || Time.frameCount == lastToggleFrame) return; // same key press that opened it
         lastToggleFrame = Time.frameCount;
         IsOpen = false;
+        PlayerController.BlockInput();
         GameAudio.Play(a => a.menuClose);
         pauseWindow.SetActive(false);
         saveWindow.SetActive(false);

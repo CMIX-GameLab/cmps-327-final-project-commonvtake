@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// An enemy group on the field. Wanders near its spot, chases the player when close,
+// An enemy group in the catacombs. Wanders near its spot, chases the player when close,
 // and starts its battle (encounterIndex in the Battle scene's BattleManager) on contact.
 public class OverworldEnemy : MonoBehaviour
 {
@@ -19,8 +19,10 @@ public class OverworldEnemy : MonoBehaviour
     [Header("Visuals")]
     public SpriteRenderer spriteRenderer;
     public SpriteAnimator animator;
-    [Tooltip("Tiny Swords art faces right; tick if this sprite faces left by default.")]
+    [Tooltip("Only for art without direction clips: tick if the sprite faces left by default.")]
     public bool artFacesLeft = false;
+    [Tooltip("Tint (e.g. pale green for undead).")]
+    public Color tint = Color.white;
 
     [Header("Contact trigger (local units)")]
     public float triggerRadius = 0.6f;
@@ -32,6 +34,7 @@ public class OverworldEnemy : MonoBehaviour
     float waitTimer;
     Transform player;
     Vector2 velocity;
+    Vector2 facing = Vector2.down;
 
     void Awake()
     {
@@ -48,6 +51,7 @@ public class OverworldEnemy : MonoBehaviour
 
         if (spriteRenderer == null) spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         if (animator == null) animator = GetComponentInChildren<SpriteAnimator>();
+        if (spriteRenderer != null) spriteRenderer.color = tint;
     }
 
     void Start()
@@ -63,7 +67,7 @@ public class OverworldEnemy : MonoBehaviour
     {
         velocity = Vector2.zero;
         OverworldManager m = OverworldManager.Instance;
-        bool frozen = !canMove || (m != null && (m.IsTransitioning || m.InGracePeriod));
+        bool frozen = !canMove || (m != null && (m.IsTransitioning || m.InGracePeriod || m.IsBusy)) || DialogueBox.IsOpen;
 
         if (!frozen)
         {
@@ -88,9 +92,19 @@ public class OverworldEnemy : MonoBehaviour
         }
 
         bool moving = velocity.sqrMagnitude > 0.01f;
-        if (animator != null) animator.Play(moving ? "Run" : "Idle");
-        if (spriteRenderer != null && Mathf.Abs(velocity.x) > 0.01f)
-            spriteRenderer.flipX = artFacesLeft ? velocity.x > 0f : velocity.x < 0f;
+        if (moving) facing = velocity;
+        if (animator != null)
+        {
+            string dir = "_" + Facing.Name(facing);
+            if (animator.Has("Idle" + dir))
+                animator.Play((moving ? "Walk" : "Idle") + dir);
+            else
+            {
+                animator.Play(moving ? "Run" : "Idle");
+                if (spriteRenderer != null && Mathf.Abs(velocity.x) > 0.01f)
+                    spriteRenderer.flipX = artFacesLeft ? velocity.x > 0f : velocity.x < 0f;
+            }
+        }
     }
 
     void FixedUpdate()
@@ -104,8 +118,9 @@ public class OverworldEnemy : MonoBehaviour
     void TryStartBattle(Collider2D other)
     {
         if (other.GetComponentInParent<PlayerController>() == null) return;
+        if (DialogueBox.IsOpen) return;
         OverworldManager m = OverworldManager.Instance;
-        if (m != null && !m.InGracePeriod) m.StartBattle(this);
+        if (m != null && !m.InGracePeriod && !m.IsBusy) m.StartBattle(this);
     }
 
     void OnDrawGizmosSelected()

@@ -5,15 +5,16 @@ using UnityEngine.InputSystem.Controls;
 #endif
 
 // Actions the player can rebind in Settings > Keybinds.
-public enum GameAction { MoveUp, MoveDown, MoveLeft, MoveRight, Confirm, Cancel, Menu }
+public enum GameAction { MoveUp, MoveDown, MoveLeft, MoveRight, Confirm, Cancel, Menu, Quest }
 
 // Keyboard bindings for the whole game, saved in PlayerPrefs.
 // Arrow keys, Enter, Esc, the mouse and a gamepad ALWAYS work as well,
 // so a bad rebind can never lock the player out of the menus.
 public static class GameInput
 {
-    public static readonly string[] ActionNames = { "Move Up", "Move Down", "Move Left", "Move Right", "Confirm", "Cancel / Back", "Field Menu" };
-    static readonly string[] Defaults = { "W", "S", "A", "D", "Space", "Backspace", "Tab" };
+    public static readonly string[] ActionNames = { "Move Up", "Move Down", "Move Left", "Move Right", "Confirm", "Cancel / Back", "Field Menu", "Quest Log" };
+    static readonly string[] Defaults = { "W", "S", "A", "D", "Space", "Backspace", "M", "Tab" };
+    const int BindVersion = 2; // 2: Tab became Quest Log, Field Menu moved to M
 
     // Raised when a binding changes (menus refresh, the UI input is rebuilt).
     public static event System.Action Changed;
@@ -34,11 +35,26 @@ public static class GameInput
             if (!System.Enum.TryParse(saved, out k) || k == Key.None) System.Enum.TryParse(Defaults[i], out k);
             keys[i] = k;
         }
+
+        // Older saves had the Field Menu on Tab; Tab now shows the quest log.
+        if (PlayerPrefs.GetInt("bind.version", 1) < BindVersion)
+        {
+            int menu = (int)GameAction.Menu, quest = (int)GameAction.Quest;
+            if (keys[menu] == Key.Tab) System.Enum.TryParse(Defaults[menu], out keys[menu]);
+            for (int j = 0; j < keys.Length; j++)
+            {
+                if (j == quest || keys[j] != keys[quest]) continue;
+                Key d; System.Enum.TryParse(Defaults[j], out d);
+                keys[j] = System.Array.IndexOf(keys, d) < 0 ? d : Key.None;
+            }
+            Save();
+        }
     }
 
     static void Save()
     {
         for (int i = 0; i < keys.Length; i++) PlayerPrefs.SetString("bind." + (GameAction)i, keys[i].ToString());
+        PlayerPrefs.SetInt("bind.version", BindVersion);
         PlayerPrefs.Save();
     }
 
@@ -133,19 +149,88 @@ public static class GameInput
         Gamepad g = Gamepad.current;
         return Pressed(GameAction.Menu) || (g != null && g.startButton.wasPressedThisFrame);
     }
+
+    // Show / hide the quest tracker: the Quest Log key or gamepad Select (View / Share).
+    public static bool QuestPressed()
+    {
+        Gamepad g = Gamepad.current;
+        return Pressed(GameAction.Quest) || (g != null && g.selectButton.wasPressedThisFrame);
+    }
+
+    // Talk / open / advance dialogue: the Confirm key, Enter, or gamepad A (Cross).
+    public static bool ConfirmPressed()
+    {
+        Keyboard k = Keyboard.current;
+        Gamepad g = Gamepad.current;
+        return Pressed(GameAction.Confirm) || (k != null && (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame)) ||
+               (g != null && g.buttonSouth.wasPressedThisFrame);
+    }
+
+    // Skip a cutscene: hold Esc / the Cancel key, or gamepad Start / B.
+    public static bool SkipHeld()
+    {
+        Keyboard k = Keyboard.current;
+        Gamepad g = Gamepad.current;
+        return Held(GameAction.Cancel) || (k != null && k.escapeKey.isPressed) || (g != null && (g.startButton.isPressed || g.buttonEast.isPressed));
+    }
+
+    // ---------- Which device is the player using? (for button icons) ----------
+    static int lastDeviceFrame = -1;
+    static bool usingGamepad;
+
+    public static bool UsingGamepad
+    {
+        get { UpdateDevice(); return usingGamepad; }
+    }
+
+    // True when the active gamepad is a PlayStation controller (show Cross / Circle icons).
+    public static bool IsPlayStation
+    {
+        get
+        {
+            Gamepad g = Gamepad.current;
+            if (g == null) return false;
+            string n = g.GetType().Name;
+            return n.Contains("DualShock") || n.Contains("DualSense");
+        }
+    }
+
+    static void UpdateDevice()
+    {
+        if (lastDeviceFrame == Time.frameCount) return;
+        lastDeviceFrame = Time.frameCount;
+        Gamepad g = Gamepad.current;
+        if (g != null && g.wasUpdatedThisFrame)
+        {
+            if (g.leftStick.ReadValue().sqrMagnitude > 0.1f || g.dpad.ReadValue().sqrMagnitude > 0.1f ||
+                g.buttonSouth.isPressed || g.buttonEast.isPressed || g.buttonNorth.isPressed || g.buttonWest.isPressed ||
+                g.startButton.isPressed || g.selectButton.isPressed)
+                usingGamepad = true;
+        }
+        Keyboard k = Keyboard.current;
+        if (k != null && k.anyKey.isPressed) usingGamepad = false;
+        Mouse m = Mouse.current;
+        if (m != null && (m.leftButton.isPressed || m.delta.ReadValue().sqrMagnitude > 4f)) usingGamepad = false;
+    }
 #else
     // Old Input Manager fallback: fixed keys, no rebinding.
-    static readonly KeyCode[] Fixed = { KeyCode.W, KeyCode.S, KeyCode.A, KeyCode.D, KeyCode.Space, KeyCode.Backspace, KeyCode.Tab };
+    static readonly KeyCode[] Fixed = { KeyCode.W, KeyCode.S, KeyCode.A, KeyCode.D, KeyCode.Space, KeyCode.Backspace, KeyCode.M, KeyCode.Tab };
     public static string KeyName(GameAction a) => Fixed[(int)a].ToString();
     public static string Path(GameAction a) => "";
     public static Vector2 Move() => Vector2.ClampMagnitude(new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")), 1f);
-    public static bool OpenMenuPressed() => Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Tab);
-    public static bool CloseMenuPressed() => Input.GetKeyDown(KeyCode.Tab);
+    public static bool OpenMenuPressed() => Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.M);
+    public static bool CloseMenuPressed() => Input.GetKeyDown(KeyCode.M);
+    public static bool QuestPressed() => Input.GetKeyDown(KeyCode.Tab);
+    public static bool ConfirmPressed() => Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return);
+    public static bool SkipHeld() => Input.GetKey(KeyCode.Escape);
+    public static bool UsingGamepad => false;
+    public static bool IsPlayStation => false;
 #endif
 
     public static void ResetDefaults()
     {
         for (int i = 0; i < Defaults.Length; i++) PlayerPrefs.DeleteKey("bind." + (GameAction)i);
+        PlayerPrefs.SetInt("bind.version", BindVersion);
 #if ENABLE_INPUT_SYSTEM
         keys = null;
         Load();
@@ -161,6 +246,6 @@ public static class GameInput
     // Text for the little controls bar on the field.
     public static string FieldHint()
     {
-        return $"Move: {MoveKeysName()} / Arrows    Menu: {KeyName(GameAction.Menu)} / Esc    Touch an enemy to battle";
+        return $"Move: {MoveKeysName()} / Arrows    Talk: {KeyName(GameAction.Confirm)}    Quest: {KeyName(GameAction.Quest)}    Menu: {KeyName(GameAction.Menu)} / Esc";
     }
 }

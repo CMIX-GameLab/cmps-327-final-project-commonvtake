@@ -26,6 +26,12 @@ public class CameraFollow : MonoBehaviour
         transform.position = Vector3.SmoothDamp(transform.position, goal, ref velocity, smoothTime);
     }
 
+    public void SetBounds(Vector2 min, Vector2 max)
+    {
+        boundsMin = min;
+        boundsMax = max;
+    }
+
     public void SnapToTarget()
     {
         if (target == null) return;

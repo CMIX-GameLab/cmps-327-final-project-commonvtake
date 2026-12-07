@@ -16,8 +16,11 @@ public class SpriteClip
 
 // Lightweight frame-by-frame animator for sprite sheets.
 // Add clips in the Inspector (drag the sliced frames into "Frames").
-// BattleUnit plays clips by name: Idle, Attack, Attack2, Cast, Defend, Item, Hurt, Victory.
-// The overworld uses Idle and Run.
+// BattleUnit plays clips by name: Idle, Run, Attack, Attack2, Cast, Defend, Item, Hurt.
+// The field uses direction clips: Idle_S / Idle_E / Idle_N / Idle_W and Walk_S ... Walk_W.
+// Layers (a sword in front / behind the body, slash smears) use "Sync With": they show the
+// frame of the same-named clip that the body is playing, and copy its flip, colour and sorting.
+[DefaultExecutionOrder(100)]
 public class SpriteAnimator : MonoBehaviour
 {
     public SpriteRenderer target;
@@ -31,6 +34,13 @@ public class SpriteAnimator : MonoBehaviour
 
     public bool paused;
     public string CurrentClip => current != null ? current.name : "";
+    public int CurrentFrame => frame;
+
+    [Header("Layer (optional)")]
+    [Tooltip("Body animator to follow. This layer then shows its own clip with the same name, on the same frame.")]
+    public SpriteAnimator syncWith;
+    [Tooltip("Sorting order relative to the body (-1 = behind, 1 = in front).")]
+    public int sortingOffset = 1;
 
     SpriteClip current;
     float timer;
@@ -44,6 +54,7 @@ public class SpriteAnimator : MonoBehaviour
 
     void OnEnable()
     {
+        if (syncWith != null) return;
         Play(defaultClip, true);
         if (randomStartFrame && current != null && current.frames != null && current.frames.Length > 0)
         {
@@ -86,6 +97,7 @@ public class SpriteAnimator : MonoBehaviour
 
     void Update()
     {
+        if (syncWith != null) return;
         if (paused || finished || current == null) return;
         float frameTime = 1f / Mathf.Max(1f, current.fps);
         timer += (uiTarget != null ? Time.unscaledDeltaTime : Time.deltaTime) * speed;
@@ -107,6 +119,26 @@ public class SpriteAnimator : MonoBehaviour
             }
         }
         if (changed) Apply();
+    }
+
+    void LateUpdate()
+    {
+        if (syncWith == null) return;
+        SpriteClip clip = Find(syncWith.CurrentClip);
+        Sprite s = clip != null ? clip.frames[Mathf.Clamp(syncWith.CurrentFrame, 0, clip.frames.Length - 1)] : null;
+        if (target != null)
+        {
+            target.sprite = s;
+            SpriteRenderer body = syncWith.target;
+            if (body != null)
+            {
+                target.flipX = body.flipX;
+                target.color = body.color;
+                target.sortingOrder = body.sortingOrder + sortingOffset;
+                target.enabled = body.enabled;
+            }
+        }
+        if (uiTarget != null) uiTarget.sprite = s;
     }
 
     void Apply()

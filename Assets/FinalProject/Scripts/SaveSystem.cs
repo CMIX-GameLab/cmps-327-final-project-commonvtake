@@ -14,6 +14,8 @@ public class SaveData
     public int[] heroHP;
     public int[] heroMP;
     public int[] itemCounts;
+    public List<string> flags = new List<string>();
+    public string room;
 }
 
 // JSON save files in Application.persistentDataPath.
@@ -56,6 +58,8 @@ public static class SaveSystem
             heroHP = GameSession.heroHP,
             heroMP = GameSession.heroMP,
             itemCounts = GameSession.itemCounts,
+            flags = new List<string>(GameSession.flags),
+            room = GameSession.currentRoom,
         };
         if (d.hasPosition)
         {
@@ -72,7 +76,7 @@ public static class SaveSystem
         }
     }
 
-    // Loads a save into GameSession (then load the Overworld scene).
+    // Loads a save into GameSession (then load the Catacombs scene).
     public static bool Apply(int slot)
     {
         SaveData d = Read(slot);
@@ -84,6 +88,8 @@ public static class SaveSystem
         GameSession.heroHP = d.heroHP != null && d.heroHP.Length > 0 ? d.heroHP : null;
         GameSession.heroMP = d.heroMP != null && d.heroMP.Length > 0 ? d.heroMP : null;
         GameSession.itemCounts = d.itemCounts != null && d.itemCounts.Length > 0 ? d.itemCounts : null;
+        if (d.flags != null) foreach (string f in d.flags) GameSession.flags.Add(f);
+        GameSession.currentRoom = d.room;
         return true;
     }
 
@@ -100,13 +106,14 @@ public static class SaveSystem
         return best;
     }
 
-    // Short description for menus, e.g. "2/3 defeated  0:12:05".
-    public static string Summary(int slot, int totalEnemies = 3)
+    // Short description for menus, e.g. "Ossuary  0:12:05".
+    public static string Summary(int slot)
     {
         SaveData d = Read(slot);
         if (d == null) return "Empty";
-        int defeated = d.defeatedEnemies != null ? d.defeatedEnemies.Count : 0;
-        return $"{defeated}/{totalEnemies} defeated  {FormatTime(d.playTime)}";
+        string where = string.IsNullOrEmpty(d.room) ? "Catacombs" : d.room;
+        if (d.flags != null && d.flags.Contains("quest_complete")) where = "Quest complete";
+        return $"{where}  {FormatTime(d.playTime)}";
     }
 
     public static string FormatTime(float seconds)

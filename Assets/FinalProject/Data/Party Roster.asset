@@ -13,17 +13,17 @@ MonoBehaviour:
   m_Name: Party Roster
   m_EditorClassIdentifier: 
   heroes:
-  - heroName: "Knight"
+  - heroName: "Will"
     role: "Knight"
     idleFrames:
-    - {fileID: 44807108996375563, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 357149367125902458, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 139581886758385719, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 580832587177305894, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 751107894142403996, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 803883915367511909, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 124263194539322052, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
-    - {fileID: 301412973706674081, guid: 46f42ec39a758f241ad1e80ca6288c1e, type: 3}
+    - {fileID: 981053772936419048, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 638096229494812173, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 553993208626328923, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 1122100913419803590, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 729579838251206400, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 698295998608727190, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 294233129431113346, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - {fileID: 255757220640879862, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
     maxHP: 160
     maxMP: 20
     attack: 22
@@ -52,76 +52,80 @@ MonoBehaviour:
       target: 1
       power: 80
       magical: 0
-      animatorTrigger: "Attack"
+      animatorTrigger: "Attack2"
       vfx: "Hit"
       sound: 1
       projectile: 0
-  - heroName: "Archer"
-    role: "Archer"
+  - heroName: "Kaede"
+    role: "Ninja"
     idleFrames:
-    - {fileID: 105941059975306939, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    - {fileID: 633794606932810727, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    - {fileID: 390894264494149822, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    - {fileID: 953817191464993310, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    - {fileID: 588892501996685806, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    - {fileID: 453817520050777692, guid: e46de4bb46fd27b458712acef1d96d6f, type: 3}
-    maxHP: 100
+    - {fileID: 592789840646554892, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 571710409138094416, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 114630544704549852, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 1063856101822255235, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 734927491935697342, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 668510932839807016, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 257882389234531776, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    - {fileID: 945186394714009318, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    maxHP: 110
     maxMP: 40
-    attack: 14
-    defense: 7
-    magic: 22
-    speed: 13
+    attack: 20
+    defense: 8
+    magic: 12
+    speed: 15
     attackVfx: "Hit"
-    attackSound: 2
-    attackProjectile: 1
+    attackSound: 1
+    attackProjectile: 0
     skills:
-    - skillName: "Fire Arrow"
-      description: "A blazing arrow at one enemy."
+    - skillName: "Shadow Strike"
+      description: "A swift strike from the shadows at one enemy."
       mpCost: 4
       effect: 0
       target: 0
-      power: 160
-      magical: 1
-      animatorTrigger: "Cast"
-      vfx: "Fire"
-      sound: 2
-      projectile: 1
-    - skillName: "Arrow Rain"
-      description: "A volley that hits all enemies."
+      power: 170
+      magical: 0
+      animatorTrigger: "Attack2"
+      vfx: "Crit"
+      sound: 1
+      projectile: 0
+    - skillName: "Blade Storm"
+      description: "A whirl of steel that hits all enemies."
       mpCost: 9
       effect: 0
       target: 1
-      power: 105
-      magical: 1
-      animatorTrigger: "Cast"
+      power: 100
+      magical: 0
+      animatorTrigger: "Attack2"
       vfx: "Hit"
-      sound: 2
-      projectile: 1
-    - skillName: "Piercing Shot"
-      description: "A powerful exploding shot at one enemy."
+      sound: 1
+      projectile: 0
+    - skillName: "Ember Edge"
+      description: "A burning slash at one enemy."
       mpCost: 12
       effect: 0
       target: 0
-      power: 240
+      power: 220
       magical: 1
-      animatorTrigger: "Cast"
-      vfx: "Explosion"
-      sound: 2
-      projectile: 1
-  - heroName: "Cleric"
+      animatorTrigger: "Attack"
+      vfx: "Fire"
+      sound: 1
+      projectile: 0
+  - heroName: "Sora"
     role: "White Mage"
     idleFrames:
-    - {fileID: 975547514159260946, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    - {fileID: 368357660868584513, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    - {fileID: 565215368489122105, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    - {fileID: 754528880504787695, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    - {fileID: 752306540266595409, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    - {fileID: 259219668936173219, guid: 0d512fba3e291f346b7b50730f731b24, type: 3}
-    maxHP: 110
-    maxMP: 40
-    attack: 11
-    defense: 9
-    magic: 18
+    - {fileID: 170575275467448099, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 305527582285039967, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 99203910447236079, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 493416765916255632, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 226557414955772997, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 936004846142695638, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 19405274067816636, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    - {fileID: 61826581189342629, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    maxHP: 105
+    maxMP: 48
+    attack: 9
+    defense: 8
+    magic: 20
     speed: 10
     attackVfx: "Hit"
     attackSound: 1
@@ -160,12 +164,23 @@ MonoBehaviour:
       vfx: "Heal"
       sound: 4
       projectile: 0
-    - skillName: "Holy"
-      description: "Holy light damages one enemy."
-      mpCost: 6
+    - skillName: "Fire"
+      description: "A burst of flame at one enemy."
+      mpCost: 5
       effect: 0
       target: 0
-      power: 140
+      power: 150
+      magical: 1
+      animatorTrigger: "Cast"
+      vfx: "Fire"
+      sound: 3
+      projectile: 0
+    - skillName: "Holy"
+      description: "Holy light damages one enemy."
+      mpCost: 8
+      effect: 0
+      target: 0
+      power: 190
       magical: 1
       animatorTrigger: "Cast"
       vfx: "Holy"

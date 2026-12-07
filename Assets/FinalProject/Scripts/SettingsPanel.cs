@@ -242,7 +242,7 @@ public class SettingsPanel : MonoBehaviour
             GameInput.ResetDefaults();
             RefreshBinds();
             RefreshControls();
-            Info("Keybinds reset: W A S D move, Space confirm, Backspace cancel, Tab menu.");
+            Info("Keybinds reset: W A S D move, Space confirm, Backspace cancel, M menu, Tab quest log.");
         }, () => Info("Put every key back to the default."));
         resetBindsOption.SetExtras(Close);
     }
@@ -324,6 +324,7 @@ public class SettingsPanel : MonoBehaviour
         string confirm = GameInput.KeyName(GameAction.Confirm);
         string cancel = GameInput.KeyName(GameAction.Cancel);
         string menu = GameInput.KeyName(GameAction.Menu);
+        string quest = GameInput.KeyName(GameAction.Quest);
         string left = GameInput.KeyName(GameAction.MoveLeft);
         string right = GameInput.KeyName(GameAction.MoveRight);
         string[] rows =
@@ -332,6 +333,7 @@ public class SettingsPanel : MonoBehaviour
             $"{confirm} / Enter / Click",
             $"{cancel} / Esc",
             $"{menu} / Esc",
+            quest,
             $"{left} / {right} / Arrows",
             "Q / E",
             $"Move + {confirm} / Click",

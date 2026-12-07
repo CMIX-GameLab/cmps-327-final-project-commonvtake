@@ -88,6 +88,12 @@ public class GameAudio : MonoBehaviour
         if (clip != null) Instance.sfxSource.PlayOneShot(clip, volume * Instance.sfxVolume * GameSettings.sfxVolume);
     }
 
+    public static void PlayClip(AudioClip clip, float volume = 1f)
+    {
+        if (Instance == null || Instance.sfxSource == null || clip == null) return;
+        Instance.sfxSource.PlayOneShot(clip, volume * Instance.sfxVolume * GameSettings.sfxVolume);
+    }
+
     public static void PlayFootstep()
     {
         if (Instance == null || Instance.footsteps == null || Instance.footsteps.Length == 0) return;

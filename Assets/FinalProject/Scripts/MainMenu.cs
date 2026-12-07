@@ -6,7 +6,10 @@ using UnityEngine.UI;
 public class MainMenu : MonoBehaviour
 {
     [Header("Scenes")]
-    public string gameSceneName = "Overworld";
+    [Tooltip("Scene for Continue / Load.")]
+    public string gameSceneName = "Catacombs";
+    [Tooltip("Scene for New Game (the intro cutscene).")]
+    public string newGameSceneName = "Intro";
     public ScreenFader fader;
 
     [Header("Main window")]
@@ -94,8 +97,8 @@ public class MainMenu : MonoBehaviour
         busy = true;
         GameSession.ResetAll();
         GameAudio.StopMusic();
-        if (fader != null) fader.LoadScene(gameSceneName);
-        else UnityEngine.SceneManagement.SceneManager.LoadScene(gameSceneName);
+        if (fader != null) fader.LoadScene(newGameSceneName);
+        else UnityEngine.SceneManagement.SceneManager.LoadScene(newGameSceneName);
     }
 
     void Continue()
