@@ -21,7 +21,7 @@ public class FieldPartyHUD : MonoBehaviour
         {
             HeroData h = roster.heroes[i];
             int hp = roster.CurrentHP(i);
-            if (nameTexts != null && i < nameTexts.Length && nameTexts[i] != null) nameTexts[i].text = h.heroName;
+            if (nameTexts != null && i < nameTexts.Length && nameTexts[i] != null) nameTexts[i].text = roster.NameOf(i);
             if (hpTexts[i] != null)
             {
                 hpTexts[i].text = $"{hp}/{h.maxHP}";

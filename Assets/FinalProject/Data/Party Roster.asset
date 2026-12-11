@@ -24,6 +24,27 @@ MonoBehaviour:
     - {fileID: 698295998608727190, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
     - {fileID: 294233129431113346, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
     - {fileID: 255757220640879862, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    lookIdleFrames:
+    - name: "Knight"
+      frames:
+      - {fileID: 981053772936419048, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 638096229494812173, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 553993208626328923, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 1122100913419803590, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 729579838251206400, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 698295998608727190, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 294233129431113346, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+      - {fileID: 255757220640879862, guid: f79a6ac30522495499b3b51f59e9ffdd, type: 3}
+    - name: "Adventurer"
+      frames:
+      - {fileID: 673470083344739346, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 559868272167939425, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 1072516375792154224, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 62254219082514388, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 396914305068448198, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 193676353809515376, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 509798635412763691, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
+      - {fileID: 783373941293564978, guid: 09dcf54dfcb72704b9e633919e087ec7, type: 3}
     maxHP: 160
     maxMP: 20
     attack: 22
@@ -67,6 +88,7 @@ MonoBehaviour:
     - {fileID: 668510932839807016, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
     - {fileID: 257882389234531776, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
     - {fileID: 945186394714009318, guid: da40e9b3b2e857749b23a3c43ad57dd8, type: 3}
+    lookIdleFrames: []
     maxHP: 110
     maxMP: 40
     attack: 20
@@ -99,8 +121,8 @@ MonoBehaviour:
       vfx: "Hit"
       sound: 1
       projectile: 0
-    - skillName: "Ember Edge"
-      description: "A burning slash at one enemy."
+    - skillName: "Starfire Edge"
+      description: "A blazing slash at one enemy."
       mpCost: 12
       effect: 0
       target: 0
@@ -121,6 +143,7 @@ MonoBehaviour:
     - {fileID: 936004846142695638, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
     - {fileID: 19405274067816636, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
     - {fileID: 61826581189342629, guid: d330e50acdec54f48afdcd63c0ba5caf, type: 3}
+    lookIdleFrames: []
     maxHP: 105
     maxMP: 48
     attack: 9

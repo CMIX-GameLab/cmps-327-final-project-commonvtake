@@ -72,9 +72,10 @@ public class PartyMenu : MonoBehaviour
             row.option.gameObject.SetActive(has);
             if (!has) continue;
             HeroData h = roster.heroes[i];
+            string hn = roster.NameOf(i);
             int hp = roster.CurrentHP(i), mp = roster.CurrentMP(i);
             string skills = h.skills.Count == 0 ? "none" : string.Join(", ", h.skills.ConvertAll(s => s.skillName));
-            row.option.Setup(h.heroName, "", true, null, () => partyInfo.text = $"{h.heroName}'s skills: {skills}");
+            row.option.Setup(hn, "", true, null, () => partyInfo.text = $"{hn}'s skills: {skills}");
             row.option.SetExtras(CloseParty);
             if (row.roleText != null) row.roleText.text = h.role + (hp <= 0 ? "   (KO)" : "");
             if (row.hpText != null) row.hpText.text = $"{hp}/ {h.maxHP}";
@@ -83,9 +84,10 @@ public class PartyMenu : MonoBehaviour
             SetFill(row.mpFill, (float)mp / Mathf.Max(1, h.maxMP));
             if (row.statsText != null) row.statsText.text = $"ATK {h.attack}   DEF {h.defense}   MAG {h.magic}   SPD {h.speed}";
             if (row.sprite != null) row.sprite.color = hp > 0 ? Color.white : new Color(0.5f, 0.5f, 0.55f, 1f);
-            if (row.anim != null && h.idleFrames != null && h.idleFrames.Length > 0)
+            Sprite[] idle = roster.IdleFramesOf(i);
+            if (row.anim != null && idle != null && idle.Length > 0)
             {
-                row.anim.clips = new List<SpriteClip> { new SpriteClip { name = "Idle", frames = h.idleFrames, fps = 10f, loop = true } };
+                row.anim.clips = new List<SpriteClip> { new SpriteClip { name = "Idle", frames = idle, fps = 10f, loop = true } };
                 row.anim.Play("Idle", true);
             }
         }
@@ -152,10 +154,11 @@ public class PartyMenu : MonoBehaviour
             else
             {
                 HeroData h = roster.heroes[i];
+            string hn = roster.NameOf(i);
                 int hp = GameSession.heroHP[i], mp = GameSession.heroMP[i];
                 bool ok = item.effect == SkillEffect.Revive ? hp <= 0 : hp > 0;
-                itemOptions[i].Setup(h.heroName, $"HP {hp}/{h.maxHP}  MP {mp}/{h.maxMP}", ok, () => UseItem(itemIndex, hero),
-                    () => itemsInfo.text = ok ? item.description : (item.effect == SkillEffect.Revive ? $"{h.heroName} isn't knocked out." : $"{h.heroName} is knocked out."));
+                itemOptions[i].Setup(hn, $"HP {hp}/{h.maxHP}  MP {mp}/{h.maxMP}", ok, () => UseItem(itemIndex, hero),
+                    () => itemsInfo.text = ok ? item.description : (item.effect == SkillEffect.Revive ? $"{hn} isn't knocked out." : $"{hn} is knocked out."));
             }
             itemOptions[i].SetExtras(() => ShowItemList(itemIndex));
         }
@@ -174,24 +177,25 @@ public class PartyMenu : MonoBehaviour
         {
             if (hero >= 0 && i != hero) continue;
             HeroData h = roster.heroes[i];
+            string hn = roster.NameOf(i);
             switch (item.effect)
             {
                 case SkillEffect.Heal:
                     if (GameSession.heroHP[i] <= 0) break;
                     int before = GameSession.heroHP[i];
                     GameSession.heroHP[i] = Mathf.Min(h.maxHP, before + item.amount);
-                    result = $"{h.heroName} recovered {GameSession.heroHP[i] - before} HP!";
+                    result = $"{hn} recovered {GameSession.heroHP[i] - before} HP!";
                     break;
                 case SkillEffect.RestoreMP:
                     if (GameSession.heroHP[i] <= 0) break;
                     int mpBefore = GameSession.heroMP[i];
                     GameSession.heroMP[i] = Mathf.Min(h.maxMP, mpBefore + item.amount);
-                    result = $"{h.heroName} recovered {GameSession.heroMP[i] - mpBefore} MP!";
+                    result = $"{hn} recovered {GameSession.heroMP[i] - mpBefore} MP!";
                     break;
                 case SkillEffect.Revive:
                     if (GameSession.heroHP[i] > 0) break;
                     GameSession.heroHP[i] = Mathf.Max(1, Mathf.RoundToInt(h.maxHP * item.amount / 100f));
-                    result = $"{h.heroName} was revived!";
+                    result = $"{hn} was revived!";
                     break;
             }
         }

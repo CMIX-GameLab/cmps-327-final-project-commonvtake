@@ -61,16 +61,23 @@ public class PauseMenu : MonoBehaviour
         if (controlsHint != null) controlsHint.text = GameInput.FieldHint();
     }
 
+    bool hintGamepad;
+
     void Update()
     {
+        // The controls bar shows controller buttons or keyboard keys, whichever was used last.
+        if (GameInput.UsingGamepad != hintGamepad) { hintGamepad = GameInput.UsingGamepad; RefreshHint(); }
+
         if (Time.frameCount == lastToggleFrame) return;
         if (!IsOpen)
         {
-            if (!GameInput.OpenMenuPressed()) return;
+            bool party = GameInput.PartyShortcutPressed(), items = GameInput.ItemsShortcutPressed();
+            if (!GameInput.OpenMenuPressed() && !party && !items) return;
             if (DialogueBox.IsOpen) return;
             OverworldManager m = OverworldManager.Instance;
             if (m != null && (m.IsTransitioning || m.IsBusy)) return;
-            Open();
+            if (party || items) OpenShortcut(items);
+            else Open();
         }
         else if (GameInput.CloseMenuPressed())
         {
@@ -99,6 +106,19 @@ public class PauseMenu : MonoBehaviour
         if (infoWindow != null) infoWindow.SetActive(true);
         GameAudio.Play(a => a.menuOpen);
         ShowPause(resumeOption);
+    }
+
+    // Controller Y / X: jump straight to the Party or Items screen; closing it returns to the field.
+    void OpenShortcut(bool items)
+    {
+        if (partyMenu == null) { Open(); return; }
+        IsOpen = true;
+        lastToggleFrame = Time.frameCount;
+        Time.timeScale = 0f;
+        GameAudio.Play(a => a.menuOpen);
+        if (pauseWindow != null) pauseWindow.SetActive(false);
+        if (items) partyMenu.OpenItems(Close);
+        else partyMenu.OpenParty(Close);
     }
 
     void ShowPause(MenuOption select)

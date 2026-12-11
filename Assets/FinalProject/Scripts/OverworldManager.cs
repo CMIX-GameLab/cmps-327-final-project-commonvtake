@@ -37,7 +37,7 @@ public class OverworldManager : MonoBehaviour
     [Header("Ending")]
     [Tooltip("When this flag is set (after the dialogue), the ending window appears.")]
     public string endingFlag = "quest_complete";
-    [TextArea] public string endingText = "The Ember Relic burns again, and the dead of Emberfall sleep once more.\n\nThanks for playing!";
+    [TextArea] public string endingText = "The stardust is yours, and the dead of Vellmoor sleep once more.\n\nThanks for playing!";
 
     [Header("Feel")]
     [Tooltip("Seconds after the scene loads before enemies can start a fight (so you aren't re-caught right after a battle).")]
@@ -147,7 +147,7 @@ public class OverworldManager : MonoBehaviour
         CurrentRoom = room;
         if (room == null) return;
         GameSession.currentRoom = room.roomName;
-        QuestGuide.Ping();
+        QuestGuide.Ping(room.roomName);
         if (cameraFollow != null)
         {
             cameraFollow.SetBounds(room.boundsMin, room.boundsMax);
@@ -261,7 +261,7 @@ public class OverworldManager : MonoBehaviour
         GameAudio.StopMusic();
         GameAudio.Play(a => a.victory);
         if (clearedTitle != null) clearedTitle.text = "Quest Complete!";
-        if (clearedBody != null) clearedBody.text = endingText;
+        if (clearedBody != null) clearedBody.text = GameSession.Fill(endingText);
         if (playAgainOption != null)
         {
             playAgainOption.Setup("Keep Exploring", "", true, KeepExploring, null);

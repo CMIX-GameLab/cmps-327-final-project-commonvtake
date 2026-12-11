@@ -80,7 +80,7 @@ public class BattleManager : MonoBehaviour
         if (roster != null)
         {
             for (int i = 0; i < party.Count && i < roster.heroes.Count; i++)
-                if (party[i] != null) party[i].ApplyHero(roster.heroes[i]);
+                if (party[i] != null) { party[i].ApplyHero(roster.heroes[i]); party[i].unitName = roster.NameOf(i); }
             items = new List<BattleItem>();
             foreach (BattleItem item in roster.items) items.Add(item.Clone()); // copies, so the asset isn't changed
         }
@@ -457,7 +457,7 @@ public class BattleManager : MonoBehaviour
                 ui.ShowMessage($"{actor.unitName} attacks!");
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, TargetType.SingleOpponent, SkillEffect.Damage),
                     SkillEffect.Damage, 100, false, false, actor.attackTrigger,
-                    actor.attackVfx, actor.attackSound, actor.attackProjectile);
+                    actor.attackVfx, actor.attackSound, actor.attackProjectile, DamageType.Strike);
                 break;
 
             case ActionKind.Skill:
@@ -466,7 +466,7 @@ public class BattleManager : MonoBehaviour
                 ui.RefreshAll();
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.skill.target, a.skill.effect),
                     a.skill.effect, a.skill.power, a.skill.magical, false, a.skill.animatorTrigger,
-                    a.skill.vfx, a.skill.sound, a.skill.projectile);
+                    a.skill.vfx, a.skill.sound, a.skill.projectile, TypeOf(a.skill));
                 break;
 
             case ActionKind.Item:
@@ -474,7 +474,7 @@ public class BattleManager : MonoBehaviour
                 ui.ShowMessage($"{actor.unitName} uses {a.item.itemName}.");
                 yield return PerformEffect(actor, ValidTargets(actor, a.targets, a.item.target, a.item.effect),
                     a.item.effect, a.item.amount, true, true, actor.itemTrigger,
-                    a.item.vfx, a.item.sound, false);
+                    a.item.vfx, a.item.sound, false, DamageType.None);
                 break;
         }
     }
@@ -497,9 +497,22 @@ public class BattleManager : MonoBehaviour
         return magical ? BattleSound.Magic : BattleSound.Slash;
     }
 
+    // Fire / Holy skills by their effect name; other physical skills are Slash; other magic has no type.
+    public static DamageType TypeOf(BattleSkill skill)
+    {
+        if (skill == null) return DamageType.None;
+        string v = (skill.vfx ?? "").ToLowerInvariant();
+        if (v.Contains("fire")) return DamageType.Fire;
+        if (v.Contains("holy")) return DamageType.Holy;
+        return skill.magical ? DamageType.None : DamageType.Slash;
+    }
+
+    public static string TypeName(DamageType t) =>
+        t == DamageType.Strike ? "regular attacks" : t == DamageType.Slash ? "sword skills" : t == DamageType.Fire ? "fire" : t == DamageType.Holy ? "holy magic" : "";
+
     IEnumerator PerformEffect(BattleUnit actor, List<BattleUnit> targets, SkillEffect effect,
                               int power, bool magical, bool flatAmount, string trigger,
-                              string vfx, BattleSound sound, bool projectile)
+                              string vfx, BattleSound sound, bool projectile, DamageType damageType)
     {
         bool melee = effect == SkillEffect.Damage && !magical && !projectile && !flatAmount;
         float dir = targets.Count > 0 ? Mathf.Sign(targets[0].transform.position.x - actor.transform.position.x) : 0f;
@@ -527,10 +540,18 @@ public class BattleManager : MonoBehaviour
                 {
                     bool crit;
                     int dmg = RollDamage(actor, t, power, magical, flatAmount, out crit);
+                    bool weak = damageType != DamageType.None && t.weakness == damageType;
+                    if (weak)
+                    {
+                        dmg = Mathf.Max(1, Mathf.RoundToInt(dmg * t.weaknessMultiplier));
+                        GameSession.knownWeaknesses.Add(t.unitName);
+                        ui.ShowMessage($"{t.unitName} is weak to {TypeName(damageType)}!");
+                    }
                     t.ApplyDamage(dmg);
                     string fx = string.IsNullOrEmpty(vfx) ? "Hit" : vfx;
                     BattleEffects.Play(crit && fx == "Hit" ? "Crit" : fx, t.BodyCenter(), Mathf.Abs(t.visual.lossyScale.y) / 1.8f);
-                    ui.SpawnPopup(t, dmg.ToString(), crit ? ui.critColor : ui.damageColor, crit);
+                    ui.SpawnPopup(t, weak ? dmg + "  WEAK!" : dmg.ToString(), crit || weak ? ui.critColor : ui.damageColor, crit || weak);
+                    if (weak) GameAudio.Play(x => x.criticalHit != null ? x.criticalHit : x.attackHit);
                     StartCoroutine(t.HitReaction());
                     if (crit) GameAudio.Play(x => x.criticalHit != null ? x.criticalHit : x.attackHit);
                     else if (magical || flatAmount) GameAudio.Play(x => x.magicHit != null ? x.magicHit : x.attackHit);

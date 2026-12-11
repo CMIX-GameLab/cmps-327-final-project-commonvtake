@@ -14,6 +14,10 @@ public enum TargetType { SingleOpponent, AllOpponents, SingleAlly, AllAllies, Se
 
 public enum ActionKind { Attack, Skill, Item, Defend }
 
+// Kind of damage, for weaknesses. Strike = regular attacks, Slash = physical skills,
+// Fire / Holy = skills whose effect is Fire / Holy. None = items and other magic.
+public enum DamageType { None, Strike, Slash, Fire, Holy }
+
 // Which sound plays when an action starts. Auto picks one from the action type.
 public enum BattleSound { Auto, Slash, Arrow, Magic, Heal, Item, None }
 

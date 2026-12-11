@@ -32,6 +32,11 @@ public class BattleUnit : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
     [Header("Magic / Skills (heroes get theirs from the Party Roster)")]
     public List<BattleSkill> skills = new List<BattleSkill>();
 
+    [Header("Weakness")]
+    [Tooltip("Damage of this type hurts this unit much more (Strike = regular attacks, Slash = sword skills).")]
+    public DamageType weakness = DamageType.None;
+    public float weaknessMultiplier = 2f;
+
     [Header("Enemy AI (ignored for heroes)")]
     [Tooltip("Chance to use a skill instead of a basic attack (when it has the MP).")]
     [Range(0f, 1f)] public float skillChance = 0.35f;

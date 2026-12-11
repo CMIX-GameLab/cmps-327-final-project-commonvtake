@@ -158,6 +158,19 @@ public static class GameInput
                (g != null && (g.buttonEast.isPressed || g.leftTrigger.ReadValue() > 0.5f || g.rightTrigger.ReadValue() > 0.5f));
     }
 
+    // Controller shortcuts on the field: Y (Triangle) = Party, X (Square) = Items.
+    public static bool PartyShortcutPressed()
+    {
+        Gamepad g = Gamepad.current;
+        return g != null && g.buttonNorth.wasPressedThisFrame;
+    }
+
+    public static bool ItemsShortcutPressed()
+    {
+        Gamepad g = Gamepad.current;
+        return g != null && g.buttonWest.wasPressedThisFrame;
+    }
+
     // Show / hide the quest tracker: the Quest Log key or gamepad Select (View / Share).
     public static bool QuestPressed()
     {
@@ -230,6 +243,8 @@ public static class GameInput
     public static bool CloseMenuPressed() => Input.GetKeyDown(KeyCode.M);
     public static bool QuestPressed() => Input.GetKeyDown(KeyCode.Tab);
     public static bool SprintHeld() => Input.GetKey(KeyCode.LeftShift);
+    public static bool PartyShortcutPressed() => false;
+    public static bool ItemsShortcutPressed() => false;
     public static bool ConfirmPressed() => Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return);
     public static bool SkipHeld() => Input.GetKey(KeyCode.Escape);
     public static bool UsingGamepad => false;
@@ -255,6 +270,10 @@ public static class GameInput
     // Text for the little controls bar on the field.
     public static string FieldHint()
     {
+        if (UsingGamepad)
+            return IsPlayStation
+                ? "Move: Stick / D-pad    Run: Hold Circle    Talk: Cross    Quest: Share    Party: Triangle    Items: Square    Menu: Options"
+                : "Move: Stick / D-pad    Run: Hold B    Talk: A    Quest: View    Party: Y    Items: X    Menu: Start";
         return $"Move: {MoveKeysName()} / Arrows    Run: {KeyName(GameAction.Sprint)}    Talk: {KeyName(GameAction.Confirm)}    Quest: {KeyName(GameAction.Quest)}    Menu: {KeyName(GameAction.Menu)} / Esc";
     }
 }

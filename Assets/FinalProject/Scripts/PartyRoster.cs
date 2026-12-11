@@ -1,6 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+[System.Serializable]
+public class SpriteFrames
+{
+    public string name;
+    public Sprite[] frames;
+}
+
 // One hero's stats, skills and look. Edited in the Party Roster asset.
 [System.Serializable]
 public class HeroData
@@ -9,6 +16,8 @@ public class HeroData
     public string role = "Warrior";
     [Tooltip("Idle animation frames shown in the Party menu.")]
     public Sprite[] idleFrames;
+    [Tooltip("Leader only: Party menu frames for each look on the character creation screen (same order as HeroLook).")]
+    public List<SpriteFrames> lookIdleFrames = new List<SpriteFrames>();
 
     [Header("Stats")]
     public int maxHP = 100;
@@ -33,6 +42,18 @@ public class PartyRoster : ScriptableObject
 {
     public List<HeroData> heroes = new List<HeroData>();
     public List<BattleItem> items = new List<BattleItem>();
+
+    // Hero 0 is the player's character: it uses the name and look chosen on the character creation screen.
+    public string NameOf(int i) => i == 0 ? GameSession.PlayerName : heroes[i].heroName;
+    public Sprite[] IdleFramesOf(int i)
+    {
+        HeroData h = heroes[i];
+        int look = GameSession.playerLook;
+        if (i == 0 && look > 0 && h.lookIdleFrames != null && look < h.lookIdleFrames.Count
+            && h.lookIdleFrames[look].frames != null && h.lookIdleFrames[look].frames.Length > 0)
+            return h.lookIdleFrames[look].frames;
+        return h.idleFrames;
+    }
 
     // Current HP/MP for hero i, using the saved session if there is one.
     public int CurrentHP(int i) => GameSession.heroHP != null && i < GameSession.heroHP.Length ? GameSession.heroHP[i] : heroes[i].maxHP;

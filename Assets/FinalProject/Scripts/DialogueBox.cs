@@ -55,7 +55,10 @@ public class DialogueBox : MonoBehaviour
 
     void Open(DialogueLine[] l, System.Action done)
     {
-        lines = l;
+        // Copies the lines with {player} replaced by the chosen name (the originals stay untouched).
+        lines = new DialogueLine[l.Length];
+        for (int i = 0; i < l.Length; i++)
+            lines[i] = new DialogueLine(GameSession.Fill(l[i].speaker), GameSession.Fill(l[i].text));
         onDone = done;
         index = 0;
         openedFrame = Time.frameCount;

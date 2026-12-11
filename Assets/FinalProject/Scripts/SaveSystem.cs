@@ -16,6 +16,9 @@ public class SaveData
     public int[] itemCounts;
     public List<string> flags = new List<string>();
     public string room;
+    public string playerName;
+    public bool playerFemale;
+    public int playerLook;
 }
 
 // JSON save files in Application.persistentDataPath.
@@ -60,6 +63,9 @@ public static class SaveSystem
             itemCounts = GameSession.itemCounts,
             flags = new List<string>(GameSession.flags),
             room = GameSession.currentRoom,
+            playerName = GameSession.PlayerName,
+            playerFemale = GameSession.playerFemale,
+            playerLook = GameSession.playerLook,
         };
         if (d.hasPosition)
         {
@@ -90,6 +96,9 @@ public static class SaveSystem
         GameSession.itemCounts = d.itemCounts != null && d.itemCounts.Length > 0 ? d.itemCounts : null;
         if (d.flags != null) foreach (string f in d.flags) GameSession.flags.Add(f);
         GameSession.currentRoom = d.room;
+        GameSession.playerName = string.IsNullOrEmpty(d.playerName) ? GameSession.DefaultPlayerName : d.playerName;
+        GameSession.playerFemale = d.playerFemale;
+        GameSession.playerLook = d.playerLook;
         return true;
     }
 
@@ -113,7 +122,8 @@ public static class SaveSystem
         if (d == null) return "Empty";
         string where = string.IsNullOrEmpty(d.room) ? "Catacombs" : d.room;
         if (d.flags != null && d.flags.Contains("quest_complete")) where = "Quest complete";
-        return $"{where}  {FormatTime(d.playTime)}";
+        string who = string.IsNullOrEmpty(d.playerName) ? GameSession.DefaultPlayerName : d.playerName;
+        return $"{who}  -  {where}  {FormatTime(d.playTime)}";
     }
 
     public static string FormatTime(float seconds)

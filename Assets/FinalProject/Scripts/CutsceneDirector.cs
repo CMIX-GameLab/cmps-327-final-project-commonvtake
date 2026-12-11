@@ -126,12 +126,12 @@ public class CutsceneDirector : MonoBehaviour
                 yield return FadeImage(fadeImage != null ? fadeImage.color.a : 0f, 1f, s.duration);
                 break;
             case CutsceneStepType.Caption:
-                if (captionText != null) captionText.text = s.text;
+                if (captionText != null) captionText.text = GameSession.Fill(s.text);
                 yield return ShowGroup(captionGroup, s.duration);
                 break;
             case CutsceneStepType.Title:
-                if (titleText != null) titleText.text = s.text;
-                if (subtitleText != null) subtitleText.text = s.speaker;
+                if (titleText != null) titleText.text = GameSession.Fill(s.text);
+                if (subtitleText != null) subtitleText.text = GameSession.Fill(s.speaker);
                 yield return ShowGroup(titleGroup, s.duration);
                 break;
             case CutsceneStepType.Dialogue:

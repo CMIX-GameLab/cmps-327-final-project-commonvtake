@@ -19,12 +19,15 @@ public class QuestLog : MonoBehaviour
 {
     public static QuestLog Instance { get; private set; }
 
-    public string questName = "The Ember Relic";
+    public string questName = "The Stardust Vein";
     [Tooltip("The quest appears once this flag is set (when the NPC gives it).")]
     public string startFlag = "quest_accepted";
     public string completeFlag = "quest_complete";
     [TextArea] public string beforeStartText = "Explore the catacomb entrance.";
     public List<QuestObjective> objectives = new List<QuestObjective>();
+
+    [Tooltip("Shown as the tracker title before the quest starts.")]
+    public string areaTitle = "Vellmoor Catacombs";
 
     [Header("UI")]
     [Tooltip("The tracker box. Hidden until the Quest Log key is pressed.")]
@@ -81,7 +84,6 @@ public class QuestLog : MonoBehaviour
             pinned = !TrackerVisible;
             popTimer = 0f;
             controlsTimer = 0f;
-            if (pinned) QuestGuide.Ping();
             GameAudio.Play(a => pinned ? a.menuOpen : a.menuClose);
         }
         if (popTimer > 0f) popTimer -= Time.unscaledDeltaTime;
@@ -124,8 +126,8 @@ public class QuestLog : MonoBehaviour
     public void Refresh(bool announce)
     {
         string current = CurrentObjective;
-        if (titleText != null) titleText.text = Started ? questName : "Catacombs of Emberfall";
-        if (objectiveText != null) objectiveText.text = current;
+        if (titleText != null) titleText.text = Started ? questName : areaTitle;
+        if (objectiveText != null) objectiveText.text = GameSession.Fill(current);
         if (announce && current != lastShown && bannerWindow != null)
         {
             bannerWindow.SetActive(true);

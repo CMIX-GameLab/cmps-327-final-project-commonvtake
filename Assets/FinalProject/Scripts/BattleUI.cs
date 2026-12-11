@@ -45,6 +45,10 @@ public class BattleUI : MonoBehaviour
     public Color critColor = new Color(1f, 0.85f, 0.2f);
     public Color healColor = new Color(0.45f, 1f, 0.55f);
     public Color mpColor = new Color(0.45f, 0.75f, 1f);
+    [Tooltip("Outline drawn around the unit(s) being targeted.")]
+    public Color outlineColor = new Color(1f, 0.92f, 0.35f, 1f);
+    [Tooltip("Flat-colour sprite shader used for the outline (Shaders/SpriteSolidColor).")]
+    public Shader outlineShader;
     public Color infoColor = new Color(0.8f, 0.8f, 0.85f);
 
     [Header("Message bar (top)")]
@@ -168,6 +172,8 @@ public class BattleUI : MonoBehaviour
             }
         }
 
+        UpdateOutlines();
+
         if (targetCursor != null)
         {
             bool show = targeting && hoveredTarget != null && Camera.main != null;
@@ -180,6 +186,31 @@ public class BattleUI : MonoBehaviour
                 float bob = Mathf.Sin(Time.unscaledTime * 8f) * 6f * targetCursor.lossyScale.x;
                 targetCursor.position = new Vector3(p.x - w * 0.5f - 8f * targetCursor.lossyScale.x + bob, p.y, 0f);
             }
+        }
+    }
+
+    // Outlines the hovered target (or every candidate for "All Enemies" / "Whole Party").
+    readonly List<BattleUnit> outlined = new List<BattleUnit>();
+    void UpdateOutlines()
+    {
+        List<BattleUnit> want = new List<BattleUnit>();
+        if (targeting && hoveredTarget != null)
+        {
+            if (targetAll) { foreach (BattleUnit u in targetCandidates) if (u != null && u.IsAlive) want.Add(u); }
+            else want.Add(hoveredTarget);
+        }
+        for (int i = outlined.Count - 1; i >= 0; i--)
+        {
+            BattleUnit u = outlined[i];
+            if (u != null && want.Contains(u)) continue;
+            if (u != null && u.visual != null) SpriteOutline.Set(u.visual.GetComponent<SpriteRenderer>(), false, outlineColor, outlineShader);
+            outlined.RemoveAt(i);
+        }
+        foreach (BattleUnit u in want)
+        {
+            if (outlined.Contains(u) || u.visual == null) continue;
+            SpriteOutline.Set(u.visual.GetComponent<SpriteRenderer>(), true, outlineColor, outlineShader);
+            outlined.Add(u);
         }
     }
 
@@ -404,12 +435,15 @@ public class BattleUI : MonoBehaviour
                 bool showHp = u.team == Team.Party || showEnemyHpInTargetList;
                 listOptions[i].Setup(u.unitName, showHp ? $"HP {u.currentHP}/{u.maxHP}" : "", true,
                     () => PickTargets(new List<BattleUnit> { u }),
-                    () => { hoveredTarget = u; ShowMessage($"Target: {u.unitName}"); });
+                    () => { hoveredTarget = u; ShowMessage(TargetMessage(u)); });
                 targetOptionOrder.Add(listOptions[i]);
             }
         }
 
         SetBack(cancel);
+        // Only the targets can be picked: Cancel (B / Esc / right-click) goes back instead of a Back row.
+        if (backOption != null) backOption.gameObject.SetActive(false);
+        foreach (MenuOption o in listOptions) if (o != null && o.gameObject.activeSelf) o.SetExtras(cancel);
         SelectFirstListOption();
     }
 
@@ -467,6 +501,14 @@ public class BattleUI : MonoBehaviour
             if (o.gameObject.activeSelf) { Select(o); return; }
         }
         Select(backOption);
+    }
+
+    static string TargetMessage(BattleUnit u)
+    {
+        string msg = $"Target: {u.unitName}";
+        if (u.team == Team.Enemy && u.weakness != DamageType.None && GameSession.knownWeaknesses.Contains(u.unitName))
+            msg += $"   (weak to {BattleManager.TypeName(u.weakness)})";
+        return msg;
     }
 
     void PickTargets(List<BattleUnit> targets)
@@ -556,6 +598,7 @@ public class BattleUI : MonoBehaviour
         p.transform.SetAsLastSibling();
         p.text = text;
         p.color = color;
+        p.horizontalOverflow = HorizontalWrapMode.Overflow; // "48  WEAK!" stays on one line
         if (big) p.fontSize = Mathf.RoundToInt(popupTemplate.fontSize * 1.35f);
         Vector3 screen = Camera.main.WorldToScreenPoint(unit.TopPoint());
         p.transform.position = new Vector3(screen.x, screen.y, 0f);

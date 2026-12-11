@@ -26,6 +26,9 @@ public class MainMenu : MonoBehaviour
     public MenuOption[] loadSlots;
     public MenuOption loadBackOption;
 
+    [Header("New Game character creation (name + look)")]
+    public CharacterCreator creator;
+
     [Header("Settings (shared panel with accessibility options)")]
     public SettingsPanel settingsPanel;
 
@@ -94,8 +97,23 @@ public class MainMenu : MonoBehaviour
     void NewGame()
     {
         if (busy) return;
+        if (creator != null)
+        {
+            Show(null);
+            creator.Open(BeginNewGame, ShowMain);
+            return;
+        }
+        BeginNewGame(GameSession.DefaultPlayerName, false, 0);
+    }
+
+    void BeginNewGame(string heroName, bool female, int look)
+    {
+        if (busy) return;
         busy = true;
         GameSession.ResetAll();
+        GameSession.playerName = heroName;
+        GameSession.playerFemale = female;
+        GameSession.playerLook = look;
         GameAudio.StopMusic();
         if (fader != null) fader.LoadScene(newGameSceneName);
         else UnityEngine.SceneManagement.SceneManager.LoadScene(newGameSceneName);

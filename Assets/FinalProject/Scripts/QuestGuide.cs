@@ -12,9 +12,8 @@ public class GuidePoint
     public Transform target;
 }
 
-// A small arrow next to the player that points toward the next place to go, then fades away.
-// It appears when the quest objective changes, when you enter a room, and when you press the
-// Quest Log key (Tab), so it helps without being in the way.
+// A small arrow next to the player that points toward the next place to go.
+// Each time the player enters an area it fades in, stays for a moment, then fades out.
 public class QuestGuide : MonoBehaviour
 {
     public static QuestGuide Instance { get; private set; }
@@ -32,16 +31,18 @@ public class QuestGuide : MonoBehaviour
     public float bobAmount = 0.15f;
     public float bobSpeed = 6f;
 
-    [Header("Timing")]
-    public float showTime = 3f;
-    public float fadeTime = 0.8f;
+    [Header("Timing (each time you enter an area)")]
+    [Tooltip("Wait after entering before the arrow starts to appear.")]
+    public float startDelay = 0.4f;
+    public float fadeInTime = 0.6f;
+    [Tooltip("How long it stays fully visible.")]
+    public float showTime = 2.2f;
+    public float fadeTime = 0.9f;
     [Tooltip("Hide the arrow when the player is this close to the target.")]
     public float arriveDistance = 2.2f;
-    public float startDelay = 0.6f;
 
-    float timer;
+    float timer = -1f; // < 0 = not showing
     float alpha;
-    string lastStep;
     PauseMenu pauseMenu;
     Color baseColor = Color.white;
 
@@ -58,13 +59,30 @@ public class QuestGuide : MonoBehaviour
     void Start()
     {
         pauseMenu = FindAnyObjectByType<PauseMenu>();
-        timer = -startDelay; // show shortly after the scene loads
     }
 
-    // Shows the arrow again for a few seconds (room changes, quest updates, Tab).
-    public static void Ping()
+    // Called when the player enters an area: the arrow fades in, holds, then fades out once.
+    // Coming back to the same area after a battle doesn't show it again.
+    public static void Ping(string room = null)
     {
-        if (Instance != null) Instance.timer = Instance.showTime + Instance.fadeTime;
+        if (!string.IsNullOrEmpty(room))
+        {
+            if (room == GameSession.guideRoom) return;
+            GameSession.guideRoom = room;
+        }
+        if (Instance != null) Instance.timer = 0f;
+    }
+
+    float Envelope(float t)
+    {
+        t -= startDelay;
+        if (t < 0f) return 0f;
+        if (t < fadeInTime) return Mathf.SmoothStep(0f, 1f, t / Mathf.Max(0.01f, fadeInTime));
+        t -= fadeInTime;
+        if (t < showTime) return 1f;
+        t -= showTime;
+        if (t < fadeTime) return Mathf.SmoothStep(1f, 0f, t / Mathf.Max(0.01f, fadeTime));
+        return -1f; // finished
     }
 
     public string CurrentStep
@@ -101,25 +119,19 @@ public class QuestGuide : MonoBehaviour
     {
         if (arrow == null || player == null) return;
 
-        string step = CurrentStep;
-        if (step != lastStep)
-        {
-            if (lastStep != null) Ping();
-            lastStep = step;
-        }
-
-        if (timer < 0f) { timer += Time.deltaTime; if (timer >= 0f) Ping(); }
-        else if (timer > 0f) timer -= Time.deltaTime;
-
         bool blocked = DialogueBox.IsOpen || (pauseMenu != null && pauseMenu.IsOpen) ||
                        (OverworldManager.Instance != null && OverworldManager.Instance.IsBusy);
-        Transform target = blocked ? null : FindTarget();
+        if (timer >= 0f && !blocked) timer += Time.deltaTime; // waits while doors fade / menus are open
+        float env = timer >= 0f ? Envelope(timer) : 0f;
+        if (env < 0f) { timer = -1f; env = 0f; }
+
+        Transform target = blocked || timer < 0f ? null : FindTarget();
         Vector2 center = (Vector2)player.position + centerOffset;
         Vector2 to = target != null ? (Vector2)target.position - (Vector2)player.position : Vector2.zero;
         bool near = target != null && to.magnitude < arriveDistance;
 
-        float want = target != null && !near && timer > 0f ? Mathf.Clamp01(timer / Mathf.Max(0.01f, fadeTime)) : 0f;
-        alpha = Mathf.MoveTowards(alpha, want, Time.deltaTime / Mathf.Max(0.01f, fadeTime) * (want > alpha ? 4f : 1f));
+        float want = target != null && !near ? env : 0f;
+        alpha = Mathf.MoveTowards(alpha, want, Time.deltaTime * 4f);
         SetAlpha(alpha);
         if (alpha <= 0f || target == null) return;
 
